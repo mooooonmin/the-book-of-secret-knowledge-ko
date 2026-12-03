@@ -1237,252 +1237,252 @@ CyberTalks</b></a> - 사이버 보안에 관한 발표, 인터뷰, 글.<br>
 
 #### 해킹/침투 테스트 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### :black_small_square: Pentesters arsenal tools
+##### :black_small_square: 침투 테스터의 무기고
 
 <p>
-&nbsp;&nbsp; <a href="http://www.syhunt.com/sandcat/"><b>Sandcat Browser</b></a> - a penetration-oriented browser with plenty of advanced functionality already built in.<br>
-&nbsp;&nbsp; <a href="https://www.metasploit.com/"><b>Metasploit</b></a> - tool and framework for pentesting system, web and many more.<br>
-&nbsp;&nbsp; <a href="https://portswigger.net/burp"><b>Burp Suite</b></a> - tool for testing web app security, intercepting proxy to replay, inject, scan and fuzz.<br>
-&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project"><b>OWASP Zed Attack Proxy</b></a> - intercepting proxy to replay, inject, scan and fuzz HTTP requests.<br>
-&nbsp;&nbsp; <a href="http://w3af.org/"><b>w3af</b></a> - is a Web Application Attack and Audit Framework.<br>
-&nbsp;&nbsp; <a href="https://mitmproxy.org/"><b>mitmproxy</b></a> - an interactive TLS-capable intercepting HTTP proxy for penetration testers.<br>
-&nbsp;&nbsp; <a href="https://cirt.net/Nikto2"><b>Nikto2</b></a> - web server scanner which performs comprehensive tests against web servers for multiple items.<br>
-&nbsp;&nbsp; <a href="http://sqlmap.org/"><b>sqlmap</b></a> - tool that automates the process of detecting and exploiting SQL injection flaws.<br>
-&nbsp;&nbsp; <a href="https://github.com/lanmaster53/recon-ng"><b>Recon-ng</b></a> - is a full-featured Web Reconnaissance framework written in Python.<br>
-&nbsp;&nbsp; <a href="https://github.com/Tib3rius/AutoRecon"><b>AutoRecon</b></a> - is a network reconnaissance tool which performs automated enumeration of services.<br>
-&nbsp;&nbsp; <a href="https://www.faradaysec.com/"><b>Faraday</b></a> - an Integrated Multiuser Pentest Environment.<br>
-&nbsp;&nbsp; <a href="https://github.com/s0md3v/Photon"><b>Photon</b></a> - incredibly fast crawler designed for OSINT.<br>
-&nbsp;&nbsp; <a href="https://github.com/s0md3v/XSStrike"><b>XSStrike</b></a> - most advanced XSS detection suite.<br>
-&nbsp;&nbsp; <a href="https://github.com/1N3/Sn1per"><b>Sn1per</b></a> - automated pentest framework for offensive security experts.<br>
-&nbsp;&nbsp; <a href="https://github.com/future-architect/vuls"><b>vuls</b></a> - is an agent-less vulnerability scanner for Linux, FreeBSD, and other.<br>
-&nbsp;&nbsp; <a href="https://github.com/google/tsunami-security-scanner"><b>tsunami</b></a> - is a general purpose network security scanner with an extensible plugin system.<br>
-&nbsp;&nbsp; <a href="https://github.com/michenriksen/aquatone"><b>aquatone</b></a> - a tool for domain flyovers.<br>
-&nbsp;&nbsp; <a href="https://github.com/GitHackTools/BillCipher"><b>BillCipher</b></a> - information gathering tool for a website or IP address.<br>
-&nbsp;&nbsp; <a href="https://github.com/Ekultek/WhatWaf"><b>WhatWaf</b></a> - detect and bypass web application firewalls and protection systems.<br>
-&nbsp;&nbsp; <a href="https://github.com/s0md3v/Corsy"><b>Corsy</b></a> - CORS misconfiguration scanner.<br>
-&nbsp;&nbsp; <a href="https://github.com/evyatarmeged/Raccoon"><b>Raccoon</b></a> - is a high performance offensive security tool for reconnaissance and vulnerability scanning.<br>
-&nbsp;&nbsp; <a href="https://github.com/Nekmo/dirhunt"><b>dirhunt</b></a> - find web directories without bruteforce.<br>
-&nbsp;&nbsp; <a href="https://www.openwall.com/john/"><b>John The Ripper</b></a> - is a fast password cracker, currently available for many flavors of Unix, Windows, and other.<br>
-&nbsp;&nbsp; <a href="https://hashcat.net/hashcat/"><b>hashcat</b></a> - world's fastest and most advanced password recovery utility.<br>
-&nbsp;&nbsp; <a href="http://lcamtuf.coredump.cx/p0f3/"><b>p0f</b></a> - is a tool to identify the players behind any incidental TCP/IP communications.<br>
-&nbsp;&nbsp; <a href="https://github.com/mozilla/ssh_scan"><b>ssh_scan</b></a> - a prototype SSH configuration and policy scanner.<br>
-&nbsp;&nbsp; <a href="https://github.com/woj-ciech/LeakLooker"><b>LeakLooker</b></a> - find open databases - powered by Binaryedge.io<br>
-&nbsp;&nbsp; <a href="https://github.com/offensive-security/exploitdb"><b>exploitdb</b></a> - searchable archive from The Exploit Database.<br>
-&nbsp;&nbsp; <a href="https://github.com/vulnersCom/getsploit"><b>getsploit</b></a> - is a command line utility for searching and downloading exploits.<br>
-&nbsp;&nbsp; <a href="https://github.com/zardus/ctf-tools"><b>ctf-tools</b></a> - some setup scripts for security research tools.<br>
-&nbsp;&nbsp; <a href="https://github.com/Gallopsled/pwntools"><b>pwntools</b></a> - CTF framework and exploit development library.<br>
-&nbsp;&nbsp; <a href="https://github.com/bl4de/security-tools"><b>security-tools</b></a> - collection of small security tools created mostly in Python. CTFs, pentests and so on.<br>
-&nbsp;&nbsp; <a href="https://github.com/leonteale/pentestpackage"><b>pentestpackage</b></a> - is a package of Pentest scripts.<br>
-&nbsp;&nbsp; <a href="https://github.com/dloss/python-pentest-tools"><b>python-pentest-tools</b></a> - python tools for penetration testers.<br>
-&nbsp;&nbsp; <a href="https://github.com/fuzzdb-project/fuzzdb"><b>fuzzdb</b></a> - dictionary of attack patterns and primitives for black-box application fault injection.<br>
-&nbsp;&nbsp; <a href="https://github.com/google/AFL"><b>AFL</b></a> - is a free software fuzzer maintained by Google.<br>
-&nbsp;&nbsp; <a href="https://github.com/AFLplusplus/AFLplusplus"><b>AFL++</b></a> - is AFL with community patches.<br>
-&nbsp;&nbsp; <a href="https://github.com/google/syzkaller"><b>syzkaller</b></a> - is an unsupervised, coverage-guided kernel fuzzer.<br>
-&nbsp;&nbsp; <a href="https://github.com/pwndbg/pwndbg"><b>pwndbg</b></a> - exploit development and reverse engineering with GDB made easy.<br>
-&nbsp;&nbsp; <a href="https://github.com/longld/peda"><b>GDB PEDA</b></a> - Python Exploit Development Assistance for GDB.<br>
-&nbsp;&nbsp; <a href="https://www.hex-rays.com/products/ida/index.shtml"><b>IDA</b></a> - multi-processor disassembler and debugger useful for reverse engineering malware.<br>
-&nbsp;&nbsp; <a href="https://github.com/radare/radare2"><b>radare2</b></a> - framework for reverse-engineering and analyzing binaries.<br>
-&nbsp;&nbsp; <a href="https://github.com/threat9/routersploit"><b>routersploit</b></a> - exploitation framework for embedded devices.<br>
-&nbsp;&nbsp; <a href="https://github.com/NationalSecurityAgency/ghidra"><b>Ghidra</b></a> - is a software reverse engineering (SRE) framework.<br>
-&nbsp;&nbsp; <a href="https://cutter.re/"><b>Cutter</b></a> - is an SRE platform integrating Ghidra's decompiler.<br>
-&nbsp;&nbsp; <a href="https://github.com/salesforce/vulnreport"><b>Vulnreport</b></a> - open-source pentesting management and automation platform by Salesforce Product Security.<br>
-&nbsp;&nbsp; <a href="https://github.com/sc0tfree/mentalist"><b>Mentalist</b></a> - is a graphical tool for custom wordlist generation.<br>
-&nbsp;&nbsp; <a href="https://github.com/archerysec/archerysec"><b>archerysec</b></a> - vulnerability assessment and management helps to perform scans and manage vulnerabilities.<br>
-&nbsp;&nbsp; <a href="https://github.com/j3ssie/Osmedeus"><b>Osmedeus</b></a> - fully automated offensive security tool for reconnaissance and vulnerability scanning.<br>
-&nbsp;&nbsp; <a href="https://github.com/beefproject/beef"><b>beef</b></a> - the browser exploitation framework project.<br>
-&nbsp;&nbsp; <a href="https://github.com/NullArray/AutoSploit"><b>AutoSploit</b></a> - automated mass exploiter.<br>
-&nbsp;&nbsp; <a href="https://github.com/TH3xACE/SUDO_KILLER"><b>SUDO_KILLER</b></a> - is a tool to identify and exploit sudo rules' misconfigurations and vulnerabilities.<br>
-&nbsp;&nbsp; <a href="https://github.com/VirusTotal/yara"><b>yara</b></a> - the pattern matching swiss knife.<br>
-&nbsp;&nbsp; <a href="https://github.com/gentilkiwi/mimikatz"><b>mimikatz</b></a> - a little tool to play with Windows security.<br>
-&nbsp;&nbsp; <a href="https://github.com/sherlock-project/sherlock"><b>sherlock</b></a> - hunt down social media accounts by username across social networks.<br>
-&nbsp;&nbsp; <a href="https://owasp.org/www-project-threat-dragon/"><b>OWASP Threat Dragon</b></a> - is a tool used to create threat model diagrams and to record possible threats.<br>
+&nbsp;&nbsp; <a href="http://www.syhunt.com/sandcat/"><b>Sandcat Browser</b></a> - 고급 기능을 많이 내장한 침투 테스트용 브라우저.<br>
+&nbsp;&nbsp; <a href="https://www.metasploit.com/"><b>Metasploit</b></a> - 시스템, 웹 등을 침투 테스트하는 도구이자 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://portswigger.net/burp"><b>Burp Suite</b></a> - 웹 앱 보안 테스트 도구. 요청을 가로채 재전송, 주입, 스캔, 퍼징하는 프록시.<br>
+&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project"><b>OWASP Zed Attack Proxy</b></a> - HTTP 요청을 가로채 재전송, 주입, 스캔, 퍼징하는 프록시.<br>
+&nbsp;&nbsp; <a href="http://w3af.org/"><b>w3af</b></a> - 웹 애플리케이션 공격·감사 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://mitmproxy.org/"><b>mitmproxy</b></a> - 침투 테스터를 위한, TLS를 지원하는 대화형 HTTP 가로채기 프록시.<br>
+&nbsp;&nbsp; <a href="https://cirt.net/Nikto2"><b>Nikto2</b></a> - 웹 서버를 여러 항목에 걸쳐 종합적으로 테스트하는 웹 서버 스캐너.<br>
+&nbsp;&nbsp; <a href="http://sqlmap.org/"><b>sqlmap</b></a> - SQL 인젝션 결함을 찾고 악용하는 과정을 자동화하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/lanmaster53/recon-ng"><b>Recon-ng</b></a> - Python으로 만든, 기능을 두루 갖춘 웹 정찰 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://github.com/Tib3rius/AutoRecon"><b>AutoRecon</b></a> - 서비스를 자동으로 열거하는 네트워크 정찰 도구.<br>
+&nbsp;&nbsp; <a href="https://www.faradaysec.com/"><b>Faraday</b></a> - 여러 사용자가 함께 쓰는 통합 침투 테스트 환경.<br>
+&nbsp;&nbsp; <a href="https://github.com/s0md3v/Photon"><b>Photon</b></a> - OSINT를 위해 설계한 엄청나게 빠른 크롤러.<br>
+&nbsp;&nbsp; <a href="https://github.com/s0md3v/XSStrike"><b>XSStrike</b></a> - 가장 앞선 XSS 탐지 도구 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/1N3/Sn1per"><b>Sn1per</b></a> - 공격 보안 전문가를 위한 자동 침투 테스트 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://github.com/future-architect/vuls"><b>vuls</b></a> - Linux, FreeBSD 등을 위한 에이전트 없는 취약점 스캐너.<br>
+&nbsp;&nbsp; <a href="https://github.com/google/tsunami-security-scanner"><b>tsunami</b></a> - 확장 가능한 플러그인 시스템을 갖춘 범용 네트워크 보안 스캐너.<br>
+&nbsp;&nbsp; <a href="https://github.com/michenriksen/aquatone"><b>aquatone</b></a> - 여러 도메인을 한눈에 훑어보는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/GitHackTools/BillCipher"><b>BillCipher</b></a> - 웹사이트나 IP 주소의 정보 수집 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/Ekultek/WhatWaf"><b>WhatWaf</b></a> - 웹 애플리케이션 방화벽과 보호 시스템을 탐지하고 우회하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/s0md3v/Corsy"><b>Corsy</b></a> - CORS 설정 오류 스캐너.<br>
+&nbsp;&nbsp; <a href="https://github.com/evyatarmeged/Raccoon"><b>Raccoon</b></a> - 정찰과 취약점 스캔을 위한 고성능 공격 보안 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/Nekmo/dirhunt"><b>dirhunt</b></a> - 무차별 대입 없이 웹 디렉터리를 찾는 도구.<br>
+&nbsp;&nbsp; <a href="https://www.openwall.com/john/"><b>John The Ripper</b></a> - 여러 Unix 계열, Windows 등에서 쓸 수 있는 빠른 비밀번호 크래커.<br>
+&nbsp;&nbsp; <a href="https://hashcat.net/hashcat/"><b>hashcat</b></a> - 세계에서 가장 빠르고 앞선 비밀번호 복구 유틸리티.<br>
+&nbsp;&nbsp; <a href="http://lcamtuf.coredump.cx/p0f3/"><b>p0f</b></a> - 우연히 오가는 TCP/IP 통신 뒤에 있는 상대를 식별하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/mozilla/ssh_scan"><b>ssh_scan</b></a> - SSH 설정·정책 스캐너 시제품.<br>
+&nbsp;&nbsp; <a href="https://github.com/woj-ciech/LeakLooker"><b>LeakLooker</b></a> - 열린 데이터베이스 찾기 - Binaryedge.io 기반<br>
+&nbsp;&nbsp; <a href="https://github.com/offensive-security/exploitdb"><b>exploitdb</b></a> - The Exploit Database의 검색 가능한 아카이브.<br>
+&nbsp;&nbsp; <a href="https://github.com/vulnersCom/getsploit"><b>getsploit</b></a> - 익스플로잇을 검색하고 내려받는 명령줄 유틸리티.<br>
+&nbsp;&nbsp; <a href="https://github.com/zardus/ctf-tools"><b>ctf-tools</b></a> - 보안 연구 도구 설치 스크립트 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/Gallopsled/pwntools"><b>pwntools</b></a> - CTF 프레임워크이자 익스플로잇 개발 라이브러리.<br>
+&nbsp;&nbsp; <a href="https://github.com/bl4de/security-tools"><b>security-tools</b></a> - 주로 Python으로 만든 작은 보안 도구 모음. CTF, 침투 테스트 등.<br>
+&nbsp;&nbsp; <a href="https://github.com/leonteale/pentestpackage"><b>pentestpackage</b></a> - 침투 테스트 스크립트 패키지.<br>
+&nbsp;&nbsp; <a href="https://github.com/dloss/python-pentest-tools"><b>python-pentest-tools</b></a> - 침투 테스터를 위한 Python 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/fuzzdb-project/fuzzdb"><b>fuzzdb</b></a> - 블랙박스 애플리케이션 결함 주입을 위한 공격 패턴과 기본 요소 사전.<br>
+&nbsp;&nbsp; <a href="https://github.com/google/AFL"><b>AFL</b></a> - Google이 관리하는 자유 소프트웨어 퍼저.<br>
+&nbsp;&nbsp; <a href="https://github.com/AFLplusplus/AFLplusplus"><b>AFL++</b></a> - 커뮤니티 패치를 더한 AFL.<br>
+&nbsp;&nbsp; <a href="https://github.com/google/syzkaller"><b>syzkaller</b></a> - 사람의 개입 없이 커버리지를 따라가는 커널 퍼저.<br>
+&nbsp;&nbsp; <a href="https://github.com/pwndbg/pwndbg"><b>pwndbg</b></a> - GDB로 하는 익스플로잇 개발과 리버스 엔지니어링을 쉽게 해 주는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/longld/peda"><b>GDB PEDA</b></a> - GDB용 Python 익스플로잇 개발 보조 도구.<br>
+&nbsp;&nbsp; <a href="https://www.hex-rays.com/products/ida/index.shtml"><b>IDA</b></a> - 악성코드 리버스 엔지니어링에 유용한 멀티 프로세서 디스어셈블러이자 디버거.<br>
+&nbsp;&nbsp; <a href="https://github.com/radare/radare2"><b>radare2</b></a> - 바이너리를 리버스 엔지니어링하고 분석하는 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://github.com/threat9/routersploit"><b>routersploit</b></a> - 임베디드 장치용 익스플로잇 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://github.com/NationalSecurityAgency/ghidra"><b>Ghidra</b></a> - 소프트웨어 리버스 엔지니어링(SRE) 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://cutter.re/"><b>Cutter</b></a> - Ghidra 디컴파일러를 통합한 SRE 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://github.com/salesforce/vulnreport"><b>Vulnreport</b></a> - Salesforce Product Security가 만든 오픈소스 침투 테스트 관리·자동화 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://github.com/sc0tfree/mentalist"><b>Mentalist</b></a> - 사용자 정의 단어 목록을 만드는 그래픽 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/archerysec/archerysec"><b>archerysec</b></a> - 스캔을 수행하고 취약점을 관리하도록 돕는 취약점 평가·관리 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/j3ssie/Osmedeus"><b>Osmedeus</b></a> - 정찰과 취약점 스캔을 완전히 자동화한 공격 보안 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/beefproject/beef"><b>beef</b></a> - 브라우저 익스플로잇 프레임워크 프로젝트.<br>
+&nbsp;&nbsp; <a href="https://github.com/NullArray/AutoSploit"><b>AutoSploit</b></a> - 자동 대량 익스플로잇 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/TH3xACE/SUDO_KILLER"><b>SUDO_KILLER</b></a> - sudo 규칙의 설정 오류와 취약점을 찾아 악용하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/VirusTotal/yara"><b>yara</b></a> - 패턴 매칭의 맥가이버 칼.<br>
+&nbsp;&nbsp; <a href="https://github.com/gentilkiwi/mimikatz"><b>mimikatz</b></a> - Windows 보안을 가지고 노는 작은 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/sherlock-project/sherlock"><b>sherlock</b></a> - 사용자 이름으로 여러 소셜 네트워크의 계정을 찾아내는 도구.<br>
+&nbsp;&nbsp; <a href="https://owasp.org/www-project-threat-dragon/"><b>OWASP Threat Dragon</b></a> - 위협 모델 다이어그램을 그리고 가능한 위협을 기록하는 도구.<br>
 </p>
 
-##### :black_small_square: Pentests bookmarks collection
+##### :black_small_square: 침투 테스트 북마크 모음
 
 <p>
-&nbsp;&nbsp; <a href="http://www.pentest-standard.org/index.php/Main_Page"><b>PTES</b></a> - the penetration testing execution standard.<br>
-&nbsp;&nbsp; <a href="https://www.amanhardikar.com/mindmaps/Practice.html"><b>Pentests MindMap</b></a> - amazing mind map with vulnerable apps and systems.<br>
-&nbsp;&nbsp; <a href="https://www.amanhardikar.com/mindmaps/webapptest.html"><b>WebApps Security Tests MindMap</b></a> - incredible mind map for WebApps security tests.<br>
-&nbsp;&nbsp; <a href="https://brutelogic.com.br/blog/"><b>Brute XSS</b></a> - master the art of Cross Site Scripting.<br>
-&nbsp;&nbsp; <a href="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet"><b>XSS cheat sheet</b></a> - contains many vectors that can help you bypass WAFs and filters.<br>
-&nbsp;&nbsp; <a href="https://jivoi.github.io/2015/07/03/offensive-security-bookmarks/"><b>Offensive Security Bookmarks</b></a> - security bookmarks collection, all things that author need to pass OSCP.<br>
-&nbsp;&nbsp; <a href="https://github.com/coreb1t/awesome-pentest-cheat-sheets"><b>Awesome Pentest Cheat Sheets</b></a> - collection of the cheat sheets useful for pentesting.<br>
-&nbsp;&nbsp; <a href="https://github.com/Hack-with-Github/Awesome-Hacking"><b>Awesome Hacking by HackWithGithub</b></a> - awesome lists for hackers, pentesters and security researchers.<br>
-&nbsp;&nbsp; <a href="https://github.com/carpedm20/awesome-hacking"><b>Awesome Hacking by carpedm20</b></a> - a curated list of awesome hacking tutorials, tools and resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/vitalysim/Awesome-Hacking-Resources"><b>Awesome Hacking Resources</b></a> - collection of hacking/penetration testing resources to make you better.<br>
-&nbsp;&nbsp; <a href="https://github.com/enaqx/awesome-pentest"><b>Awesome Pentest</b></a> - collection of awesome penetration testing resources, tools and other shiny things.<br>
-&nbsp;&nbsp; <a href="https://github.com/m4ll0k/Awesome-Hacking-Tools"><b>Awesome-Hacking-Tools</b></a> - is a curated list of awesome Hacking Tools.<br>
-&nbsp;&nbsp; <a href="https://github.com/ksanchezcld/Hacking_Cheat_Sheet"><b>Hacking Cheat Sheet</b></a> - author hacking and pentesting notes.<br>
-&nbsp;&nbsp; <a href="https://github.com/toolswatch/blackhat-arsenal-tools"><b>blackhat-arsenal-tools</b></a> - official Black Hat arsenal security tools repository.<br>
-&nbsp;&nbsp; <a href="https://www.peerlyst.com/posts/the-complete-list-of-infosec-related-cheat-sheets-claus-cramon"><b>Penetration Testing and WebApp Cheat Sheets</b></a> - the complete list of Infosec related cheat sheets.<br>
-&nbsp;&nbsp; <a href="https://github.com/The-Art-of-Hacking/h4cker"><b>Cyber Security Resources</b></a> - includes thousands of cybersecurity-related references and resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/jhaddix/pentest-bookmarks"><b>Pentest Bookmarks</b></a> - there are a LOT of pentesting blogs.<br>
-&nbsp;&nbsp; <a href="https://github.com/OlivierLaflamme/Cheatsheet-God"><b>Cheatsheet-God</b></a> - Penetration Testing Reference Bank - OSCP/PTP & PTX Cheatsheet.<br>
-&nbsp;&nbsp; <a href="https://github.com/Cyb3rWard0g/ThreatHunter-Playbook"><b>ThreatHunter-Playbook</b></a> - to aid the development of techniques and hypothesis for hunting campaigns.<br>
-&nbsp;&nbsp; <a href="https://github.com/hmaverickadams/Beginner-Network-Pentesting"><b>Beginner-Network-Pentesting</b></a> - notes for beginner network pentesting course.<br>
-&nbsp;&nbsp; <a href="https://github.com/rewardone/OSCPRepo"><b>OSCPRepo</b></a> - is a list of resources that author have been gathering in preparation for the OSCP.<br>
-&nbsp;&nbsp; <a href="https://github.com/swisskyrepo/PayloadsAllTheThings"><b>PayloadsAllTheThings</b></a> - a list of useful payloads and bypass for Web Application Security and Pentest/CTF.<br>
-&nbsp;&nbsp; <a href="https://github.com/foospidy/payloads"><b>payloads</b></a> - git all the Payloads! A collection of web attack payloads.<br>
-&nbsp;&nbsp; <a href="https://github.com/payloadbox/command-injection-payload-list"><b>command-injection-payload-list</b></a> - command injection payload list.<br>
-&nbsp;&nbsp; <a href="https://github.com/jakejarvis/awesome-shodan-queries"><b>Awesome Shodan Search Queries</b></a> - great search queries to plug into Shodan.<br>
-&nbsp;&nbsp; <a href="https://github.com/s0md3v/AwesomeXSS"><b>AwesomeXSS</b></a> - is a collection of Awesome XSS resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/JohnTroony/php-webshells"><b>php-webshells</b></a> - common php webshells.<br>
-&nbsp;&nbsp; <a href="https://highon.coffee/blog/penetration-testing-tools-cheat-sheet/"><b>Pentesting Tools Cheat Sheet</b></a> - a quick reference high level overview for typical penetration testing.<br>
-&nbsp;&nbsp; <a href="https://cheatsheetseries.owasp.org/"><b>OWASP Cheat Sheet Series</b></a> - is a collection of high value information on specific application security topics.<br>
-&nbsp;&nbsp; <a href="https://jeremylong.github.io/DependencyCheck/index.html"><b>OWASP dependency-check</b></a> - is an open source solution the OWASP Top 10 2013 entry.<br>
-&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Proactive_Controls"><b>OWASP ProActive Controls</b></a> - OWASP Top 10 Proactive Controls 2018.<br>
-&nbsp;&nbsp; <a href="https://github.com/blaCCkHatHacEEkr/PENTESTING-BIBLE"><b>PENTESTING-BIBLE</b></a> - hacking & penetration testing & red team & cyber security resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/nixawk/pentest-wiki"><b>pentest-wiki</b></a> - is a free online security knowledge library for pentesters/researchers.<br>
-&nbsp;&nbsp; <a href="https://media.defcon.org/"><b>DEF CON Media Server</b></a> - great stuff from DEFCON.<br>
-&nbsp;&nbsp; <a href="https://github.com/rshipp/awesome-malware-analysis"><b>Awesome Malware Analysis</b></a> - a curated list of awesome malware analysis tools and resources.<br>
-&nbsp;&nbsp; <a href="https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/"><b>SQL Injection Cheat Sheet</b></a> - detailed technical stuff about the many different variants of the SQL Injection.<br>
-&nbsp;&nbsp; <a href="http://kb.entersoft.co.in/"><b>Entersoft Knowledge Base</b></a> - great and detailed reference about vulnerabilities.<br>
-&nbsp;&nbsp; <a href="http://html5sec.org/"><b>HTML5 Security Cheatsheet</b></a> - a collection of HTML5 related XSS attack vectors.<br>
-&nbsp;&nbsp; <a href="http://evuln.com/tools/xss-encoder/"><b>XSS String Encoder</b></a> - for generating XSS code to check your input validation filters against XSS.<br>
-&nbsp;&nbsp; <a href="https://gtfobins.github.io/"><b>GTFOBins</b></a> - list of Unix binaries that can be exploited by an attacker to bypass local security restrictions.<br>
-&nbsp;&nbsp; <a href="https://guif.re/"><b>Guifre Ruiz Notes</b></a> - collection of security, system, network and pentest cheatsheets.<br>
-&nbsp;&nbsp; <a href="http://blog.safebuff.com/2016/07/03/SSRF-Tips/index.html"><b>SSRF Tips</b></a> - a collection of SSRF Tips.<br>
-&nbsp;&nbsp; <a href="http://shell-storm.org/repo/CTF/"><b>shell-storm repo CTF</b></a> - great archive of CTFs.<br>
-&nbsp;&nbsp; <a href="https://github.com/bl4de/ctf"><b>ctf</b></a> - CTF (Capture The Flag) writeups, code snippets, notes, scripts.<br>
-&nbsp;&nbsp; <a href="https://github.com/orangetw/My-CTF-Web-Challenges"><b>My-CTF-Web-Challenges</b></a> - collection of CTF Web challenges.<br>
-&nbsp;&nbsp; <a href="https://github.com/OWASP/owasp-mstg"><b>MSTG</b></a> - The Mobile Security Testing Guide (MSTG) is a comprehensive manual for mobile app security testing.<br>
-&nbsp;&nbsp; <a href="https://github.com/sdcampbell/Internal-Pentest-Playbook"><b>Internal-Pentest-Playbook</b></a> - notes on the most common things for an Internal Network Penetration Test.<br>
-&nbsp;&nbsp; <a href="https://github.com/streaak/keyhacks"><b>KeyHacks</b></a> - shows quick ways in which API keys leaked by a bug bounty program can be checked.<br>
-&nbsp;&nbsp; <a href="https://github.com/securitum/research"><b>securitum/research</b></a> - various Proof of Concepts of security research performed by Securitum.<br>
-&nbsp;&nbsp; <a href="https://github.com/juliocesarfort/public-pentesting-reports"><b>public-pentesting-reports</b></a> - is a list of public pentest reports released by several consulting security groups.<br>
-&nbsp;&nbsp; <a href="https://github.com/djadmin/awesome-bug-bounty"><b>awesome-bug-bounty</b></a> - is a comprehensive curated list of available Bug Bounty.<br>
-&nbsp;&nbsp; <a href="https://github.com/ngalongc/bug-bounty-reference"><b>bug-bounty-reference</b></a> - is a list of bug bounty write-ups.<br>
-&nbsp;&nbsp; <a href="https://github.com/devanshbatham/Awesome-Bugbounty-Writeups"><b>Awesome-Bugbounty-Writeups</b></a> - is a curated list of bugbounty writeups.<br>
-&nbsp;&nbsp; <a href="https://pentester.land/list-of-bug-bounty-writeups.html"><b>Bug bounty writeups</b></a> - list of bug bounty writeups (2012-2020).<br>
-&nbsp;&nbsp; <a href="https://hackso.me/"><b>hackso.me</b></a> - a great journey into security.<br>
+&nbsp;&nbsp; <a href="http://www.pentest-standard.org/index.php/Main_Page"><b>PTES</b></a> - 침투 테스트 수행 표준.<br>
+&nbsp;&nbsp; <a href="https://www.amanhardikar.com/mindmaps/Practice.html"><b>Pentests MindMap</b></a> - 취약한 앱과 시스템을 정리한 놀라운 마인드맵.<br>
+&nbsp;&nbsp; <a href="https://www.amanhardikar.com/mindmaps/webapptest.html"><b>WebApps Security Tests MindMap</b></a> - 웹 앱 보안 테스트를 정리한 굉장한 마인드맵.<br>
+&nbsp;&nbsp; <a href="https://brutelogic.com.br/blog/"><b>Brute XSS</b></a> - 크로스 사이트 스크립팅(XSS)의 기술을 마스터하기.<br>
+&nbsp;&nbsp; <a href="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet"><b>XSS cheat sheet</b></a> - WAF와 필터 우회에 도움이 되는 여러 벡터를 담은 자료.<br>
+&nbsp;&nbsp; <a href="https://jivoi.github.io/2015/07/03/offensive-security-bookmarks/"><b>Offensive Security Bookmarks</b></a> - 작성자가 OSCP를 통과하는 데 필요했던 모든 것을 담은 보안 북마크 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/coreb1t/awesome-pentest-cheat-sheets"><b>Awesome Pentest Cheat Sheets</b></a> - 침투 테스트에 유용한 치트시트 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/Hack-with-Github/Awesome-Hacking"><b>Awesome Hacking by HackWithGithub</b></a> - 해커, 침투 테스터, 보안 연구자를 위한 멋진 목록들.<br>
+&nbsp;&nbsp; <a href="https://github.com/carpedm20/awesome-hacking"><b>Awesome Hacking by carpedm20</b></a> - 멋진 해킹 튜토리얼, 도구, 자료를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/vitalysim/Awesome-Hacking-Resources"><b>Awesome Hacking Resources</b></a> - 실력을 키워 줄 해킹/침투 테스트 자료 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/enaqx/awesome-pentest"><b>Awesome Pentest</b></a> - 멋진 침투 테스트 자료, 도구, 그 밖의 반짝이는 것들 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/m4ll0k/Awesome-Hacking-Tools"><b>Awesome-Hacking-Tools</b></a> - 멋진 해킹 도구를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/ksanchezcld/Hacking_Cheat_Sheet"><b>Hacking Cheat Sheet</b></a> - 작성자의 해킹·침투 테스트 노트.<br>
+&nbsp;&nbsp; <a href="https://github.com/toolswatch/blackhat-arsenal-tools"><b>blackhat-arsenal-tools</b></a> - Black Hat Arsenal 공식 보안 도구 저장소.<br>
+&nbsp;&nbsp; <a href="https://www.peerlyst.com/posts/the-complete-list-of-infosec-related-cheat-sheets-claus-cramon"><b>Penetration Testing and WebApp Cheat Sheets</b></a> - 정보 보안 관련 치트시트 전체 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/The-Art-of-Hacking/h4cker"><b>Cyber Security Resources</b></a> - 사이버 보안 관련 참고 자료 수천 개.<br>
+&nbsp;&nbsp; <a href="https://github.com/jhaddix/pentest-bookmarks"><b>Pentest Bookmarks</b></a> - 침투 테스트 블로그가 정말 많다는 것을 보여 주는 북마크.<br>
+&nbsp;&nbsp; <a href="https://github.com/OlivierLaflamme/Cheatsheet-God"><b>Cheatsheet-God</b></a> - 침투 테스트 참고 자료 은행 - OSCP/PTP & PTX 치트시트.<br>
+&nbsp;&nbsp; <a href="https://github.com/Cyb3rWard0g/ThreatHunter-Playbook"><b>ThreatHunter-Playbook</b></a> - 위협 헌팅 캠페인의 기법과 가설을 세우는 데 도움을 주는 자료.<br>
+&nbsp;&nbsp; <a href="https://github.com/hmaverickadams/Beginner-Network-Pentesting"><b>Beginner-Network-Pentesting</b></a> - 초급 네트워크 침투 테스트 강좌 노트.<br>
+&nbsp;&nbsp; <a href="https://github.com/rewardone/OSCPRepo"><b>OSCPRepo</b></a> - 작성자가 OSCP를 준비하며 모은 자료와 스크립트 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/swisskyrepo/PayloadsAllTheThings"><b>PayloadsAllTheThings</b></a> - 웹 애플리케이션 보안과 침투 테스트/CTF에 유용한 페이로드와 우회 방법 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/foospidy/payloads"><b>payloads</b></a> - 모든 페이로드를 git으로! 웹 공격 페이로드 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/payloadbox/command-injection-payload-list"><b>command-injection-payload-list</b></a> - 명령 주입 페이로드 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/jakejarvis/awesome-shodan-queries"><b>Awesome Shodan Search Queries</b></a> - Shodan에 넣어 볼 만한 훌륭한 검색어.<br>
+&nbsp;&nbsp; <a href="https://github.com/s0md3v/AwesomeXSS"><b>AwesomeXSS</b></a> - 멋진 XSS 자료 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/JohnTroony/php-webshells"><b>php-webshells</b></a> - 흔한 PHP 웹셸.<br>
+&nbsp;&nbsp; <a href="https://highon.coffee/blog/penetration-testing-tools-cheat-sheet/"><b>Pentesting Tools Cheat Sheet</b></a> - 일반적인 침투 테스트를 큰 그림으로 훑는 빠른 참고 자료.<br>
+&nbsp;&nbsp; <a href="https://cheatsheetseries.owasp.org/"><b>OWASP Cheat Sheet Series</b></a> - 특정 애플리케이션 보안 주제의 가치 높은 정보 모음.<br>
+&nbsp;&nbsp; <a href="https://jeremylong.github.io/DependencyCheck/index.html"><b>OWASP dependency-check</b></a> - OWASP Top 10 2013 항목을 다루는 오픈소스 솔루션.<br>
+&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Proactive_Controls"><b>OWASP ProActive Controls</b></a> - OWASP Top 10 Proactive Controls 2018 문서.<br>
+&nbsp;&nbsp; <a href="https://github.com/blaCCkHatHacEEkr/PENTESTING-BIBLE"><b>PENTESTING-BIBLE</b></a> - 해킹, 침투 테스트, 레드 팀, 사이버 보안 자료.<br>
+&nbsp;&nbsp; <a href="https://github.com/nixawk/pentest-wiki"><b>pentest-wiki</b></a> - 침투 테스터·연구자를 위한 무료 온라인 보안 지식 라이브러리.<br>
+&nbsp;&nbsp; <a href="https://media.defcon.org/"><b>DEF CON Media Server</b></a> - DEFCON의 훌륭한 자료.<br>
+&nbsp;&nbsp; <a href="https://github.com/rshipp/awesome-malware-analysis"><b>Awesome Malware Analysis</b></a> - 멋진 악성코드 분석 도구와 자료를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/"><b>SQL Injection Cheat Sheet</b></a> - 여러 SQL 인젝션 변형에 관한 자세한 기술 자료.<br>
+&nbsp;&nbsp; <a href="http://kb.entersoft.co.in/"><b>Entersoft Knowledge Base</b></a> - 취약점에 관한 훌륭하고 자세한 참고 자료.<br>
+&nbsp;&nbsp; <a href="http://html5sec.org/"><b>HTML5 Security Cheatsheet</b></a> - HTML5 관련 XSS 공격 벡터 모음.<br>
+&nbsp;&nbsp; <a href="http://evuln.com/tools/xss-encoder/"><b>XSS String Encoder</b></a> - 입력 검증 필터가 XSS를 막는지 확인할 XSS 코드를 만드는 도구.<br>
+&nbsp;&nbsp; <a href="https://gtfobins.github.io/"><b>GTFOBins</b></a> - 공격자가 로컬 보안 제한을 우회하는 데 악용할 수 있는 Unix 바이너리 목록.<br>
+&nbsp;&nbsp; <a href="https://guif.re/"><b>Guifre Ruiz Notes</b></a> - 보안, 시스템, 네트워크, 침투 테스트 치트시트 모음.<br>
+&nbsp;&nbsp; <a href="http://blog.safebuff.com/2016/07/03/SSRF-Tips/index.html"><b>SSRF Tips</b></a> - SSRF 팁 모음.<br>
+&nbsp;&nbsp; <a href="http://shell-storm.org/repo/CTF/"><b>shell-storm repo CTF</b></a> - 훌륭한 CTF 아카이브.<br>
+&nbsp;&nbsp; <a href="https://github.com/bl4de/ctf"><b>ctf</b></a> - CTF(Capture The Flag) 풀이, 코드 조각, 노트, 스크립트.<br>
+&nbsp;&nbsp; <a href="https://github.com/orangetw/My-CTF-Web-Challenges"><b>My-CTF-Web-Challenges</b></a> - CTF 웹 문제 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/OWASP/owasp-mstg"><b>MSTG</b></a> - 모바일 앱 보안 테스트를 위한 종합 매뉴얼인 Mobile Security Testing Guide(MSTG).<br>
+&nbsp;&nbsp; <a href="https://github.com/sdcampbell/Internal-Pentest-Playbook"><b>Internal-Pentest-Playbook</b></a> - 내부 네트워크 침투 테스트에서 가장 흔한 것들에 관한 노트.<br>
+&nbsp;&nbsp; <a href="https://github.com/streaak/keyhacks"><b>KeyHacks</b></a> - 버그 바운티 프로그램에서 유출된 API 키를 빠르게 확인하는 방법.<br>
+&nbsp;&nbsp; <a href="https://github.com/securitum/research"><b>securitum/research</b></a> - Securitum이 수행한 보안 연구의 여러 개념 증명(PoC).<br>
+&nbsp;&nbsp; <a href="https://github.com/juliocesarfort/public-pentesting-reports"><b>public-pentesting-reports</b></a> - 여러 보안 컨설팅 그룹이 공개한 침투 테스트 보고서 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/djadmin/awesome-bug-bounty"><b>awesome-bug-bounty</b></a> - 공개된 버그 바운티를 종합적으로 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/ngalongc/bug-bounty-reference"><b>bug-bounty-reference</b></a> - 버그 바운티 풀이 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/devanshbatham/Awesome-Bugbounty-Writeups"><b>Awesome-Bugbounty-Writeups</b></a> - 버그 바운티 풀이를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://pentester.land/list-of-bug-bounty-writeups.html"><b>Bug bounty writeups</b></a> - 버그 바운티 풀이 목록(2012-2020).<br>
+&nbsp;&nbsp; <a href="https://hackso.me/"><b>hackso.me</b></a> - 보안으로 떠나는 멋진 여정.<br>
 </p>
 
-##### :black_small_square: Backdoors/exploits
+##### :black_small_square: 백도어/익스플로잇
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/bartblaze/PHP-backdoors"><b>PHP-backdoors</b></a> - a collection of PHP backdoors. For educational or testing purposes only.<br>
+&nbsp;&nbsp; <a href="https://github.com/bartblaze/PHP-backdoors"><b>PHP-backdoors</b></a> - PHP 백도어 모음. 교육이나 테스트 목적으로만 사용.<br>
 </p>
 
-##### :black_small_square: Wordlists and Weak passwords
+##### :black_small_square: 단어 목록과 약한 비밀번호
 
 <p>
-&nbsp;&nbsp; <a href="https://weakpass.com/"><b>Weakpass</b></a> - for any kind of bruteforce find wordlists or unleash the power of them all at once!<br>
-&nbsp;&nbsp; <a href="https://hashes.org/"><b>Hashes.org</b></a> - is a free online hash resolving service incorporating many unparalleled techniques.<br>
-&nbsp;&nbsp; <a href="https://github.com/danielmiessler/SecLists"><b>SecLists</b></a> - collection of multiple types of lists used during security assessments, collected in one place.<br>
-&nbsp;&nbsp; <a href="https://github.com/berzerk0/Probable-Wordlists"><b>Probable-Wordlists</b></a> - sorted by probability originally created for password generation and testing.<br>
-&nbsp;&nbsp; <a href="https://wiki.skullsecurity.org/index.php?title=Passwords"><b>skullsecurity passwords</b></a> - password dictionaries and leaked passwords repository.<br>
-&nbsp;&nbsp; <a href="https://bezpieka.org/polski-slownik-premium-polish-wordlist"><b>Polish PREMIUM Dictionary</b></a> - official dictionary created by the team on the forum bezpieka.org.<b>*</b> <sup><a href="https://sourceforge.net/projects/kali-linux/files/Wordlist/">1</sup><br>
-&nbsp;&nbsp; <a href="https://github.com/insidetrust/statistically-likely-usernames"><b>statistically-likely-usernames</b></a> - wordlists for creating statistically likely username lists.<br>
+&nbsp;&nbsp; <a href="https://weakpass.com/"><b>Weakpass</b></a> - 온갖 무차별 대입에 쓸 단어 목록을 찾거나 한꺼번에 위력을 발휘하게 하기!<br>
+&nbsp;&nbsp; <a href="https://hashes.org/"><b>Hashes.org</b></a> - 독보적인 기법을 여럿 쓰는 무료 온라인 해시 해독 서비스.<br>
+&nbsp;&nbsp; <a href="https://github.com/danielmiessler/SecLists"><b>SecLists</b></a> - 보안 평가에 쓰는 여러 종류의 목록을 한곳에 모은 것.<br>
+&nbsp;&nbsp; <a href="https://github.com/berzerk0/Probable-Wordlists"><b>Probable-Wordlists</b></a> - 원래 비밀번호 생성과 테스트를 위해 만든, 확률순으로 정렬한 단어 목록.<br>
+&nbsp;&nbsp; <a href="https://wiki.skullsecurity.org/index.php?title=Passwords"><b>skullsecurity passwords</b></a> - 비밀번호 사전과 유출된 비밀번호 저장소.<br>
+&nbsp;&nbsp; <a href="https://bezpieka.org/polski-slownik-premium-polish-wordlist"><b>Polish PREMIUM Dictionary</b></a> - bezpieka.org 포럼 팀이 만든 공식 사전.<b>*</b> <sup><a href="https://sourceforge.net/projects/kali-linux/files/Wordlist/">1</sup><br>
+&nbsp;&nbsp; <a href="https://github.com/insidetrust/statistically-likely-usernames"><b>statistically-likely-usernames</b></a> - 통계적으로 그럴듯한 사용자 이름 목록을 만드는 단어 목록.<br>
 </p>
 
-##### :black_small_square: Bounty platforms
+##### :black_small_square: 버그 바운티 플랫폼
 
 <p>
-&nbsp;&nbsp; <a href="https://www.yeswehack.com/"><b>YesWeHack</b></a> - bug bounty platform with infosec jobs.<br>
-&nbsp;&nbsp; <a href="https://www.openbugbounty.org/"><b>Openbugbounty</b></a> - allows any security researcher reporting a vulnerability on any website.<br>
-&nbsp;&nbsp; <a href="https://www.hackerone.com/"><b>hackerone</b></a> - global hacker community to surface the most relevant security issues.<br>
-&nbsp;&nbsp; <a href="https://www.bugcrowd.com/"><b>bugcrowd</b></a> - crowdsourced cybersecurity for the enterprise.<br>
-&nbsp;&nbsp; <a href="https://crowdshield.com/"><b>Crowdshield</b></a> - crowdsourced security & bug bounty management.<br>
-&nbsp;&nbsp; <a href="https://www.synack.com/"><b>Synack</b></a> - crowdsourced security & bug bounty programs, crowd security intelligence platform, and more.<br>
-&nbsp;&nbsp; <a href="https://hacktrophy.com/en/"><b>Hacktrophy</b></a> - bug bounty platform.<br>
+&nbsp;&nbsp; <a href="https://www.yeswehack.com/"><b>YesWeHack</b></a> - 정보 보안 채용 정보도 있는 버그 바운티 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://www.openbugbounty.org/"><b>Openbugbounty</b></a> - 어떤 보안 연구자든 어떤 웹사이트의 취약점이든 제보할 수 있게 해 주는 곳.<br>
+&nbsp;&nbsp; <a href="https://www.hackerone.com/"><b>hackerone</b></a> - 가장 중요한 보안 문제를 드러내는 전 세계 해커 커뮤니티.<br>
+&nbsp;&nbsp; <a href="https://www.bugcrowd.com/"><b>bugcrowd</b></a> - 기업을 위한 크라우드소싱 사이버 보안.<br>
+&nbsp;&nbsp; <a href="https://crowdshield.com/"><b>Crowdshield</b></a> - 크라우드소싱 보안과 버그 바운티 관리.<br>
+&nbsp;&nbsp; <a href="https://www.synack.com/"><b>Synack</b></a> - 크라우드소싱 보안과 버그 바운티 프로그램, 크라우드 보안 인텔리전스 플랫폼 등.<br>
+&nbsp;&nbsp; <a href="https://hacktrophy.com/en/"><b>Hacktrophy</b></a> - 버그 바운티 플랫폼.<br>
 </p>
 
-##### :black_small_square: Web Training Apps (local installation)
+##### :black_small_square: 웹 훈련용 앱 (로컬 설치)
 
 <p>
-&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Vulnerable_Web_Applications_Directory_Project"><b>OWASP-VWAD</b></a> - comprehensive and well maintained registry of all known vulnerable web applications.<br>
-&nbsp;&nbsp; <a href="http://www.dvwa.co.uk/"><b>DVWA</b></a> - PHP/MySQL web application that is damn vulnerable.<br>
-&nbsp;&nbsp; <a href="https://metasploit.help.rapid7.com/docs/metasploitable-2"><b>metasploitable2</b></a> - vulnerable web application amongst security researchers.<br>
-&nbsp;&nbsp; <a href="https://github.com/rapid7/metasploitable3"><b>metasploitable3</b></a> - is a VM that is built from the ground up with a large amount of security vulnerabilities.<br>
-&nbsp;&nbsp; <a href="https://github.com/stamparm/DSVW"><b>DSVW</b></a> - is a deliberately vulnerable web application written in under 100 lines of code.<br>
-&nbsp;&nbsp; <a href="https://sourceforge.net/projects/mutillidae/"><b>OWASP Mutillidae II</b></a> - free, open source, deliberately vulnerable web-application.<br>
-&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Juice_Shop_Project"><b>OWASP Juice Shop Project</b></a> - the most bug-free vulnerable application in existence.<br>
-&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/Projects/OWASP_Node_js_Goat_Project"><b>OWASP Node js Goat Project</b></a> - OWASP Top 10 security risks apply to web apps developed using Node.js.<br>
-&nbsp;&nbsp; <a href="https://github.com/iteratec/juicy-ctf"><b>juicy-ctf</b></a> - run Capture the Flags and Security Trainings with OWASP Juice Shop.<br>
-&nbsp;&nbsp; <a href="https://github.com/OWASP/SecurityShepherd"><b>SecurityShepherd</b></a> - web and mobile application security training platform.<br>
-&nbsp;&nbsp; <a href="https://github.com/opendns/Security_Ninjas_AppSec_Training"><b>Security Ninjas</b></a> - open source application security training program.<br>
-&nbsp;&nbsp; <a href="https://github.com/rapid7/hackazon"><b>hackazon</b></a> - a modern vulnerable web app.<br>
-&nbsp;&nbsp; <a href="https://github.com/appsecco/dvna"><b>dvna</b></a> - damn vulnerable NodeJS application.<br>
-&nbsp;&nbsp; <a href="https://github.com/DefectDojo/django-DefectDojo"><b>django-DefectDojo</b></a> - is an open-source application vulnerability correlation and security orchestration tool.<br>
-&nbsp;&nbsp; <a href="https://google-gruyere.appspot.com/"><b>Google Gruyere</b></a> - web application exploits and defenses.<br>
-&nbsp;&nbsp; <a href="https://github.com/amolnaik4/bodhi"><b>Bodhi</b></a> - is a playground focused on learning the exploitation of client-side web vulnerabilities.<br>
-&nbsp;&nbsp; <a href="https://websploit.h4cker.org/"><b>Websploit</b></a> - single vm lab with the purpose of combining several vulnerable appliations in one environment.<br>
-&nbsp;&nbsp; <a href="https://github.com/vulhub/vulhub"><b>vulhub</b></a> - pre-built Vulnerable Environments based on docker-compose.<br>
-&nbsp;&nbsp; <a href="https://rhinosecuritylabs.com/aws/introducing-cloudgoat-2/"><b>CloudGoat 2</b></a> - the new & improved "Vulnerable by Design"
-AWS deployment tool.<br>
-&nbsp;&nbsp; <a href="https://github.com/globocom/secDevLabs"><b>secDevLabs</b></a> - is a laboratory for learning secure web development in a practical manner.<br>
-&nbsp;&nbsp; <a href="https://github.com/incredibleindishell/CORS-vulnerable-Lab"><b>CORS-vulnerable-Lab</b></a> - sample vulnerable code and its exploit code.<br>
-&nbsp;&nbsp; <a href="https://github.com/moloch--/RootTheBox"><b>RootTheBox</b></a> - a Game of Hackers (CTF Scoreboard & Game Manager).<br>
-&nbsp;&nbsp; <a href="https://application.security/"><b>KONTRA</b></a> - application security training (OWASP Top Web & Api).<br>
+&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Vulnerable_Web_Applications_Directory_Project"><b>OWASP-VWAD</b></a> - 알려진 모든 취약한 웹 애플리케이션을 잘 관리하는 종합 목록.<br>
+&nbsp;&nbsp; <a href="http://www.dvwa.co.uk/"><b>DVWA</b></a> - 지독하게 취약한 PHP/MySQL 웹 애플리케이션.<br>
+&nbsp;&nbsp; <a href="https://metasploit.help.rapid7.com/docs/metasploitable-2"><b>metasploitable2</b></a> - 보안 연구자들 사이에서 쓰이는 취약한 웹 애플리케이션.<br>
+&nbsp;&nbsp; <a href="https://github.com/rapid7/metasploitable3"><b>metasploitable3</b></a> - 처음부터 보안 취약점을 잔뜩 넣어 만든 VM.<br>
+&nbsp;&nbsp; <a href="https://github.com/stamparm/DSVW"><b>DSVW</b></a> - 100줄이 안 되는 코드로 만든, 일부러 취약하게 한 웹 애플리케이션.<br>
+&nbsp;&nbsp; <a href="https://sourceforge.net/projects/mutillidae/"><b>OWASP Mutillidae II</b></a> - 일부러 취약하게 만든 무료 오픈소스 웹 애플리케이션.<br>
+&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Juice_Shop_Project"><b>OWASP Juice Shop Project</b></a> - 세상에서 가장 버그 없는 취약한 애플리케이션.<br>
+&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/Projects/OWASP_Node_js_Goat_Project"><b>OWASP Node js Goat Project</b></a> - Node.js로 만든 웹 앱에 OWASP Top 10 보안 위험이 어떻게 적용되는지 보여 주는 프로젝트.<br>
+&nbsp;&nbsp; <a href="https://github.com/iteratec/juicy-ctf"><b>juicy-ctf</b></a> - OWASP Juice Shop으로 CTF와 보안 교육 진행하기.<br>
+&nbsp;&nbsp; <a href="https://github.com/OWASP/SecurityShepherd"><b>SecurityShepherd</b></a> - 웹·모바일 애플리케이션 보안 교육 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://github.com/opendns/Security_Ninjas_AppSec_Training"><b>Security Ninjas</b></a> - 오픈소스 애플리케이션 보안 교육 프로그램.<br>
+&nbsp;&nbsp; <a href="https://github.com/rapid7/hackazon"><b>hackazon</b></a> - 현대적인 취약한 웹 앱.<br>
+&nbsp;&nbsp; <a href="https://github.com/appsecco/dvna"><b>dvna</b></a> - 지독하게 취약한 NodeJS 애플리케이션.<br>
+&nbsp;&nbsp; <a href="https://github.com/DefectDojo/django-DefectDojo"><b>django-DefectDojo</b></a> - 오픈소스 애플리케이션 취약점 상관 분석·보안 오케스트레이션 도구.<br>
+&nbsp;&nbsp; <a href="https://google-gruyere.appspot.com/"><b>Google Gruyere</b></a> - 웹 애플리케이션 익스플로잇과 방어.<br>
+&nbsp;&nbsp; <a href="https://github.com/amolnaik4/bodhi"><b>Bodhi</b></a> - 클라이언트 측 웹 취약점 악용을 배우는 데 초점을 맞춘 실습장.<br>
+&nbsp;&nbsp; <a href="https://websploit.h4cker.org/"><b>Websploit</b></a> - 여러 취약한 애플리케이션을 한 환경에 모은 단일 VM 실습실.<br>
+&nbsp;&nbsp; <a href="https://github.com/vulhub/vulhub"><b>vulhub</b></a> - docker-compose 기반으로 미리 만들어 둔 취약한 환경.<br>
+&nbsp;&nbsp; <a href="https://rhinosecuritylabs.com/aws/introducing-cloudgoat-2/"><b>CloudGoat 2</b></a> - 새롭게 개선한 "설계부터 취약한"
+AWS 배포 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/globocom/secDevLabs"><b>secDevLabs</b></a> - 안전한 웹 개발을 실습으로 배우는 실습실.<br>
+&nbsp;&nbsp; <a href="https://github.com/incredibleindishell/CORS-vulnerable-Lab"><b>CORS-vulnerable-Lab</b></a> - 취약한 예제 코드와 그 익스플로잇 코드.<br>
+&nbsp;&nbsp; <a href="https://github.com/moloch--/RootTheBox"><b>RootTheBox</b></a> - 해커들의 게임(CTF 점수판과 게임 관리자).<br>
+&nbsp;&nbsp; <a href="https://application.security/"><b>KONTRA</b></a> - 애플리케이션 보안 교육(OWASP Top Web & Api).<br>
 </p>
 
-##### :black_small_square: Labs (ethical hacking platforms/trainings/CTFs)
+##### :black_small_square: 실습 (윤리적 해킹 플랫폼/훈련/CTF)
 
 <p>
-&nbsp;&nbsp; <a href="https://www.offensive-security.com/"><b>Offensive Security</b></a> - true performance-based penetration testing training for over a decade.<br>
-&nbsp;&nbsp; <a href="https://www.hackthebox.eu/"><b>Hack The Box</b></a> - online platform allowing you to test your penetration testing skills.<br>
-&nbsp;&nbsp; <a href="https://www.hacking-lab.com/index.html"><b>Hacking-Lab</b></a> - online ethical hacking, computer network and security challenge platform.<br>
-&nbsp;&nbsp; <a href="http://pwnable.kr/index.php"><b>pwnable.kr</b></a> - non-commercial wargame site which provides various pwn challenges.<br>
-&nbsp;&nbsp; <a href="https://pwnable.tw/"><b>Pwnable.tw</b></a> - is a wargame site for hackers to test and expand their binary exploiting skills.<br>
-&nbsp;&nbsp; <a href="https://picoctf.com/"><b>picoCTF</b></a> - is a free computer security game targeted at middle and high school students.<br>
-&nbsp;&nbsp; <a href="https://ctflearn.com/"><b>CTFlearn</b></a> - is an online platform built to help ethical hackers learn and practice their cybersecurity knowledge.<br>
-&nbsp;&nbsp; <a href="https://ctftime.org/"><b>ctftime</b></a> - CTF archive and a place, where you can get some another CTF-related info.<br>
-&nbsp;&nbsp; <a href="https://silesiasecuritylab.com/"><b>Silesia Security Lab</b></a> - high quality security testing services.<br>
-&nbsp;&nbsp; <a href="https://practicalpentestlabs.com/"><b>Practical Pentest Labs</b></a> - pentest lab, take your Hacking skills to the next level.<br>
-&nbsp;&nbsp; <a href="https://www.root-me.org/?lang=en"><b>Root Me</b></a> - the fast, easy, and affordable way to train your hacking skills.<br>
-&nbsp;&nbsp; <a href="https://rozwal.to/login"><b>rozwal.to</b></a> - a great platform to train your pentesting skills.<br>
-&nbsp;&nbsp; <a href="https://tryhackme.com/"><b>TryHackMe</b></a> - learning Cyber Security made easy.<br>
-&nbsp;&nbsp; <a href="https://hackxor.net/"><b>hackxor</b></a> - is a realistic web application hacking game, designed to help players of all abilities develop their skills.<br>
-&nbsp;&nbsp; <a href="http://hack-yourself-first.com/"><b>Hack Yourself First</b></a> - it's full of nasty app sec holes.<br>
-&nbsp;&nbsp; <a href="http://overthewire.org/wargames/"><b>OverTheWire</b></a> - can help you to learn and practice security concepts in the form of fun-filled games.<br>
-&nbsp;&nbsp; <a href="https://labs.wizard-security.net/"><b>Wizard Labs</b></a> - is an online Penetration Testing Lab.<br>
-&nbsp;&nbsp; <a href="https://pentesterlab.com/"><b>PentesterLab</b></a> - provides vulnerable systems that can be used to test and understand vulnerabilities.<br>
-&nbsp;&nbsp; <a href="https://ringzer0ctf.com/"><b>RingZer0</b></a> - tons of challenges designed to test and improve your hacking skills.<br>
-&nbsp;&nbsp; <a href="http://www.try2hack.nl/"><b>try2hack</b></a> - several security-oriented challenges for your entertainment.<br>
-&nbsp;&nbsp; <a href="https://www.ubeeri.com/preconfig-labs"><b>Ubeeri</b></a> - preconfigured lab environments.<br>
-&nbsp;&nbsp; <a href="https://lab.pentestit.ru/"><b>Pentestit</b></a> - emulate IT infrastructures of real companies for legal pen testing and improving pentest skills.<br>
-&nbsp;&nbsp; <a href="https://microcorruption.com/login"><b>Microcorruption</b></a> - reversal challenges done in the web interface.<br>
-&nbsp;&nbsp; <a href="https://crackmes.one/"><b>Crackmes</b></a> - download crackmes to help improve your reverse engineering skills.<br>
-&nbsp;&nbsp; <a href="https://domgo.at/cxss/intro"><b>DomGoat</b></a> - DOM XSS security learning and practicing platform.<br>
-&nbsp;&nbsp; <a href="https://chall.stypr.com"><b>Stereotyped Challenges</b></a> - upgrade your web hacking techniques today!<br>
-&nbsp;&nbsp; <a href="https://www.vulnhub.com/"><b>Vulnhub</b></a> - allows anyone to gain practical 'hands-on' experience in digital security.<br>
-&nbsp;&nbsp; <a href="https://w3challs.com/"><b>W3Challs</b></a> - is a penetration testing training platform, which offers various computer challenges.<br>
-&nbsp;&nbsp; <a href="https://ringzer0ctf.com/challenges"><b>RingZer0 CTF</b></a> - offers you tons of challenges designed to test and improve your hacking skills.<br>
-&nbsp;&nbsp; <a href="https://hack.me/"><b>Hack.me</b></a> - a platform where you can build, host and share vulnerable web apps for educational purposes.<br>
-&nbsp;&nbsp; <a href="https://www.hackthis.co.uk/levels/"><b>HackThis!</b></a> - discover how hacks, dumps and defacements are performed and secure your website.<br>
-&nbsp;&nbsp; <a href="https://www.enigmagroup.org/#"><b>Enigma Group WebApp Training</b></a> - these challenges cover the exploits listed in the OWASP Top 10 Project.<br>
-&nbsp;&nbsp; <a href="https://challenges.re/"><b>Reverse Engineering Challenges</b></a> - challenges, exercises, problems and tasks - by level, by type, and more.<br>
-&nbsp;&nbsp; <a href="https://0x00sec.org/"><b>0x00sec</b></a> - the home of the Hacker - Malware, Reverse Engineering, and Computer Science.<br>
-&nbsp;&nbsp; <a href="https://www.wechall.net/challs"><b>We Chall</b></a> - there are exist a lots of different challenge types.<br>
-&nbsp;&nbsp; <a href="https://www.hackergateway.com/"><b>Hacker Gateway</b></a> - is the go-to place for hackers who want to test their skills.<br>
-&nbsp;&nbsp; <a href="https://www.hacker101.com/"><b>Hacker101</b></a> - is a free class for web security.<br>
-&nbsp;&nbsp; <a href="https://contained.af/"><b>contained.af</b></a> - a stupid game for learning about containers, capabilities, and syscalls.<br>
-&nbsp;&nbsp; <a href="http://flaws.cloud/"><b>flAWS challenge!</b></a> - a series of levels you'll learn about common mistakes and gotchas when using AWS.<br>
-&nbsp;&nbsp; <a href="https://cybersecurity.wtf"><b>CyberSec WTF</b></a> - provides web hacking challenges derived from bounty write-ups.<br>
-&nbsp;&nbsp; <a href="https://ctfchallenge.co.uk/login"><b>CTF Challenge</b></a> - CTF Web App challenges.<br>
-&nbsp;&nbsp; <a href="https://capturetheflag.withgoogle.com"><b>gCTF</b></a> - most of the challenges used in the Google CTF 2017.<br>
-&nbsp;&nbsp; <a href="https://www.hackthissite.org/pages/index/index.php"><b>Hack This Site</b></a> - is a free, safe and legal training ground for hackers.<br>
-&nbsp;&nbsp; <a href="https://attackdefense.com"><b>Attack & Defense</b></a> - is a browser-based cloud labs.<br>
-&nbsp;&nbsp; <a href="https://cryptohack.org/"><b>Cryptohack</b></a> - a fun platform for learning modern cryptography.<br>
-&nbsp;&nbsp; <a href="https://cryptopals.com/"><b>Cryptopals</b></a> - the cryptopals crypto challenges.<br>
+&nbsp;&nbsp; <a href="https://www.offensive-security.com/"><b>Offensive Security</b></a> - 10년 넘게 실제 수행 능력 위주로 해 온 침투 테스트 교육.<br>
+&nbsp;&nbsp; <a href="https://www.hackthebox.eu/"><b>Hack The Box</b></a> - 침투 테스트 실력을 시험해 볼 수 있는 온라인 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://www.hacking-lab.com/index.html"><b>Hacking-Lab</b></a> - 온라인 윤리적 해킹, 컴퓨터 네트워크, 보안 도전 과제 플랫폼.<br>
+&nbsp;&nbsp; <a href="http://pwnable.kr/index.php"><b>pwnable.kr</b></a> - 여러 pwn 문제를 제공하는 비상업 워게임 사이트.<br>
+&nbsp;&nbsp; <a href="https://pwnable.tw/"><b>Pwnable.tw</b></a> - 해커가 바이너리 익스플로잇 실력을 시험하고 넓히는 워게임 사이트.<br>
+&nbsp;&nbsp; <a href="https://picoctf.com/"><b>picoCTF</b></a> - 중고등학생을 대상으로 한 무료 컴퓨터 보안 게임.<br>
+&nbsp;&nbsp; <a href="https://ctflearn.com/"><b>CTFlearn</b></a> - 윤리적 해커가 사이버 보안 지식을 배우고 연습하도록 만든 온라인 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://ctftime.org/"><b>ctftime</b></a> - CTF 아카이브이자 CTF 관련 정보를 얻을 수 있는 곳.<br>
+&nbsp;&nbsp; <a href="https://silesiasecuritylab.com/"><b>Silesia Security Lab</b></a> - 고품질 보안 테스트 서비스.<br>
+&nbsp;&nbsp; <a href="https://practicalpentestlabs.com/"><b>Practical Pentest Labs</b></a> - 해킹 실력을 한 단계 끌어올리는 침투 테스트 실습실.<br>
+&nbsp;&nbsp; <a href="https://www.root-me.org/?lang=en"><b>Root Me</b></a> - 해킹 실력을 빠르고 쉽고 저렴하게 기르는 방법.<br>
+&nbsp;&nbsp; <a href="https://rozwal.to/login"><b>rozwal.to</b></a> - 침투 테스트 실력을 기르기 좋은 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://tryhackme.com/"><b>TryHackMe</b></a> - 쉽게 배우는 사이버 보안.<br>
+&nbsp;&nbsp; <a href="https://hackxor.net/"><b>hackxor</b></a> - 모든 수준의 플레이어가 실력을 키우도록 설계한, 현실적인 웹 애플리케이션 해킹 게임.<br>
+&nbsp;&nbsp; <a href="http://hack-yourself-first.com/"><b>Hack Yourself First</b></a> - 고약한 애플리케이션 보안 구멍으로 가득한 사이트.<br>
+&nbsp;&nbsp; <a href="http://overthewire.org/wargames/"><b>OverTheWire</b></a> - 재미있는 게임 형식으로 보안 개념을 배우고 연습하도록 돕는 곳.<br>
+&nbsp;&nbsp; <a href="https://labs.wizard-security.net/"><b>Wizard Labs</b></a> - 온라인 침투 테스트 실습실.<br>
+&nbsp;&nbsp; <a href="https://pentesterlab.com/"><b>PentesterLab</b></a> - 취약점을 테스트하고 이해하는 데 쓸 수 있는 취약한 시스템을 제공하는 곳.<br>
+&nbsp;&nbsp; <a href="https://ringzer0ctf.com/"><b>RingZer0</b></a> - 해킹 실력을 시험하고 키우도록 설계한 수많은 도전 과제.<br>
+&nbsp;&nbsp; <a href="http://www.try2hack.nl/"><b>try2hack</b></a> - 재미로 풀어 보는 보안 중심 도전 과제 여러 개.<br>
+&nbsp;&nbsp; <a href="https://www.ubeeri.com/preconfig-labs"><b>Ubeeri</b></a> - 미리 구성한 실습 환경.<br>
+&nbsp;&nbsp; <a href="https://lab.pentestit.ru/"><b>Pentestit</b></a> - 합법적인 침투 테스트와 실력 향상을 위해 실제 기업의 IT 인프라를 흉내 낸 실습실.<br>
+&nbsp;&nbsp; <a href="https://microcorruption.com/login"><b>Microcorruption</b></a> - 웹 화면에서 푸는 리버싱 도전 과제.<br>
+&nbsp;&nbsp; <a href="https://crackmes.one/"><b>Crackmes</b></a> - 리버스 엔지니어링 실력을 키울 crackme 내려받기.<br>
+&nbsp;&nbsp; <a href="https://domgo.at/cxss/intro"><b>DomGoat</b></a> - DOM XSS 보안을 배우고 연습하는 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://chall.stypr.com"><b>Stereotyped Challenges</b></a> - 오늘 바로 웹 해킹 기술을 업그레이드하기!<br>
+&nbsp;&nbsp; <a href="https://www.vulnhub.com/"><b>Vulnhub</b></a> - 누구나 디지털 보안을 직접 '실습'으로 경험하게 해 주는 곳.<br>
+&nbsp;&nbsp; <a href="https://w3challs.com/"><b>W3Challs</b></a> - 다양한 컴퓨터 도전 과제를 제공하는 침투 테스트 교육 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://ringzer0ctf.com/challenges"><b>RingZer0 CTF</b></a> - 해킹 실력을 시험하고 키우도록 설계한 수많은 도전 과제를 제공하는 곳.<br>
+&nbsp;&nbsp; <a href="https://hack.me/"><b>Hack.me</b></a> - 교육용 취약한 웹 앱을 만들고 호스팅하고 공유하는 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://www.hackthis.co.uk/levels/"><b>HackThis!</b></a> - 해킹, 덤프, 웹사이트 변조가 어떻게 이뤄지는지 알아보고 내 웹사이트를 지키기.<br>
+&nbsp;&nbsp; <a href="https://www.enigmagroup.org/#"><b>Enigma Group WebApp Training</b></a> - OWASP Top 10 프로젝트에 나오는 익스플로잇을 다루는 도전 과제.<br>
+&nbsp;&nbsp; <a href="https://challenges.re/"><b>Reverse Engineering Challenges</b></a> - 수준별, 유형별 등으로 정리한 도전 과제, 연습 문제, 과제.<br>
+&nbsp;&nbsp; <a href="https://0x00sec.org/"><b>0x00sec</b></a> - 해커의 집 - 악성코드, 리버스 엔지니어링, 컴퓨터 과학.<br>
+&nbsp;&nbsp; <a href="https://www.wechall.net/challs"><b>We Chall</b></a> - 아주 다양한 유형의 도전 과제가 있는 곳.<br>
+&nbsp;&nbsp; <a href="https://www.hackergateway.com/"><b>Hacker Gateway</b></a> - 실력을 시험하고 싶은 해커가 찾는 곳.<br>
+&nbsp;&nbsp; <a href="https://www.hacker101.com/"><b>Hacker101</b></a> - 무료 웹 보안 강좌.<br>
+&nbsp;&nbsp; <a href="https://contained.af/"><b>contained.af</b></a> - 컨테이너, capability, 시스템 콜을 배우는 바보 같은 게임.<br>
+&nbsp;&nbsp; <a href="http://flaws.cloud/"><b>flAWS challenge!</b></a> - AWS를 쓸 때 흔한 실수와 함정을 단계별로 배우는 레벨 모음.<br>
+&nbsp;&nbsp; <a href="https://cybersecurity.wtf"><b>CyberSec WTF</b></a> - 버그 바운티 풀이에서 가져온 웹 해킹 도전 과제.<br>
+&nbsp;&nbsp; <a href="https://ctfchallenge.co.uk/login"><b>CTF Challenge</b></a> - CTF 웹 앱 도전 과제.<br>
+&nbsp;&nbsp; <a href="https://capturetheflag.withgoogle.com"><b>gCTF</b></a> - Google CTF 2017에 쓰인 문제 대부분.<br>
+&nbsp;&nbsp; <a href="https://www.hackthissite.org/pages/index/index.php"><b>Hack This Site</b></a> - 해커를 위한 무료이며 안전하고 합법적인 훈련장.<br>
+&nbsp;&nbsp; <a href="https://attackdefense.com"><b>Attack & Defense</b></a> - 브라우저 기반 클라우드 실습실.<br>
+&nbsp;&nbsp; <a href="https://cryptohack.org/"><b>Cryptohack</b></a> - 현대 암호학을 배우는 재미있는 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://cryptopals.com/"><b>Cryptopals</b></a> - cryptopals 암호 도전 과제.<br>
 </p>
 
-##### :black_small_square: CTF platforms
+##### :black_small_square: CTF 플랫폼
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/facebook/fbctf"><b>fbctf</b></a> - platform to host Capture the Flag competitions.<br>
-&nbsp;&nbsp; <a href="https://github.com/google/ctfscoreboard"><b>ctfscoreboard</b></a> - scoreboard for Capture The Flag competitions.<br>
+&nbsp;&nbsp; <a href="https://github.com/facebook/fbctf"><b>fbctf</b></a> - Capture the Flag 대회를 여는 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://github.com/google/ctfscoreboard"><b>ctfscoreboard</b></a> - Capture The Flag 대회용 점수판.<br>
 </p>
 
-##### :black_small_square: Other resources
+##### :black_small_square: 기타 자료
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/bugcrowd/bugcrowd_university"><b>Bugcrowd University</b></a> - open source education content for the researcher community.<br>
-&nbsp;&nbsp; <a href="https://github.com/rewardone/OSCPRepo"><b>OSCPRepo</b></a> - a list of resources and scripts that I have been gathering in preparation for the OSCP.<br>
-&nbsp;&nbsp; <a href="https://medium.com/@cxosmo/owasp-top-10-real-world-examples-part-1-a540c4ea2df5"><b>OWASP Top 10: Real-World Examples</b></a> - test your web apps with real-world examples (two-part series).<br>
-&nbsp;&nbsp; <a href="http://phrack.org/index.html"><b>phrack.org</b></a> - an awesome collection of articles from several respected hackers and other thinkers.<br>
-&nbsp;&nbsp; <a href="https://github.com/Gr1mmie/Practical-Ethical-Hacking-Resources"><b>Practical-Ethical-Hacking-Resources</b></a> - compilation of resources from TCM's Udemy Course.<br>
+&nbsp;&nbsp; <a href="https://github.com/bugcrowd/bugcrowd_university"><b>Bugcrowd University</b></a> - 연구자 커뮤니티를 위한 오픈소스 교육 콘텐츠.<br>
+&nbsp;&nbsp; <a href="https://github.com/rewardone/OSCPRepo"><b>OSCPRepo</b></a> - 작성자가 OSCP를 준비하며 모은 자료와 스크립트 목록.<br>
+&nbsp;&nbsp; <a href="https://medium.com/@cxosmo/owasp-top-10-real-world-examples-part-1-a540c4ea2df5"><b>OWASP Top 10: Real-World Examples</b></a> - 실제 사례로 웹 앱 테스트하기(2부작).<br>
+&nbsp;&nbsp; <a href="http://phrack.org/index.html"><b>phrack.org</b></a> - 존경받는 해커와 사상가들의 글을 모은 멋진 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/Gr1mmie/Practical-Ethical-Hacking-Resources"><b>Practical-Ethical-Hacking-Resources</b></a> - TCM의 Udemy 강좌 자료 모음.<br>
 </p>
 
 #### 매일 보는 지식과 뉴스 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
