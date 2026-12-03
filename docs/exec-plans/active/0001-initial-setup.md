@@ -14,8 +14,8 @@
 
 - 마지막 커밋: `translate/one-liners-rest` 브랜치의 `docs(ko): 셸 원라이너 3부·셸 트릭·셸 함수 번역` (PR로 병합)
 - 진행 중: 없음. README 전체 번역 완료(모든 장 전체/전체)
-- 다음 할 일: 기본 브랜치 보호 설정(저장소 주인 확인 필요), 이 저장소에서 연 세션으로 훅 동작 확인, GitHub 화면 표시 확인. 모두 끝나면 이 계획을 `completed/`로 옮김
-- 막힌 것: 브랜치 보호는 저장소 설정 변경이라 확인을 받아야 함
+- 다음 할 일: 이 저장소에서 연 세션으로 훅 동작 확인, GitHub 화면 표시 확인. 모두 끝나면 이 계획을 `completed/`로 옮김
+- 막힌 것: 없음
 
 ## 범위
 
@@ -47,7 +47,7 @@
 | 훅 (브랜치) | 첫 커밋 후 사용하는 도구에서 기본 브랜치로 전환해 `git commit --dry-run --allow-empty -m "chore(hook): 브랜치 보호 확인"`을 실행하고 기본 브랜치 직접 커밋 사유로 차단되는지 확인 | 미확인 |
 | 훅 (테스트) | 작업 브랜치에서 실패하는 테스트를 잠시 두고 응답을 끝낼 때 막히는지 | 미확인 |
 | 언어 검사·테스트 | [docs/development.md 시작하기](../../development.md#시작하기) | 검증함: pytest 8 passed, ruff check·format 통과 (로컬, PR마다 CI `test` 통과) |
-| 협업 설정 | 필수 CI 결과와 기본 브랜치 보호 설정 | CI는 PR #1~#10에서 통과. 브랜치 보호는 미확인(설정 변경 확인 필요) |
+| 협업 설정 | 필수 CI 결과와 기본 브랜치 보호 설정 | 검증함: CI는 PR #1~#10에서 통과. ruleset `main 보호`(Active, 우회 없음: 삭제·강제 푸시 금지, PR 필수(승인 0), 필수 검사 `repository`·`test`)를 2026-12-03에 만들고 `gh api repos/mooooonmin/the-book-of-secret-knowledge-ko/rules/branches/main`으로 적용을 확인 |
 | 배포 검증 | 해당 없음 (배포하지 않는 문서 저장소) | 해당 없음 |
 
 ## 결정과 남은 문제
