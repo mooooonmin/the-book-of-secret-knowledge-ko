@@ -1667,7 +1667,7 @@ _인코딩_
 
 #### 셸 원라이너 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### Table of Contents
+##### 목차
 
   * [terminal](#tool-terminal)
   * [busybox](#tool-busybox)
@@ -1726,45 +1726,45 @@ _인코딩_
 
 ##### Tool: [terminal](https://en.wikipedia.org/wiki/Linux_console)
 
-###### Reload shell without exit
+###### 종료하지 않고 셸 다시 불러오기
 
 ```bash
 exec $SHELL -l
 ```
 
-###### Close shell keeping all subprocess running
+###### 하위 프로세스를 모두 실행 중으로 둔 채 셸 닫기
 
 ```bash
 disown -a && exit
 ```
 
-###### Exit without saving shell history
+###### 셸 기록을 저장하지 않고 종료하기
 
 ```bash
 kill -9 $$
 unset HISTFILE && exit
 ```
 
-###### Perform a branching conditional
+###### 조건 분기 실행하기
 
 ```bash
 true && echo success
 false || echo failed
 ```
 
-###### Pipe stdout and stderr to separate commands
+###### stdout과 stderr를 서로 다른 명령으로 파이프하기
 
 ```bash
 some_command > >(/bin/cmd_for_stdout) 2> >(/bin/cmd_for_stderr)
 ```
 
-###### Redirect stdout and stderr each to separate files and print both to the screen
+###### stdout과 stderr를 각각 다른 파일로 보내면서 둘 다 화면에 출력하기
 
 ```bash
 (some_command 2>&1 1>&3 | tee errorlog ) 3>&1 1>&2 | tee stdoutlog
 ```
 
-###### List of commands you use most often
+###### 가장 자주 쓰는 명령 목록 보기
 
 ```bash
 history | \
@@ -1774,7 +1774,7 @@ column -c3 -s " " -t | \
 sort -nr | nl |  head -n 20
 ```
 
-###### Sterilize bash history
+###### bash 기록 정리하기
 
 ```bash
 function sterile() {
@@ -1794,68 +1794,68 @@ http.?://.+:.+@.*\
 export PROMPT_COMMAND="sterile"
 ```
 
-  > Look also: [A naive utility to censor credentials in command history](https://github.com/lbonanomi/go/blob/master/revisionist.go).
+  > 함께 보기: [A naive utility to censor credentials in command history](https://github.com/lbonanomi/go/blob/master/revisionist.go).
 
-###### Quickly backup a file
+###### 파일을 빠르게 백업하기
 
 ```bash
 cp filename{,.orig}
 ```
 
-###### Empty a file (truncate to 0 size)
+###### 파일 비우기 (크기를 0으로 자르기)
 
 ```bash
 >filename
 ```
 
-###### Delete all files in a folder that don't match a certain file extension
+###### 폴더에서 특정 확장자가 아닌 파일 모두 지우기
 
 ```bash
 rm !(*.foo|*.bar|*.baz)
 ```
 
-###### Pass multi-line string to a file
+###### 여러 줄 문자열을 파일에 넣기
 
 ```bash
-# cat  >filename ... - overwrite the file
-# cat >>filename ... - append to a file
+# cat  >filename ... - 파일 덮어쓰기
+# cat >>filename ... - 파일 끝에 덧붙이기
 cat > filename << __EOF__
 data data data
 __EOF__
 ```
 
-###### Edit a file on a remote host using vim
+###### vim으로 원격 호스트의 파일 편집하기
 
 ```bash
 vim scp://user@host//etc/fstab
 ```
 
-###### Create a directory and change into it at the same time
+###### 디렉터리를 만들고 바로 그 안으로 이동하기
 
 ```bash
 mkd() { mkdir -p "$@" && cd "$@"; }
 ```
 
-###### Convert uppercase files to lowercase files
+###### 대문자 파일 이름을 소문자로 바꾸기
 
 ```bash
 rename 'y/A-Z/a-z/' *
 ```
 
-###### Print a row of characters across the terminal
+###### 터미널 너비만큼 문자 한 줄 출력하기
 
 ```bash
 printf "%`tput cols`s" | tr ' ' '#'
 ```
 
-###### Show shell history without line numbers
+###### 줄 번호 없이 셸 기록 보기
 
 ```bash
 history | cut -c 8-
 fc -l -n 1 | sed 's/^\s*//'
 ```
 
-###### Run command(s) after exit session
+###### 세션을 종료한 뒤 명령 실행하기
 
 ```bash
 cat > /etc/profile << __EOF__
@@ -1874,19 +1874,19 @@ trap _after_logout EXIT
 __EOF__
 ```
 
-###### Generate a sequence of numbers
+###### 숫자 수열 만들기
 
 ```bash
 for ((i=1; i<=10; i+=2)) ; do echo $i ; done
-# alternative: seq 1 2 10
+# 대안: seq 1 2 10
 
 for ((i=5; i<=10; ++i)) ; do printf '%02d\n' $i ; done
-# alternative: seq -w 5 10
+# 대안: seq -w 5 10
 
 for i in {1..10} ; do echo $i ; done
 ```
 
-###### Simple Bash filewatching
+###### 간단한 Bash 파일 감시
 
 ```bash
 unset MAIL; export MAILCHECK=1; export MAILPATH='$FILE_TO_WATCH?$MESSAGE'
@@ -1896,7 +1896,7 @@ unset MAIL; export MAILCHECK=1; export MAILPATH='$FILE_TO_WATCH?$MESSAGE'
 
 ##### Tool: [busybox](https://www.busybox.net/)
 
-###### Static HTTP web server
+###### 정적 HTTP 웹 서버 띄우기
 
 ```bash
 busybox httpd -p $PORT -h $HOME [-c httpd.conf]
@@ -1906,16 +1906,16 @@ ___
 
 ##### Tool: [mount](https://en.wikipedia.org/wiki/Mount_(Unix))
 
-###### Mount a temporary ram partition
+###### 임시 램 파티션 마운트하기
 
 ```bash
 mount -t tmpfs tmpfs /mnt -o size=64M
 ```
 
-  * `-t` - filesystem type
-  * `-o` - mount options
+  * `-t` - 파일 시스템 종류
+  * `-o` - 마운트 옵션
 
-###### Remount a filesystem as read/write
+###### 파일 시스템을 읽기/쓰기로 다시 마운트하기
 
 ```bash
 mount -o remount,rw /
@@ -1925,36 +1925,36 @@ ___
 
 ##### Tool: [fuser](https://en.wikipedia.org/wiki/Fuser_(Unix))
 
-###### Show which processes use the files/directories
+###### 파일/디렉터리를 쓰는 프로세스 보기
 
 ```bash
 fuser /var/log/daemon.log
 fuser -v /home/supervisor
 ```
 
-###### Kills a process that is locking a file
+###### 파일을 잠그고 있는 프로세스 종료하기
 
 ```bash
 fuser -ki filename
 ```
 
-  * `-i` - interactive option
+  * `-i` - 대화형 옵션
 
-###### Kills a process that is locking a file with specific signal
+###### 파일을 잠그고 있는 프로세스를 특정 시그널로 종료하기
 
 ```bash
 fuser -k -HUP filename
 ```
 
-  * `--list-signals` - list available signal names
+  * `--list-signals` - 쓸 수 있는 시그널 이름 목록
 
-###### Show what PID is listening on specific port
+###### 특정 포트에서 대기 중인 PID 보기
 
 ```bash
 fuser -v 53/udp
 ```
 
-###### Show all processes using the named filesystems or block device
+###### 이름을 준 파일 시스템이나 블록 장치를 쓰는 프로세스 모두 보기
 
 ```bash
 fuser -mv /var/www
@@ -1964,55 +1964,55 @@ ___
 
 ##### Tool: [lsof](https://en.wikipedia.org/wiki/Lsof)
 
-###### Show process that use internet connection at the moment
+###### 지금 인터넷 연결을 쓰는 프로세스 보기
 
 ```bash
 lsof -P -i -n
 ```
 
-###### Show process that use specific port number
+###### 특정 포트 번호를 쓰는 프로세스 보기
 
 ```bash
 lsof -i tcp:443
 ```
 
-###### Lists all listening ports together with the PID of the associated process
+###### 대기 중인 포트를 모두 해당 프로세스 PID와 함께 나열하기
 
 ```bash
 lsof -Pan -i tcp -i udp
 ```
 
-###### List all open ports and their owning executables
+###### 열린 포트와 그 포트를 가진 실행 파일 모두 나열하기
 
 ```bash
 lsof -i -P | grep -i "listen"
 ```
 
-###### Show all open ports
+###### 열린 포트 모두 보기
 
 ```bash
 lsof -Pnl -i
 ```
 
-###### Show open ports (LISTEN)
+###### 열린 포트 보기 (LISTEN)
 
 ```bash
 lsof -Pni4 | grep LISTEN | column -t
 ```
 
-###### List all files opened by a particular command
+###### 특정 명령이 연 파일 모두 나열하기
 
 ```bash
 lsof -c "process"
 ```
 
-###### View user activity per directory
+###### 디렉터리별 사용자 활동 보기
 
 ```bash
 lsof -u username -a +D /etc
 ```
 
-###### Show 10 largest open files
+###### 가장 큰 열린 파일 10개 보기
 
 ```bash
 lsof / | \
@@ -2020,7 +2020,7 @@ awk '{ if($7 > 1048576) print $7/1048576 "MB" " " $9 " " $1 }' | \
 sort -n -u | tail | column -t
 ```
 
-###### Show current working directory of a process
+###### 프로세스의 현재 작업 디렉터리 보기
 
 ```bash
 lsof -p <PID> | grep cwd
@@ -2030,19 +2030,19 @@ ___
 
 ##### Tool: [ps](https://en.wikipedia.org/wiki/Ps_(Unix))
 
-###### Show a 4-way scrollable process tree with full details
+###### 모든 정보를 담은 4방향 스크롤 프로세스 트리 보기
 
 ```bash
 ps awwfux | less -S
 ```
 
-###### Processes per user counter
+###### 사용자별 프로세스 수 세기
 
 ```bash
 ps hax -o user | sort | uniq -c | sort -r
 ```
 
-###### Show all processes by name with main header
+###### 이름으로 프로세스를 모두 찾아 머리글과 함께 보기
 
 ```bash
 ps -lfC nginx
@@ -2052,108 +2052,108 @@ ___
 
 ##### Tool: [find](https://en.wikipedia.org/wiki/Find_(Unix))
 
-###### Find files that have been modified on your system in the past 60 minutes
+###### 지난 60분 동안 시스템에서 수정된 파일 찾기
 
 ```bash
 find / -mmin 60 -type f
 ```
 
-###### Find all files larger than 20M
+###### 20M보다 큰 파일 모두 찾기
 
 ```bash
 find / -type f -size +20M
 ```
 
-###### Find duplicate files (based on MD5 hash)
+###### 중복 파일 찾기 (MD5 해시 기준)
 
 ```bash
 find -type f -exec md5sum '{}' ';' | sort | uniq --all-repeated=separate -w 33
 ```
 
-###### Change permission only for files
+###### 파일에만 권한 바꾸기
 
 ```bash
 cd /var/www/site && find . -type f -exec chmod 766 {} \;
 cd /var/www/site && find . -type f -exec chmod 664 {} +
 ```
 
-###### Change permission only for directories
+###### 디렉터리에만 권한 바꾸기
 
 ```bash
 cd /var/www/site && find . -type d -exec chmod g+x {} \;
 cd /var/www/site && find . -type d -exec chmod g+rwx {} +
 ```
 
-###### Find files and directories for specific user/group
+###### 특정 사용자/그룹의 파일과 디렉터리 찾기
 
 ```bash
-# User:
+# 사용자:
 find . -user <username> -print
 find /etc -type f -user <username> -name "*.conf"
 
-# Group:
+# 그룹:
 find /opt -group <group>
 find /etc -type f -group <group> -iname "*.conf"
 ```
 
-###### Find files and directories for all without specific user/group
+###### 특정 사용자/그룹이 아닌 파일과 디렉터리 모두 찾기
 
 ```bash
-# User:
+# 사용자:
 find . \! -user <username> -print
 
-# Group:
+# 그룹:
 find . \! -group <group>
 ```
 
-###### Looking for files/directories that only have certain permission
+###### 특정 권한만 가진 파일/디렉터리 찾기
 
 ```bash
-# User
+# 사용자
 find . -user <username> -perm -u+rw # -rw-r--r--
 find /home -user $(whoami) -perm 777 # -rwxrwxrwx
 
-# Group:
+# 그룹:
 find /home -type d -group <group> -perm 755 # -rwxr-xr-x
 ```
 
-###### Delete older files than 60 days
+###### 60일보다 오래된 파일 지우기
 
 ```bash
 find . -type f -mtime +60 -delete
 ```
 
-###### Recursively remove all empty sub-directories from a directory
+###### 디렉터리 안의 빈 하위 디렉터리를 재귀적으로 모두 지우기
 
 ```bash
 find . -depth  -type d  -empty -exec rmdir {} \;
 ```
 
-###### How to find all hard links to a file
+###### 파일의 하드 링크 모두 찾기
 
 ```bash
 find </path/to/dir> -xdev -samefile filename
 ```
 
-###### Recursively find the latest modified files
+###### 가장 최근에 수정된 파일을 재귀적으로 찾기
 
 ```bash
 find . -type f -exec stat --format '%Y :%y %n' "{}" \; | sort -nr | cut -d: -f2- | head
 ```
 
-###### Recursively find/replace of a string with sed
+###### sed로 문자열을 재귀적으로 찾아 바꾸기
 
 ```bash
 find . -not -path '*/\.git*' -type f -print0 | xargs -0 sed -i 's/foo/bar/g'
 ```
 
-###### Recursively find/replace of a string in directories and file names
+###### 디렉터리와 파일 이름의 문자열을 재귀적으로 찾아 바꾸기
 
 ```bash
 find . -depth -name '*test*' -execdir bash -c 'mv -v "$1" "${1//foo/bar}"' _ {} \;
 ```
 
-###### Recursively find suid executables
+###### suid 실행 파일을 재귀적으로 찾기
 
 ```bash
 find / \( -perm -4000 -o -perm -2000 \) -type f -exec ls -la {} \;
@@ -2163,49 +2163,49 @@ ___
 
 ##### Tool: [top](https://en.wikipedia.org/wiki/Top_(software))
 
-###### Use top to monitor only all processes with the specific string
+###### top으로 특정 문자열이 든 프로세스만 모니터링하기
 
 ```bash
 top -p $(pgrep -d , <str>)
 ```
 
-  * `<str>` - process containing string (eg. nginx, worker)
+  * `<str>` - 이 문자열을 포함한 프로세스 (예: nginx, worker)
 
 ___
 
 ##### Tool: [vmstat](https://en.wikipedia.org/wiki/Vmstat)
 
-###### Show current system utilization (fields in kilobytes)
+###### 현재 시스템 사용률 보기 (필드 단위는 킬로바이트)
 
 ```bash
 vmstat 2 20 -t -w
 ```
 
-  * `2` - number of times with a defined time interval (delay)
-  * `20` - each execution of the command (count)
-  * `-t` - show timestamp
-  * `-w` - wide output
-  * `-S M` - output of the fields in megabytes instead of kilobytes
+  * `2` - 정한 시간 간격(지연)으로 실행할 횟수
+  * `20` - 명령 실행 한 번마다 (횟수)
+  * `-t` - 타임스탬프 표시
+  * `-w` - 넓은 출력
+  * `-S M` - 필드를 킬로바이트 대신 메가바이트로 출력
 
-###### Show current system utilization will get refreshed every 5 seconds
+###### 5초마다 새로 고침되는 현재 시스템 사용률 보기
 
 ```bash
 vmstat 5 -w
 ```
 
-###### Display report a summary of disk operations
+###### 디스크 작업 요약 보고서 보기
 
 ```bash
 vmstat -D
 ```
 
-###### Display report of event counters and memory stats
+###### 이벤트 카운터와 메모리 통계 보고서 보기
 
 ```bash
 vmstat -s
 ```
 
-###### Display report about kernel objects stored in slab layer cache
+###### slab 계층 캐시에 저장된 커널 객체 보고서 보기
 
 ```bash
 vmstat -m
@@ -2213,30 +2213,30 @@ vmstat -m
 
 ##### Tool: [iostat](https://en.wikipedia.org/wiki/Iostat)
 
-###### Show information about the CPU usage, and I/O statistics about all the partitions
+###### CPU 사용량과 모든 파티션의 I/O 통계 보기
 
 ```bash
 iostat 2 10 -t -m
 ```
 
-  * `2` - number of times with a defined time interval (delay)
-  * `10` - each execution of the command (count)
-  * `-t` - show timestamp
-  * `-m` - fields in megabytes (`-k` - in kilobytes, default)
+  * `2` - 정한 시간 간격(지연)으로 실행할 횟수
+  * `10` - 명령 실행 한 번마다 (횟수)
+  * `-t` - 타임스탬프 표시
+  * `-m` - 필드를 메가바이트로 (`-k` - 킬로바이트, 기본값)
 
-###### Show information only about the CPU utilization
+###### CPU 사용률만 보기
 
 ```bash
 iostat 2 10 -t -m -c
 ```
 
-###### Show information only about the disk utilization
+###### 디스크 사용률만 보기
 
 ```bash
 iostat 2 10 -t -m -d
 ```
 
-###### Show information only about the LVM utilization
+###### LVM 사용률만 보기
 
 ```bash
 iostat -N
@@ -2246,7 +2246,7 @@ ___
 
 ##### Tool: [strace](https://en.wikipedia.org/wiki/Strace)
 
-###### Track with child processes
+###### 하위 프로세스까지 추적하기
 
 ```bash
 # 1)
@@ -2256,33 +2256,33 @@ strace -f -p $(pidof glusterfsd)
 strace -f $(pidof php-fpm | sed 's/\([0-9]*\)/\-p \1/g')
 ```
 
-###### Track process with 30 seconds limit
+###### 30초 제한으로 프로세스 추적하기
 
 ```bash
 timeout 30 strace $(< /var/run/zabbix/zabbix_agentd.pid)
 ```
 
-###### Track processes and redirect output to a file
+###### 프로세스를 추적하고 출력을 파일로 보내기
 
 ```bash
 ps auxw | grep '[a]pache' | awk '{print " -p " $2}' | \
 xargs strace -o /tmp/strace-apache-proc.out
 ```
 
-###### Track with print time spent in each syscall and limit length of print strings
+###### 각 시스템 콜에 걸린 시간을 출력하고 출력 문자열 길이를 제한해 추적하기
 
 ```bash
 ps auxw | grep '[i]init_policy' | awk '{print " -p " $2}' | \
 xargs strace -f -e trace=network -T -s 10000
 ```
 
-###### Track the open request of a network port
+###### 네트워크 포트 열기 요청 추적하기
 
 ```bash
 strace -f -e trace=bind nc -l 80
 ```
 
-###### Track the open request of a network port (show TCP/UDP)
+###### 네트워크 포트 열기 요청 추적하기 (TCP/UDP 표시)
 
 ```bash
 strace -f -e trace=network nc -lu 80
@@ -2292,7 +2292,7 @@ ___
 
 ##### Tool: [kill](https://en.wikipedia.org/wiki/Kill_(command))
 
-###### Kill a process running on port
+###### 포트에서 실행 중인 프로세스 종료하기
 
 ```bash
 kill -9 $(lsof -i :<port> | awk '{l=$2} END {print l}')
@@ -2302,13 +2302,13 @@ ___
 
 ##### Tool: [diff](https://en.wikipedia.org/wiki/Diff)
 
-###### Compare two directory trees
+###### 두 디렉터리 트리 비교하기
 
 ```bash
 diff <(cd directory1 && find | sort) <(cd directory2 && find | sort)
 ```
 
-###### Compare output of two commands
+###### 두 명령의 출력 비교하기
 
 ```bash
 diff <(cat /etc/passwd) <(cut -f2 /etc/passwd)
@@ -2318,53 +2318,53 @@ ___
 
 ##### Tool: [vimdiff](http://vimdoc.sourceforge.net/htmldoc/diff.html)
 
-###### Highlight the exact differences, based on characters and words
+###### 문자와 단어 단위로 정확한 차이 강조하기
 
 ```bash
 vimdiff file1 file2
 ```
 
-###### Compare two JSON files
+###### 두 JSON 파일 비교하기
 
 ```bash
 vimdiff <(jq -S . A.json) <(jq -S . B.json)
 ```
 
-###### Compare Hex dump
+###### Hex 덤프 비교하기
 
 ```bash
 d(){ vimdiff <(f $1) <(f $2);};f(){ hexdump -C $1 | cut -d' ' -f3- | tr -s ' ';}; d ~/bin1 ~/bin2
 ```
 
-###### diffchar
+###### diffchar 쓰기
 
-Save [diffchar](https://raw.githubusercontent.com/vim-scripts/diffchar.vim/master/plugin/diffchar.vim) @ `~/.vim/plugins`
+[diffchar](https://raw.githubusercontent.com/vim-scripts/diffchar.vim/master/plugin/diffchar.vim)를 `~/.vim/plugins`에 저장
 
-Click `F7` to switch between diff modes
+`F7`을 눌러 diff 모드 전환
 
-Usefull `vimdiff` commands:
+유용한 `vimdiff` 명령:
 
-* `qa` to exit all windows
-* `:vertical resize 70` to resize window
-* set window width `Ctrl+W [N columns]+(Shift+)<\>`
+* `qa` 모든 창 닫고 나가기
+* `:vertical resize 70` 창 크기 바꾸기
+* 창 너비 설정 `Ctrl+W [N columns]+(Shift+)<\>`
 
 ___
 
 ##### Tool: [tail](https://en.wikipedia.org/wiki/Tail_(Unix))
 
-###### Annotate tail -f with timestamps
+###### tail -f 출력에 타임스탬프 붙이기
 
 ```bash
 tail -f file | while read ; do echo "$(date +%T.%N) $REPLY" ; done
 ```
 
-###### Analyse an Apache access log for the most common IP addresses
+###### Apache 접근 로그에서 가장 흔한 IP 주소 분석하기
 
 ```bash
 tail -10000 access_log | awk '{print $1}' | sort | uniq -c | sort -n | tail
 ```
 
-###### Analyse web server log and show only 5xx http codes
+###### 웹 서버 로그를 분석해 5xx http 코드만 보기
 
 ```bash
 tail -n 100 -f /path/to/logfile | grep "HTTP/[1-2].[0-1]\" [5]"
@@ -2374,7 +2374,7 @@ ___
 
 ##### Tool: [tar](https://en.wikipedia.org/wiki/Tar_(computing))
 
-###### System backup with exclude specific directories
+###### 특정 디렉터리를 빼고 시스템 백업하기
 
 ```bash
 cd /
@@ -2382,7 +2382,7 @@ tar -czvpf /mnt/system$(date +%d%m%Y%s).tgz --directory=/ \
 --exclude=proc/* --exclude=sys/* --exclude=dev/* --exclude=mnt/* .
 ```
 
-###### System backup with exclude specific directories (pigz)
+###### 특정 디렉터리를 빼고 시스템 백업하기 (pigz)
 
 ```bash
 cd /
@@ -2395,13 +2395,13 @@ ___
 
 ##### Tool: [dump](https://en.wikipedia.org/wiki/Dump_(program))
 
-###### System backup to file
+###### 시스템을 파일로 백업하기
 
 ```bash
 dump -y -u -f /backup/system$(date +%d%m%Y%s).lzo /
 ```
 
-###### Restore system from lzo file
+###### lzo 파일에서 시스템 복원하기
 
 ```bash
 cd /
@@ -2412,7 +2412,7 @@ ___
 
 ##### Tool: [cpulimit](http://cpulimit.sourceforge.net/)
 
-###### Limit the cpu usage of a process
+###### 프로세스의 CPU 사용량 제한하기
 
 ```bash
 cpulimit -p pid -l 50
@@ -2422,7 +2422,7 @@ ___
 
 ##### Tool: [pwdx](https://www.cyberciti.biz/faq/unix-linux-pwdx-command-examples-usage-syntax/)
 
-###### Show current working directory of a process
+###### 프로세스의 현재 작업 디렉터리 보기
 
 ```bash
 pwdx <pid>
@@ -2432,7 +2432,7 @@ ___
 
 ##### Tool: [taskset](https://www.cyberciti.biz/faq/taskset-cpu-affinity-command/)
 
-###### Start a command on only one CPU core
+###### 명령을 CPU 코어 하나에서만 실행하기
 
 ```bash
 taskset -c 0 <command>
@@ -2442,7 +2442,7 @@ ___
 
 ##### Tool: [tr](https://en.wikipedia.org/wiki/Tr_(Unix))
 
-###### Show directories in the PATH, one per line
+###### PATH의 디렉터리를 한 줄에 하나씩 보기
 
 ```bash
 tr : '\n' <<<$PATH
@@ -2452,13 +2452,13 @@ ___
 
 ##### Tool: [chmod](https://en.wikipedia.org/wiki/Chmod)
 
-###### Remove executable bit from all files in the current directory
+###### 현재 디렉터리의 모든 파일에서 실행 권한 없애기
 
 ```bash
 chmod -R -x+X *
 ```
 
-###### Restore permission for /bin/chmod
+###### /bin/chmod의 권한 되살리기
 
 ```bash
 # 1:
@@ -2477,13 +2477,13 @@ ___
 
 ##### Tool: [who](https://en.wikipedia.org/wiki/Who_(Unix))
 
-###### Find last reboot time
+###### 마지막 재부팅 시각 찾기
 
 ```bash
 who -b
 ```
 
-###### Detect a user sudo-su'd into the current shell
+###### 현재 셸에 sudo su로 들어온 사용자 알아내기
 
 ```bash
 [[ $(who -m | awk '{ print $1 }') == $(whoami) ]] || echo "You are su-ed to $(whoami)"
@@ -2493,7 +2493,7 @@ ___
 
 ##### Tool: [last](https://www.howtoforge.com/linux-last-command/)
 
-###### Was the last reboot a panic?
+###### 마지막 재부팅이 커널 패닉 때문이었는지 확인하기
 
 ```bash
 (last -x -f $(ls -1t /var/log/wtmp* | head -2 | tail -1); last -x -f /var/log/wtmp) | \
@@ -2504,13 +2504,13 @@ ___
 
 ##### Tool: [screen](https://en.wikipedia.org/wiki/GNU_Screen)
 
-###### Start screen in detached mode
+###### screen을 분리 모드로 시작하기
 
 ```bash
 screen -d -m <command>
 ```
 
-###### Attach to an existing screen session
+###### 기존 screen 세션에 붙기
 
 ```bash
 screen -r -d <pid>
@@ -2520,17 +2520,17 @@ ___
 
 ##### Tool: [script](https://en.wikipedia.org/wiki/Script_(Unix))
 
-###### Record and replay terminal session
+###### 터미널 세션을 기록하고 재생하기
 
 ```bash
-### Record session
+### 세션 기록
 # 1)
 script -t 2>~/session.time -a ~/session.log
 
 # 2)
 script --timing=session.time session.log
 
-### Replay session
+### 세션 재생
 scriptreplay --timing=session.time session.log
 ```
 
@@ -2538,7 +2538,7 @@ ___
 
 ##### Tool: [du](https://en.wikipedia.org/wiki/GNU_Screen)
 
-###### Show 20 biggest directories with 'K M G'
+###### 가장 큰 디렉터리 20개를 'K M G' 단위로 보기
 
 ```bash
 du | \
@@ -2551,7 +2551,7 @@ ___
 
 ##### Tool: [inotifywait](https://en.wikipedia.org/wiki/GNU_Screen)
 
-###### Init tool everytime a file in a directory is modified
+###### 디렉터리의 파일이 바뀔 때마다 도구 실행하기
 
 ```bash
 while true ; do inotifywait -r -e MODIFY dir/ && ls dir/ ; done;
@@ -2561,37 +2561,37 @@ ___
 
 ##### Tool: [openssl](https://www.openssl.org/)
 
-###### Testing connection to the remote host
+###### 원격 호스트 연결 테스트하기
 
 ```bash
 echo | openssl s_client -connect google.com:443 -showcerts
 ```
 
-###### Testing connection to the remote host (debug mode)
+###### 원격 호스트 연결 테스트하기 (디버그 모드)
 
 ```bash
 echo | openssl s_client -connect google.com:443 -showcerts -tlsextdebug -status
 ```
 
-###### Testing connection to the remote host (with SNI support)
+###### 원격 호스트 연결 테스트하기 (SNI 지원)
 
 ```bash
 echo | openssl s_client -showcerts -servername google.com -connect google.com:443
 ```
 
-###### Testing connection to the remote host with specific ssl version
+###### 특정 ssl 버전으로 원격 호스트 연결 테스트하기
 
 ```bash
 openssl s_client -tls1_2 -connect google.com:443
 ```
 
-###### Testing connection to the remote host with specific ssl cipher
+###### 특정 ssl 암호 스위트로 원격 호스트 연결 테스트하기
 
 ```bash
 openssl s_client -cipher 'AES128-SHA' -connect google.com:443
 ```
 
-###### Verify 0-RTT
+###### 0-RTT 확인하기
 
 ```bash
 _host="example.com"
@@ -2606,7 +2606,7 @@ openssl s_client -connect ${_host}:443 -tls1_3 -sess_out session.pem -ign_eof < 
 openssl s_client -connect ${_host}:443 -tls1_3 -sess_in session.pem -early_data req.in
 ```
 
-###### Generate private key without passphrase
+###### 암호 문구 없이 개인 키 만들기
 
 ```bash
 # _len: 2048, 4096
@@ -2614,7 +2614,7 @@ openssl s_client -connect ${_host}:443 -tls1_3 -sess_in session.pem -early_data 
 openssl genrsa -out ${_fd} ${_len} )
 ```
 
-###### Generate private key with passphrase
+###### 암호 문구가 있는 개인 키 만들기
 
 ```bash
 # _ciph: aes128, aes256
@@ -2623,14 +2623,14 @@ openssl genrsa -out ${_fd} ${_len} )
 openssl genrsa -${_ciph} -out ${_fd} ${_len} )
 ```
 
-###### Remove passphrase from private key
+###### 개인 키에서 암호 문구 없애기
 
 ```bash
 ( _fd="private.key" ; _fd_unp="private_unp.key" ; \
 openssl rsa -in ${_fd} -out ${_fd_unp} )
 ```
 
-###### Encrypt existing private key with a passphrase
+###### 기존 개인 키를 암호 문구로 암호화하기
 
 ```bash
 # _ciph: aes128, aes256
@@ -2638,44 +2638,44 @@ openssl rsa -in ${_fd} -out ${_fd_unp} )
 openssl rsa -${_ciph} -in ${_fd} -out ${_fd_pass}
 ```
 
-###### Check private key
+###### 개인 키 점검하기
 
 ```bash
 ( _fd="private.key" ; \
 openssl rsa -check -in ${_fd} )
 ```
 
-###### Get public key from private key
+###### 개인 키에서 공개 키 얻기
 
 ```bash
 ( _fd="private.key" ; _fd_pub="public.key" ; \
 openssl rsa -pubout -in ${_fd} -out ${_fd_pub} )
 ```
 
-###### Generate private key and CSR
+###### 개인 키와 CSR 만들기
 
 ```bash
 ( _fd="private.key" ; _fd_csr="request.csr" ; _len="2048" ; \
 openssl req -out ${_fd_csr} -new -newkey rsa:${_len} -nodes -keyout ${_fd} )
 ```
 
-###### Generate CSR
+###### CSR 만들기
 
 ```bash
 ( _fd="private.key" ; _fd_csr="request.csr" ; \
 openssl req -out ${_fd_csr} -new -key ${_fd} )
 ```
 
-###### Generate CSR (metadata from existing certificate)
+###### CSR 만들기 (기존 인증서의 메타데이터 사용)
 
-  > Where `private.key` is the existing private key. As you can see you do not generate this CSR from your certificate (public key). Also you do not generate the "same" CSR, just a new one to request a new certificate.
+  > `private.key`는 기존 개인 키입니다. 보다시피 이 CSR은 인증서(공개 키)로 만드는 것이 아닙니다. 또 "같은" CSR을 만드는 것도 아니고, 새 인증서를 요청할 새 CSR을 만드는 것입니다.
 
 ```bash
 ( _fd="private.key" ; _fd_csr="request.csr" ; _fd_crt="cert.crt" ; \
 openssl x509 -x509toreq -in ${_fd_crt} -out ${_fd_csr} -signkey ${_fd} )
 ```
 
-###### Generate CSR with -config param
+###### -config 파라미터로 CSR 만들기
 
 ```bash
 ( _fd="private.key" ; _fd_csr="request.csr" ; \
@@ -2708,7 +2708,7 @@ __EOF__
 ))
 ```
 
-Other values in `[ dn ]`:
+`[ dn ]`에 넣을 수 있는 다른 값:
 
 ```
 countryName            = "DE"                     # C=
@@ -2723,7 +2723,7 @@ commonName             = "example.com"            # CN=
 emailAddress           = "webmaster@example.com"  # CN/emailAddress=
 ```
 
-Example of `oids` (you'll probably also have to make OpenSSL know about the new fields required for EV by adding the following under `[new_oids]`):
+`oids` 예 (EV에 필요한 새 필드를 OpenSSL이 알게 하려면 `[new_oids]` 아래에 다음을 추가해야 할 수도 있습니다):
 
 ```
 [req]
@@ -2735,7 +2735,7 @@ postalCode = 2.5.4.17
 streetAddress = 2.5.4.9
 ```
 
-Full example:
+전체 예:
 
 ```bash
 ( _fd="private.key" ; _fd_csr="request.csr" ; \
@@ -2778,7 +2778,7 @@ __EOF__
 ))
 ```
 
-For more information please look at these great explanations:
+자세한 내용은 다음의 훌륭한 설명을 참고하세요:
 
 - [RFC 5280](https://tools.ietf.org/html/rfc5280)
 - [How to create multidomain certificates using config files](https://apfelboymchen.net/gnu/notes/openssl%20multidomain%20with%20config%20files.html)
@@ -2788,24 +2788,24 @@ For more information please look at these great explanations:
 - [Object Identifiers (OIDs)](https://www.alvestrand.no/objectid/)
 - [openssl objects.txt](https://github.com/openssl/openssl/blob/master/crypto/objects/objects.txt)
 
-###### List available EC curves
+###### 쓸 수 있는 EC 곡선 나열하기
 
 ```bash
 openssl ecparam -list_curves
 ```
 
-###### Print ECDSA private and public keys
+###### ECDSA 개인 키와 공개 키 출력하기
 
 ```bash
 ( _fd="private.key" ; \
 openssl ec -in ${_fd} -noout -text )
 
-# For x25519 only extracting public key
+# x25519는 공개 키만 추출
 ( _fd="private.key" ; _fd_pub="public.key" ; \
 openssl pkey -in ${_fd} -pubout -out ${_fd_pub} )
 ```
 
-###### Generate ECDSA private key
+###### ECDSA 개인 키 만들기
 
 ```bash
 # _curve: prime256v1, secp521r1, secp384r1
@@ -2817,7 +2817,7 @@ openssl ecparam -out ${_fd} -name ${_curve} -genkey )
 openssl genpkey -algorithm ${_curve} -out ${_fd} )
 ```
 
-###### Generate private key and CSR (ECC)
+###### 개인 키와 CSR 만들기 (ECC)
 
 ```bash
 # _curve: prime256v1, secp521r1, secp384r1
@@ -2826,7 +2826,7 @@ openssl ecparam -out ${_fd} -name ${_curve} -genkey ; \
 openssl req -new -key ${_fd} -out ${_fd_csr} -sha256 )
 ```
 
-###### Generate self-signed certificate
+###### 자체 서명 인증서 만들기
 
 ```bash
 # _len: 2048, 4096
@@ -2835,7 +2835,7 @@ openssl req -newkey rsa:${_len} -nodes \
 -keyout ${_fd} -x509 -days ${_days} -out ${_fd_out} )
 ```
 
-###### Generate self-signed certificate from existing private key
+###### 기존 개인 키로 자체 서명 인증서 만들기
 
 ```bash
 # _len: 2048, 4096
@@ -2844,7 +2844,7 @@ openssl req -key ${_fd} -nodes \
 -x509 -days ${_days} -out ${_fd_out} )
 ```
 
-###### Generate self-signed certificate from existing private key and csr
+###### 기존 개인 키와 CSR로 자체 서명 인증서 만들기
 
 ```bash
 # _len: 2048, 4096
@@ -2853,65 +2853,65 @@ openssl x509 -signkey ${_fd} -nodes \
 -in ${_fd_csr} -req -days ${_days} -out ${_fd_out} )
 ```
 
-###### Generate DH public parameters
+###### DH 공개 파라미터 만들기
 
 ```bash
 ( _dh_size="2048" ; \
 openssl dhparam -out /etc/nginx/ssl/dhparam_${_dh_size}.pem "$_dh_size" )
 ```
 
-###### Display DH public parameters
+###### DH 공개 파라미터 보기
 
 ```bash
 openssl pkeyparam -in dhparam.pem -text
 ```
 
-###### Extract private key from pfx
+###### pfx에서 개인 키 추출하기
 
 ```bash
 ( _fd_pfx="cert.pfx" ; _fd_key="key.pem" ; \
 openssl pkcs12 -in ${_fd_pfx} -nocerts -nodes -out ${_fd_key} )
 ```
 
-###### Extract private key and certs from pfx
+###### pfx에서 개인 키와 인증서 추출하기
 
 ```bash
 ( _fd_pfx="cert.pfx" ; _fd_pem="key_certs.pem" ; \
 openssl pkcs12 -in ${_fd_pfx} -nodes -out ${_fd_pem} )
 ```
 
-###### Extract certs from p7b
+###### p7b에서 인증서 추출하기
 
 ```bash
-# PKCS#7 file doesn't include private keys.
+# PKCS#7 파일에는 개인 키가 들어 있지 않습니다.
 ( _fd_p7b="cert.p7b" ; _fd_pem="cert.pem" ; \
 openssl pkcs7 -inform DER -outform PEM -in ${_fd_p7b} -print_certs > ${_fd_pem})
-# or:
+# 또는:
 openssl pkcs7 -print_certs -in -in ${_fd_p7b} -out ${_fd_pem})
 ```
 
-###### Convert DER to PEM
+###### DER을 PEM으로 바꾸기
 
 ```bash
 ( _fd_der="cert.crt" ; _fd_pem="cert.pem" ; \
 openssl x509 -in ${_fd_der} -inform der -outform pem -out ${_fd_pem} )
 ```
 
-###### Convert PEM to DER
+###### PEM을 DER로 바꾸기
 
 ```bash
 ( _fd_der="cert.crt" ; _fd_pem="cert.pem" ; \
 openssl x509 -in ${_fd_pem} -outform der -out ${_fd_der} )
 ```
 
-###### Verification of the private key
+###### 개인 키 검증하기
 
 ```bash
 ( _fd="private.key" ; \
 openssl rsa -noout -text -in ${_fd} )
 ```
 
-###### Verification of the public key
+###### 공개 키 검증하기
 
 ```bash
 # 1)
@@ -2924,28 +2924,28 @@ openssl rsa -inform PEM -noout -in ${_fd} &> /dev/null ; \
 if [ $? = 0 ] ; then echo -en "OK\n" ; fi )
 ```
 
-###### Verification of the certificate
+###### 인증서 검증하기
 
 ```bash
 ( _fd="certificate.crt" ; # format: pem, cer, crt \
 openssl x509 -noout -text -in ${_fd} )
 ```
 
-###### Verification of the CSR
+###### CSR 검증하기
 
 ```bash
 ( _fd_csr="request.csr" ; \
 openssl req -text -noout -in ${_fd_csr} )
 ```
 
-###### Check the private key and the certificate are match
+###### 개인 키와 인증서가 짝이 맞는지 확인하기
 
 ```bash
 (openssl rsa -noout -modulus -in private.key | openssl md5 ; \
 openssl x509 -noout -modulus -in certificate.crt | openssl md5) | uniq
 ```
 
-###### Check the private key and the CSR are match
+###### 개인 키와 CSR이 짝이 맞는지 확인하기
 
 ```bash
 (openssl rsa -noout -modulus -in private.key | openssl md5 ; \
@@ -2956,28 +2956,28 @@ ___
 
 ##### Tool: [secure-delete](https://wiki.archlinux.org/index.php/Securely_wipe_disk)
 
-###### Secure delete with shred
+###### shred로 안전하게 지우기
 
 ```bash
 shred -vfuz -n 10 file
 shred --verbose --random-source=/dev/urandom -n 1 /dev/sda
 ```
 
-###### Secure delete with scrub
+###### scrub으로 안전하게 지우기
 
 ```bash
 scrub -p dod /dev/sda
 scrub -p dod -r file
 ```
 
-###### Secure delete with badblocks
+###### badblocks로 안전하게 지우기
 
 ```bash
 badblocks -s -w -t random -v /dev/sda
 badblocks -c 10240 -s -w -t random -v /dev/sda
 ```
 
-###### Secure delete with secure-delete
+###### secure-delete로 안전하게 지우기
 
 ```bash
 srm -vz /tmp/file
@@ -2990,14 +2990,14 @@ ___
 
 ##### Tool: [dd](https://en.wikipedia.org/wiki/Dd_(Unix))
 
-###### Show dd status every so often
+###### dd 진행 상태를 주기적으로 보기
 
 ```bash
 dd <dd_params> status=progress
 watch --interval 5 killall -USR1 dd
 ```
 
-###### Redirect output to a file with dd
+###### dd로 출력을 파일로 보내기
 
 ```bash
 echo "string" | dd of=filename
@@ -3007,43 +3007,43 @@ ___
 
 ##### Tool: [gpg](https://www.gnupg.org/)
 
-###### Export public key
+###### 공개 키 내보내기
 
 ```bash
 gpg --export --armor "<username>" > username.pkey
 ```
 
-  * `--export` - export all keys from all keyrings or specific key
-  * `-a|--armor` - create ASCII armored output
+  * `--export` - 모든 키링의 모든 키 또는 특정 키 내보내기
+  * `-a|--armor` - ASCII armor 형식으로 출력
 
-###### Encrypt file
+###### 파일 암호화하기
 
 ```bash
 gpg -e -r "<username>" dump.sql
 ```
 
-  * `-e|--encrypt` - encrypt data
-  * `-r|--recipient` - encrypt for specific <username>
+  * `-e|--encrypt` - 데이터 암호화
+  * `-r|--recipient` - 특정 <username>을 수신자로 암호화
 
-###### Decrypt file
+###### 파일 복호화하기
 
 ```bash
 gpg -o dump.sql -d dump.sql.gpg
 ```
 
-  * `-o|--output` - use as output file
-  * `-d|--decrypt` - decrypt data (default)
+  * `-o|--output` - 출력 파일로 사용
+  * `-d|--decrypt` - 데이터 복호화 (기본값)
 
-###### Search recipient
+###### 수신자 찾기
 
 ```bash
 gpg --keyserver hkp://keyserver.ubuntu.com --search-keys "<username>"
 ```
 
-  * `--keyserver` - set specific key server
-  * `--search-keys` - search for keys on a key server
+  * `--keyserver` - 키 서버 지정
+  * `--search-keys` - 키 서버에서 키 검색
 
-###### List all of the packets in an encrypted file
+###### 암호화된 파일의 모든 패킷 나열하기
 
 ```bash
 gpg --batch --list-packets archive.gpg
@@ -3054,25 +3054,25 @@ ___
 
 ##### Tool: [system-other](https://github.com/trimstray/the-book-of-secret-knowledge#tool-system-other)
 
-###### Reboot system from init
+###### init으로 시스템 재부팅하기
 
 ```bash
 exec /sbin/init 6
 ```
 
-###### Init system from single user mode
+###### 단일 사용자 모드에서 시스템 초기화하기
 
 ```bash
 exec /sbin/init
 ```
 
-###### Show current working directory of a process
+###### 프로세스의 현재 작업 디렉터리 보기
 
 ```bash
 readlink -f /proc/<PID>/cwd
 ```
 
-###### Show actual pathname of the executed command
+###### 실행된 명령의 실제 경로 보기
 
 ```bash
 readlink -f /proc/<PID>/exe
