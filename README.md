@@ -117,273 +117,273 @@ GitHub는 커밋의 [RSS/Atom](https://github.com/trimstray/the-book-of-secret-k
 
 #### CLI 도구 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### :black_small_square: Shells
+##### :black_small_square: 셸
 
 <p>
-&nbsp;&nbsp; <a href="https://www.gnu.org/software/bash/"><b>GNU Bash</b></a> - is an sh-compatible shell that incorporates useful features from the Korn shell and C shell.<br>
-&nbsp;&nbsp; <a href="https://www.zsh.org/"><b>Zsh</b></a> - is a shell designed for interactive use, although it is also a powerful scripting language.<br>
-&nbsp;&nbsp; <a href="https://tcl-lang.org/"><b>tclsh</b></a> - is a very powerful cross-platform shell, suitable for a huge range of uses.<br>
-&nbsp;&nbsp; <a href="https://github.com/Bash-it/bash-it"><b>bash-it</b></a> - is a framework for using, developing and maintaining shell scripts and custom commands.<br>
-&nbsp;&nbsp; <a href="https://ohmyz.sh/"><b>Oh My ZSH!</b></a> - is the best framework for managing your Zsh configuration.<br>
-&nbsp;&nbsp; <a href="https://github.com/oh-my-fish/oh-my-fish"><b>Oh My Fish</b></a> - the Fishshell framework.<br>
-&nbsp;&nbsp; <a href="https://github.com/starship/starship"><b>Starship</b></a> - the cross-shell prompt written in Rust.<br>
-&nbsp;&nbsp; <a href="https://github.com/romkatv/powerlevel10k"><b>powerlevel10k</b></a> - is a fast reimplementation of Powerlevel9k ZSH theme.<br>
+&nbsp;&nbsp; <a href="https://www.gnu.org/software/bash/"><b>GNU Bash</b></a> - Korn 셸과 C 셸의 유용한 기능을 담은 sh 호환 셸.<br>
+&nbsp;&nbsp; <a href="https://www.zsh.org/"><b>Zsh</b></a> - 대화형으로 쓰도록 설계했지만 강력한 스크립트 언어이기도 한 셸.<br>
+&nbsp;&nbsp; <a href="https://tcl-lang.org/"><b>tclsh</b></a> - 아주 다양한 용도에 맞는, 매우 강력한 크로스 플랫폼 셸.<br>
+&nbsp;&nbsp; <a href="https://github.com/Bash-it/bash-it"><b>bash-it</b></a> - 셸 스크립트와 사용자 정의 명령을 쓰고 개발하고 관리하는 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://ohmyz.sh/"><b>Oh My ZSH!</b></a> - Zsh 설정을 관리하는 최고의 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://github.com/oh-my-fish/oh-my-fish"><b>Oh My Fish</b></a> - Fish 셸 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://github.com/starship/starship"><b>Starship</b></a> - Rust로 만든, 여러 셸에서 쓰는 프롬프트.<br>
+&nbsp;&nbsp; <a href="https://github.com/romkatv/powerlevel10k"><b>powerlevel10k</b></a> - Powerlevel9k ZSH 테마를 빠르게 다시 구현한 것.<br>
 </p>
 
-##### :black_small_square: Shell plugins
+##### :black_small_square: 셸 플러그인
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/rupa/z"><b>z</b></a> - tracks the folder you use the most and allow you to jump, without having to type the whole path.<br>
-&nbsp;&nbsp; <a href="https://github.com/junegunn/fzf"><b>fzf</b></a> - is a general-purpose command-line fuzzy finder.<br>
-&nbsp;&nbsp; <a href="https://github.com/zsh-users/zsh-autosuggestions"><b>zsh-autosuggestions</b></a> - Fish-like autosuggestions for Zsh.<br>
-&nbsp;&nbsp; <a href="https://github.com/zsh-users/zsh-syntax-highlighting"><b>zsh-syntax-highlighting</b></a> - Fish shell like syntax highlighting for Zsh.<br>
-&nbsp;&nbsp; <a href="https://github.com/unixorn/awesome-zsh-plugins"><b>Awesome ZSH Plugins</b></a> - A list of frameworks, plugins, themes and tutorials for ZSH.<br>
+&nbsp;&nbsp; <a href="https://github.com/rupa/z"><b>z</b></a> - 가장 자주 쓰는 폴더를 기억해, 전체 경로를 입력하지 않고 바로 이동하게 해 주는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/junegunn/fzf"><b>fzf</b></a> - 범용 명령줄 퍼지 검색 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/zsh-users/zsh-autosuggestions"><b>zsh-autosuggestions</b></a> - Zsh에서 Fish처럼 자동 제안을 보여 주는 플러그인.<br>
+&nbsp;&nbsp; <a href="https://github.com/zsh-users/zsh-syntax-highlighting"><b>zsh-syntax-highlighting</b></a> - Zsh에서 Fish 셸처럼 문법을 강조해 주는 플러그인.<br>
+&nbsp;&nbsp; <a href="https://github.com/unixorn/awesome-zsh-plugins"><b>Awesome ZSH Plugins</b></a> - ZSH 프레임워크, 플러그인, 테마, 튜토리얼 목록.<br>
 </p>
 
-##### :black_small_square: Managers
+##### :black_small_square: 관리자
 
 <p>
-&nbsp;&nbsp; <a href="https://midnight-commander.org/"><b>Midnight Commander</b></a> - is a visual file manager, licensed under GNU General Public License.<br>
-&nbsp;&nbsp; <a href="https://github.com/ranger/ranger"><b>ranger</b></a> - is a VIM-inspired filemanager for the console.<br>
-&nbsp;&nbsp; <a href="https://github.com/jarun/nnn"><b>nnn</b></a> - is a tiny, lightning fast, feature-packed file manager.<br>
-&nbsp;&nbsp; <a href="https://www.gnu.org/software/screen/"><b>screen</b></a> - is a full-screen window manager that multiplexes a physical terminal.<br>
-&nbsp;&nbsp; <a href="https://github.com/tmux/tmux/wiki"><b>tmux</b></a> - is a terminal multiplexer, lets you switch easily between several programs in one terminal.<br>
-&nbsp;&nbsp; <a href="https://github.com/peikk0/tmux-cssh"><b>tmux-cssh</b></a> - is a tool to set comfortable and easy to use functionality tmux-sessions.<br>
+&nbsp;&nbsp; <a href="https://midnight-commander.org/"><b>Midnight Commander</b></a> - GNU General Public License로 배포하는 시각적 파일 관리자.<br>
+&nbsp;&nbsp; <a href="https://github.com/ranger/ranger"><b>ranger</b></a> - VIM에서 영감을 받은 콘솔용 파일 관리자.<br>
+&nbsp;&nbsp; <a href="https://github.com/jarun/nnn"><b>nnn</b></a> - 작고 매우 빠르며 기능이 풍부한 파일 관리자.<br>
+&nbsp;&nbsp; <a href="https://www.gnu.org/software/screen/"><b>screen</b></a> - 물리 터미널 하나를 여러 개로 나눠 쓰는 전체 화면 창 관리자.<br>
+&nbsp;&nbsp; <a href="https://github.com/tmux/tmux/wiki"><b>tmux</b></a> - 터미널 하나에서 여러 프로그램을 쉽게 오가게 해 주는 터미널 멀티플렉서.<br>
+&nbsp;&nbsp; <a href="https://github.com/peikk0/tmux-cssh"><b>tmux-cssh</b></a> - tmux 세션을 편하고 쉽게 쓰는 기능을 설정하는 도구.<br>
 </p>
 
-##### :black_small_square: Text editors
+##### :black_small_square: 텍스트 편집기
 
 <p>
-&nbsp;&nbsp; <a href="http://ex-vi.sourceforge.net/"><b>vi</b></a> - is one of the most common text editors on Unix.<br>
-&nbsp;&nbsp; <a href="https://www.vim.org/"><b>vim</b></a> - is a highly configurable text editor.<br>
-&nbsp;&nbsp; <a href="https://www.gnu.org/software/emacs/"><b>emacs</b></a> - is an extensible, customizable, free/libre text editor, and more.<br>
-&nbsp;&nbsp; <a href="https://github.com/zyedidia/micro"><b>micro</b></a> - is a modern and intuitive terminal-based text editor.<br>
-&nbsp;&nbsp; <a href="https://neovim.io/"><b>neovim</b></a> - is a free open source, powerful, extensible and usable code editor.<br>
-&nbsp;&nbsp; <a href="https://www.spacemacs.org/"><b>spacemacs</b></a> - a community-driven Emacs distribution.<br>
-&nbsp;&nbsp; <a href="https://spacevim.org/"><b>spacevim</b></a> - a community-driven vim distribution.<br>
+&nbsp;&nbsp; <a href="http://ex-vi.sourceforge.net/"><b>vi</b></a> - Unix에서 가장 흔한 텍스트 편집기 가운데 하나.<br>
+&nbsp;&nbsp; <a href="https://www.vim.org/"><b>vim</b></a> - 설정을 폭넓게 바꿀 수 있는 텍스트 편집기.<br>
+&nbsp;&nbsp; <a href="https://www.gnu.org/software/emacs/"><b>emacs</b></a> - 확장하고 원하는 대로 바꿀 수 있는 자유 텍스트 편집기, 그 이상.<br>
+&nbsp;&nbsp; <a href="https://github.com/zyedidia/micro"><b>micro</b></a> - 현대적이고 직관적인 터미널 기반 텍스트 편집기.<br>
+&nbsp;&nbsp; <a href="https://neovim.io/"><b>neovim</b></a> - 자유 오픈소스이며 강력하고 확장 가능한, 쓰기 좋은 코드 편집기.<br>
+&nbsp;&nbsp; <a href="https://www.spacemacs.org/"><b>spacemacs</b></a> - 커뮤니티가 만들어 가는 Emacs 배포판.<br>
+&nbsp;&nbsp; <a href="https://spacevim.org/"><b>spacevim</b></a> - 커뮤니티가 만들어 가는 vim 배포판.<br>
 </p>
 
-##### :black_small_square: Files and directories
+##### :black_small_square: 파일과 디렉터리
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/sharkdp/fd"><b>fd</b></a> - is a simple, fast and user-friendly alternative to find.<br>
-&nbsp;&nbsp; <a href="https://dev.yorhel.nl/ncdu"><b>ncdu</b></a> - is an easy to use, fast disk usage analyzer.<br>
+&nbsp;&nbsp; <a href="https://github.com/sharkdp/fd"><b>fd</b></a> - find를 대신하는 간단하고 빠르며 쓰기 쉬운 도구.<br>
+&nbsp;&nbsp; <a href="https://dev.yorhel.nl/ncdu"><b>ncdu</b></a> - 쓰기 쉽고 빠른 디스크 사용량 분석기.<br>
 </p>
 
-##### :black_small_square: Network
+##### :black_small_square: 네트워크
 
 <p>
-&nbsp;&nbsp; <a href="https://www.putty.org/"><b>PuTTY</b></a> - is an SSH and telnet client, developed originally by Simon Tatham.<br>
-&nbsp;&nbsp; <a href="https://mosh.org/"><b>Mosh</b></a> - is a SSH wrapper designed to keep a SSH session alive over a volatile connection.<br>
-&nbsp;&nbsp; <a href="https://eternalterminal.dev/"><b>Eternal Terminal</b></a> - enables mouse-scrolling and tmux commands inside the SSH session.<br>
-&nbsp;&nbsp; <a href="https://nmap.org/"><b>nmap</b></a> - is a free and open source (license) utility for network discovery and security auditing.<br>
-&nbsp;&nbsp; <a href="https://github.com/zmap/zmap"><b>zmap</b></a> - is a fast single packet network scanner designed for Internet-wide network surveys.<br>
-&nbsp;&nbsp; <a href="https://github.com/RustScan/RustScan"><b>Rust Scan</b></a> - to find all open ports faster than Nmap.<br>
-&nbsp;&nbsp; <a href="https://github.com/robertdavidgraham/masscan"><b>masscan</b></a> - is the fastest Internet port scanner, spews SYN packets asynchronously.<br>
-&nbsp;&nbsp; <a href="https://github.com/gvb84/pbscan"><b>pbscan</b></a> - is a faster and more efficient stateless SYN scanner and banner grabber.<br>
-&nbsp;&nbsp; <a href="http://www.hping.org/"><b>hping</b></a> - is a command-line oriented TCP/IP packet assembler/analyzer.<br>
-&nbsp;&nbsp; <a href="https://github.com/traviscross/mtr"><b>mtr</b></a> - is a tool that combines the functionality of the 'traceroute' and 'ping' programs in a single tool.<br>
-&nbsp;&nbsp; <a href="https://github.com/mehrdadrad/mylg"><b>mylg</b></a> - utility which combines the functions of the different network probes in one diagnostic tool.<br>
-&nbsp;&nbsp; <a href="http://netcat.sourceforge.net/"><b>netcat</b></a> - utility which reads and writes data across network connections, using the TCP/IP protocol.<br>
-&nbsp;&nbsp; <a href="http://www.dest-unreach.org/socat/"><b>socat</b></a> - utility which transfers data between two objects.<br>
-&nbsp;&nbsp; <a href="https://www.tcpdump.org/"><b>tcpdump</b></a> - is a powerful command-line packet analyzer.<br>
-&nbsp;&nbsp; <a href="https://www.wireshark.org/docs/man-pages/tshark.html"><b>tshark</b></a> - is a tool that allows us to dump and analyze network traffic (wireshark cli).<br>
-&nbsp;&nbsp; <a href="https://termshark.io/"><b>Termshark</b></a> - is a simple terminal user-interface for tshark.<br>
-&nbsp;&nbsp; <a href="https://github.com/jpr5/ngrep"><b>ngrep</b></a> - is like GNU grep applied to the network layer.<br>
-&nbsp;&nbsp; <a href="http://netsniff-ng.org/"><b>netsniff-ng</b></a> - is a Swiss army knife for your daily Linux network plumbing if you will.<br>
-&nbsp;&nbsp; <a href="https://github.com/mechpen/sockdump"><b>sockdump</b></a> - dump unix domain socket traffic.<br>
-&nbsp;&nbsp; <a href="https://github.com/google/stenographer"><b>stenographer</b></a> - is a packet capture solution which aims to quickly spool all packets to disk.<br>
-&nbsp;&nbsp; <a href="https://github.com/sachaos/tcpterm"><b>tcpterm</b></a> - visualize packets in TUI.<br>
-&nbsp;&nbsp; <a href="https://github.com/tgraf/bmon"><b>bmon</b></a> - is a monitoring and debugging tool to capture networking related statistics and prepare them visually.<br>
-&nbsp;&nbsp; <a href="http://iptraf.seul.org/2.6/manual.html#installation"><b>iptraf-ng</b></a> - is a console-based network monitoring program for Linux that displays information about IP traffic.<br>
-&nbsp;&nbsp; <a href="https://github.com/vergoh/vnstat"><b>vnstat</b></a> - is a network traffic monitor for Linux and BSD.<br>
-&nbsp;&nbsp; <a href="https://iperf.fr/"><b>iPerf3</b></a> - is a tool for active measurements of the maximum achievable bandwidth on IP networks.<br>
-&nbsp;&nbsp; <a href="https://github.com/Microsoft/Ethr"><b>ethr</b></a> - is a Network Performance Measurement Tool for TCP, UDP & HTTP.<br>
-&nbsp;&nbsp; <a href="https://github.com/jwbensley/Etherate"><b>Etherate</b></a> - is a Linux CLI based Ethernet and MPLS traffic testing tool.<br>
-&nbsp;&nbsp; <a href="https://github.com/mpolden/echoip"><b>echoip</b></a> - is a IP address lookup service.<br>
-&nbsp;&nbsp; <a href="https://github.com/troglobit/nemesis"><b>Nemesis</b></a> - packet manipulation CLI tool; craft and inject packets of several protocols.<br>
-&nbsp;&nbsp; <a href="https://github.com/packetfu/packetfu"><b>packetfu</b></a> - a mid-level packet manipulation library for Ruby.<br>
-&nbsp;&nbsp; <a href="https://scapy.net/"><b>Scapy</b></a> - packet manipulation library; forge, send, decode, capture packets of a wide number of protocols.<br>
-&nbsp;&nbsp; <a href="https://github.com/SecureAuthCorp/impacket"><b>impacket</b></a> - is a collection of Python classes for working with network protocols.<br>
-&nbsp;&nbsp; <a href="https://github.com/arthepsy/ssh-audit"><b>ssh-audit</b></a> - is a tool for SSH server auditing.<br>
-&nbsp;&nbsp; <a href="https://aria2.github.io/"><b>aria2</b></a> - is a lightweight multi-protocol & multi-source command-line download utility.<br>
-&nbsp;&nbsp; <a href="https://github.com/x-way/iptables-tracer"><b>iptables-tracer</b></a> - observe the path of packets through the iptables chains.<br>
-&nbsp;&nbsp; <a href="https://github.com/proabiral/inception"><b>inception</b></a> - a highly configurable tool to check for whatever you like against any number of hosts.<br>
-&nbsp;&nbsp; <a href="https://mremoteng.org/"><b>mRemoteNG</b></a> - a fork of mRemote, multi-tabbed PuTTy on steroids!<br>
+&nbsp;&nbsp; <a href="https://www.putty.org/"><b>PuTTY</b></a> - Simon Tatham이 처음 만든 SSH·텔넷 클라이언트.<br>
+&nbsp;&nbsp; <a href="https://mosh.org/"><b>Mosh</b></a> - 연결이 불안정해도 SSH 세션을 유지하도록 설계한 SSH 래퍼.<br>
+&nbsp;&nbsp; <a href="https://eternalterminal.dev/"><b>Eternal Terminal</b></a> - SSH 세션 안에서 마우스 스크롤과 tmux 명령을 쓸 수 있게 해 주는 도구.<br>
+&nbsp;&nbsp; <a href="https://nmap.org/"><b>nmap</b></a> - 네트워크 탐색과 보안 감사를 위한 자유 오픈소스 유틸리티.<br>
+&nbsp;&nbsp; <a href="https://github.com/zmap/zmap"><b>zmap</b></a> - 인터넷 전체 규모의 네트워크 조사를 위해 설계한 빠른 단일 패킷 네트워크 스캐너.<br>
+&nbsp;&nbsp; <a href="https://github.com/RustScan/RustScan"><b>Rust Scan</b></a> - Nmap보다 빠르게 열린 포트를 모두 찾는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/robertdavidgraham/masscan"><b>masscan</b></a> - SYN 패킷을 비동기로 쏟아 내는 가장 빠른 인터넷 포트 스캐너.<br>
+&nbsp;&nbsp; <a href="https://github.com/gvb84/pbscan"><b>pbscan</b></a> - 더 빠르고 효율적인 무상태 SYN 스캐너이자 배너 수집기.<br>
+&nbsp;&nbsp; <a href="http://www.hping.org/"><b>hping</b></a> - 명령줄 중심의 TCP/IP 패킷 조립·분석기.<br>
+&nbsp;&nbsp; <a href="https://github.com/traviscross/mtr"><b>mtr</b></a> - 'traceroute'와 'ping' 프로그램의 기능을 하나로 합친 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/mehrdadrad/mylg"><b>mylg</b></a> - 여러 네트워크 점검 기능을 진단 도구 하나에 합친 유틸리티.<br>
+&nbsp;&nbsp; <a href="http://netcat.sourceforge.net/"><b>netcat</b></a> - TCP/IP 프로토콜로 네트워크 연결을 통해 데이터를 읽고 쓰는 유틸리티.<br>
+&nbsp;&nbsp; <a href="http://www.dest-unreach.org/socat/"><b>socat</b></a> - 두 대상 사이에서 데이터를 전달하는 유틸리티.<br>
+&nbsp;&nbsp; <a href="https://www.tcpdump.org/"><b>tcpdump</b></a> - 강력한 명령줄 패킷 분석기.<br>
+&nbsp;&nbsp; <a href="https://www.wireshark.org/docs/man-pages/tshark.html"><b>tshark</b></a> - 네트워크 트래픽을 덤프하고 분석하는 도구(wireshark의 CLI판).<br>
+&nbsp;&nbsp; <a href="https://termshark.io/"><b>Termshark</b></a> - tshark를 위한 간단한 터미널 UI.<br>
+&nbsp;&nbsp; <a href="https://github.com/jpr5/ngrep"><b>ngrep</b></a> - GNU grep을 네트워크 계층에 적용한 것 같은 도구.<br>
+&nbsp;&nbsp; <a href="http://netsniff-ng.org/"><b>netsniff-ng</b></a> - 말하자면 매일 하는 Linux 네트워크 배관 작업을 위한 맥가이버 칼.<br>
+&nbsp;&nbsp; <a href="https://github.com/mechpen/sockdump"><b>sockdump</b></a> - Unix 도메인 소켓 트래픽을 덤프하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/google/stenographer"><b>stenographer</b></a> - 모든 패킷을 빠르게 디스크에 쌓는 것을 목표로 하는 패킷 캡처 솔루션.<br>
+&nbsp;&nbsp; <a href="https://github.com/sachaos/tcpterm"><b>tcpterm</b></a> - 패킷을 TUI로 시각화하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/tgraf/bmon"><b>bmon</b></a> - 네트워크 관련 통계를 수집해 시각적으로 보여 주는 모니터링·디버깅 도구.<br>
+&nbsp;&nbsp; <a href="http://iptraf.seul.org/2.6/manual.html#installation"><b>iptraf-ng</b></a> - IP 트래픽 정보를 보여 주는 Linux용 콘솔 기반 네트워크 모니터링 프로그램.<br>
+&nbsp;&nbsp; <a href="https://github.com/vergoh/vnstat"><b>vnstat</b></a> - Linux와 BSD용 네트워크 트래픽 모니터.<br>
+&nbsp;&nbsp; <a href="https://iperf.fr/"><b>iPerf3</b></a> - IP 네트워크에서 낼 수 있는 최대 대역폭을 능동적으로 측정하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/Microsoft/Ethr"><b>ethr</b></a> - TCP, UDP, HTTP용 네트워크 성능 측정 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/jwbensley/Etherate"><b>Etherate</b></a> - Linux CLI 기반 이더넷·MPLS 트래픽 테스트 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/mpolden/echoip"><b>echoip</b></a> - IP 주소 조회 서비스.<br>
+&nbsp;&nbsp; <a href="https://github.com/troglobit/nemesis"><b>Nemesis</b></a> - 여러 프로토콜의 패킷을 만들어 주입하는 패킷 조작 CLI 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/packetfu/packetfu"><b>packetfu</b></a> - Ruby용 중간 수준 패킷 조작 라이브러리.<br>
+&nbsp;&nbsp; <a href="https://scapy.net/"><b>Scapy</b></a> - 아주 많은 프로토콜의 패킷을 위조, 전송, 해석, 캡처하는 패킷 조작 라이브러리.<br>
+&nbsp;&nbsp; <a href="https://github.com/SecureAuthCorp/impacket"><b>impacket</b></a> - 네트워크 프로토콜을 다루는 Python 클래스 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/arthepsy/ssh-audit"><b>ssh-audit</b></a> - SSH 서버 감사 도구.<br>
+&nbsp;&nbsp; <a href="https://aria2.github.io/"><b>aria2</b></a> - 가벼운 다중 프로토콜·다중 소스 명령줄 다운로드 유틸리티.<br>
+&nbsp;&nbsp; <a href="https://github.com/x-way/iptables-tracer"><b>iptables-tracer</b></a> - 패킷이 iptables 체인을 지나는 경로를 관찰하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/proabiral/inception"><b>inception</b></a> - 원하는 무엇이든 여러 호스트를 대상으로 점검하는, 설정 폭이 넓은 도구.<br>
+&nbsp;&nbsp; <a href="https://mremoteng.org/"><b>mRemoteNG</b></a> - mRemote의 포크. 탭을 지원하는 PuTTY의 강화판!<br>
 </p>
 
-##### :black_small_square: Network (DNS)
+##### :black_small_square: 네트워크 (DNS)
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/farrokhi/dnsdiag"><b>dnsdiag</b></a> - is a DNS diagnostics and performance measurement tools.<br>
-&nbsp;&nbsp; <a href="https://github.com/mschwager/fierce"><b>fierce</b></a> - is a DNS reconnaissance tool for locating non-contiguous IP space.<br>
-&nbsp;&nbsp; <a href="https://github.com/subfinder/subfinder"><b>subfinder</b></a> - is a subdomain discovery tool that discovers valid subdomains for websites.<br>
-&nbsp;&nbsp; <a href="https://github.com/aboul3la/Sublist3r"><b>sublist3r</b></a> - is a fast subdomains enumeration tool for penetration testers.<br>
-&nbsp;&nbsp; <a href="https://github.com/OWASP/Amass"><b>amass</b></a> - is tool that obtains subdomain names by scraping data sources, crawling web archives, and more.<br>
-&nbsp;&nbsp; <a href="https://github.com/google/namebench"><b>namebench</b></a> - provides personalized DNS server recommendations based on your browsing history.<br>
-&nbsp;&nbsp; <a href="https://github.com/blechschmidt/massdns"><b>massdns</b></a> - is a high-performance DNS stub resolver for bulk lookups and reconnaissance.<br>
-&nbsp;&nbsp; <a href="https://github.com/guelfoweb/knock"><b>knock</b></a> - is a tool to enumerate subdomains on a target domain through a wordlist.<br>
-&nbsp;&nbsp; <a href="https://github.com/DNS-OARC/dnsperf"><b>dnsperf</b></a> - DNS performance testing tools.<br>
-&nbsp;&nbsp; <a href="https://github.com/jedisct1/dnscrypt-proxy"><b>dnscrypt-proxy 2</b></a> - a flexible DNS proxy, with support for encrypted DNS protocols.<br>
-&nbsp;&nbsp; <a href="https://github.com/dnsdb/dnsdbq"><b>dnsdbq</b></a> - API client providing access to passive DNS database systems.<br>
-&nbsp;&nbsp; <a href="https://github.com/looterz/grimd"><b>grimd</b></a> - fast dns proxy, built to black-hole internet advertisements and malware servers.<br>
-  &nbsp;&nbsp; <a href="https://github.com/elceef/dnstwist"><b>dnstwist</b></a> - detect typosquatters, phishing attacks, fraud, and brand impersonation.<br>
+&nbsp;&nbsp; <a href="https://github.com/farrokhi/dnsdiag"><b>dnsdiag</b></a> - DNS 진단·성능 측정 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/mschwager/fierce"><b>fierce</b></a> - 연속하지 않은 IP 공간을 찾는 DNS 정찰 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/subfinder/subfinder"><b>subfinder</b></a> - 웹사이트의 유효한 하위 도메인을 찾는 하위 도메인 탐색 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/aboul3la/Sublist3r"><b>sublist3r</b></a> - 침투 테스터를 위한 빠른 하위 도메인 열거 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/OWASP/Amass"><b>amass</b></a> - 데이터 소스를 긁어모으고 웹 아카이브를 크롤링하는 등의 방법으로 하위 도메인 이름을 얻는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/google/namebench"><b>namebench</b></a> - 브라우징 기록을 바탕으로 나에게 맞는 DNS 서버를 추천해 주는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/blechschmidt/massdns"><b>massdns</b></a> - 대량 조회와 정찰을 위한 고성능 DNS 스텁 리졸버.<br>
+&nbsp;&nbsp; <a href="https://github.com/guelfoweb/knock"><b>knock</b></a> - 단어 목록으로 대상 도메인의 하위 도메인을 열거하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/DNS-OARC/dnsperf"><b>dnsperf</b></a> - DNS 성능 테스트 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/jedisct1/dnscrypt-proxy"><b>dnscrypt-proxy 2</b></a> - 암호화된 DNS 프로토콜을 지원하는 유연한 DNS 프록시.<br>
+&nbsp;&nbsp; <a href="https://github.com/dnsdb/dnsdbq"><b>dnsdbq</b></a> - 패시브 DNS 데이터베이스 시스템에 접근하는 API 클라이언트.<br>
+&nbsp;&nbsp; <a href="https://github.com/looterz/grimd"><b>grimd</b></a> - 인터넷 광고와 악성코드 서버를 차단하려고 만든 빠른 DNS 프록시.<br>
+  &nbsp;&nbsp; <a href="https://github.com/elceef/dnstwist"><b>dnstwist</b></a> - 타이포스쿼팅, 피싱 공격, 사기, 브랜드 사칭을 탐지하는 도구.<br>
 </p>
 
-##### :black_small_square: Network (HTTP)
+##### :black_small_square: 네트워크 (HTTP)
 
 <p>
-&nbsp;&nbsp; <a href="https://curl.haxx.se/"><b>curl</b></a> - is a command line tool and library for transferring data with URLs.<br>
-&nbsp;&nbsp; <a href="https://gitlab.com/davidjpeacock/kurly"><b>kurly</b></a> - is an alternative to the widely popular curl program, written in Golang.<br>
-&nbsp;&nbsp; <a href="https://github.com/jakubroztocil/httpie"><b>HTTPie</b></a> - is an user-friendly HTTP client.<br>
-&nbsp;&nbsp; <a href="https://github.com/asciimoo/wuzz"><b>wuzz</b></a> - is an interactive cli tool for HTTP inspection.<br>
-&nbsp;&nbsp; <a href="https://github.com/summerwind/h2spec"><b>h2spec</b></a> - is a conformance testing tool for HTTP/2 implementation.<br>
-&nbsp;&nbsp; <a href="https://github.com/gildasio/h2t"><b>h2t</b></a> - is a simple tool to help sysadmins to hardening their websites.<br>
-&nbsp;&nbsp; <a href="https://github.com/trimstray/htrace.sh"><b>htrace.sh</b></a> - is a simple Swiss Army knife for http/https troubleshooting and profiling.<br>
-&nbsp;&nbsp; <a href="https://github.com/reorx/httpstat"><b>httpstat</b></a> - is a tool that visualizes curl statistics in a way of beauty and clarity.<br>
-&nbsp;&nbsp; <a href="https://github.com/gchaincl/httplab"><b>httplab</b></a> - is an interactive web server.<br>
-&nbsp;&nbsp; <a href="https://lynx.browser.org/"><b>Lynx</b></a> - is a text browser for the World Wide Web.<br>
-&nbsp;&nbsp; <a href="https://github.com/browsh-org/browsh/"><b>Browsh</b></a> - is a fully interactive, real-time, and modern text-based browser.<br>
-&nbsp;&nbsp; <a href="https://github.com/dhamaniasad/HeadlessBrowsers"><b>HeadlessBrowsers</b></a> - a list of (almost) all headless web browsers in existence.<br>
-&nbsp;&nbsp; <a href="https://httpd.apache.org/docs/2.4/programs/ab.html"><b>ab</b></a> - is a single-threaded command line tool for measuring the performance of HTTP web servers.<br>
-&nbsp;&nbsp; <a href="https://www.joedog.org/siege-home/"><b>siege</b></a> - is an http load testing and benchmarking utility.<br>
-&nbsp;&nbsp; <a href="https://github.com/wg/wrk"><b>wrk</b></a> - is a modern HTTP benchmarking tool capable of generating significant load.<br>
-&nbsp;&nbsp; <a href="https://github.com/giltene/wrk2"><b>wrk2</b></a> - is a constant throughput, correct latency recording variant of wrk.<br>
-&nbsp;&nbsp; <a href="https://github.com/tsenart/vegeta"><b>vegeta</b></a> - is a constant throughput, correct latency recording variant of wrk.<br>
-&nbsp;&nbsp; <a href="https://github.com/codesenberg/bombardier"><b>bombardier</b></a> - is a fast cross-platform HTTP benchmarking tool written in Go.<br>
-&nbsp;&nbsp; <a href="https://github.com/cmpxchg16/gobench"><b>gobench</b></a> - http/https load testing and benchmarking tool.<br>
-&nbsp;&nbsp; <a href="https://github.com/rakyll/hey"><b>hey</b></a> - HTTP load generator, ApacheBench (ab) replacement, formerly known as rakyll/boom.<br>
-&nbsp;&nbsp; <a href="https://github.com/tarekziade/boom"><b>boom</b></a> - is a script you can use to quickly smoke-test your web app deployment.<br>
-&nbsp;&nbsp; <a href="https://github.com/shekyan/slowhttptest"><b>SlowHTTPTest</b></a> - is a tool that simulates some Application Layer Denial of Service attacks by prolonging HTTP.<br>
-&nbsp;&nbsp; <a href="https://github.com/OJ/gobuster"><b>gobuster</b></a> - is a free and open source directory/file & DNS busting tool written in Go.<br>
-&nbsp;&nbsp; <a href="https://github.com/ssllabs/ssllabs-scan"><b>ssllabs-scan</b></a> - command-line reference-implementation client for SSL Labs APIs.<br>
-&nbsp;&nbsp; <a href="https://github.com/mozilla/http-observatory"><b>http-observatory</b></a> - Mozilla HTTP Observatory cli version.<br>
-&nbsp;&nbsp; <a href="https://hurl.dev"><b>Hurl</b></a> - is a command line tool to run and test HTTP requests with plain text.<br>
+&nbsp;&nbsp; <a href="https://curl.haxx.se/"><b>curl</b></a> - URL로 데이터를 주고받는 명령줄 도구이자 라이브러리.<br>
+&nbsp;&nbsp; <a href="https://gitlab.com/davidjpeacock/kurly"><b>kurly</b></a> - 널리 쓰이는 curl을 대신하는, Go로 만든 프로그램.<br>
+&nbsp;&nbsp; <a href="https://github.com/jakubroztocil/httpie"><b>HTTPie</b></a> - 쓰기 쉬운 HTTP 클라이언트.<br>
+&nbsp;&nbsp; <a href="https://github.com/asciimoo/wuzz"><b>wuzz</b></a> - HTTP를 들여다보는 대화형 CLI 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/summerwind/h2spec"><b>h2spec</b></a> - HTTP/2 구현의 표준 준수 여부를 테스트하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/gildasio/h2t"><b>h2t</b></a> - 시스템 관리자가 웹사이트를 하드닝하도록 돕는 간단한 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/trimstray/htrace.sh"><b>htrace.sh</b></a> - http/https 문제 해결과 프로파일링을 위한 간단한 맥가이버 칼.<br>
+&nbsp;&nbsp; <a href="https://github.com/reorx/httpstat"><b>httpstat</b></a> - curl 통계를 보기 좋고 알아보기 쉽게 시각화하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/gchaincl/httplab"><b>httplab</b></a> - 대화형 웹 서버.<br>
+&nbsp;&nbsp; <a href="https://lynx.browser.org/"><b>Lynx</b></a> - 월드 와이드 웹용 텍스트 브라우저.<br>
+&nbsp;&nbsp; <a href="https://github.com/browsh-org/browsh/"><b>Browsh</b></a> - 완전한 대화형 실시간 현대식 텍스트 기반 브라우저.<br>
+&nbsp;&nbsp; <a href="https://github.com/dhamaniasad/HeadlessBrowsers"><b>HeadlessBrowsers</b></a> - 존재하는 (거의) 모든 헤드리스 웹 브라우저 목록.<br>
+&nbsp;&nbsp; <a href="https://httpd.apache.org/docs/2.4/programs/ab.html"><b>ab</b></a> - HTTP 웹 서버의 성능을 측정하는 단일 스레드 명령줄 도구.<br>
+&nbsp;&nbsp; <a href="https://www.joedog.org/siege-home/"><b>siege</b></a> - HTTP 부하 테스트·벤치마크 유틸리티.<br>
+&nbsp;&nbsp; <a href="https://github.com/wg/wrk"><b>wrk</b></a> - 큰 부하를 만들어 낼 수 있는 현대적인 HTTP 벤치마크 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/giltene/wrk2"><b>wrk2</b></a> - 일정한 처리량으로 부하를 주고 지연 시간을 정확히 기록하는 wrk 변형.<br>
+&nbsp;&nbsp; <a href="https://github.com/tsenart/vegeta"><b>vegeta</b></a> - 일정한 처리량으로 부하를 주고 지연 시간을 정확히 기록하는 wrk 변형.<br>
+&nbsp;&nbsp; <a href="https://github.com/codesenberg/bombardier"><b>bombardier</b></a> - Go로 만든 빠른 크로스 플랫폼 HTTP 벤치마크 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/cmpxchg16/gobench"><b>gobench</b></a> - http/https 부하 테스트·벤치마크 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/rakyll/hey"><b>hey</b></a> - ApacheBench(ab)를 대신하는 HTTP 부하 생성기. 예전 이름은 rakyll/boom.<br>
+&nbsp;&nbsp; <a href="https://github.com/tarekziade/boom"><b>boom</b></a> - 웹 앱 배포를 빠르게 스모크 테스트하는 스크립트.<br>
+&nbsp;&nbsp; <a href="https://github.com/shekyan/slowhttptest"><b>SlowHTTPTest</b></a> - HTTP를 길게 끌어 일부 애플리케이션 계층 서비스 거부 공격을 흉내 내는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/OJ/gobuster"><b>gobuster</b></a> - Go로 만든 자유 오픈소스 디렉터리·파일·DNS 무차별 탐색 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/ssllabs/ssllabs-scan"><b>ssllabs-scan</b></a> - SSL Labs API의 명령줄 참조 구현 클라이언트.<br>
+&nbsp;&nbsp; <a href="https://github.com/mozilla/http-observatory"><b>http-observatory</b></a> - Mozilla HTTP Observatory의 CLI판.<br>
+&nbsp;&nbsp; <a href="https://hurl.dev"><b>Hurl</b></a> - 일반 텍스트로 HTTP 요청을 실행하고 테스트하는 명령줄 도구.<br>
 </p>
 
 ##### :black_small_square: SSL
 
 <p>
-&nbsp;&nbsp; <a href="https://www.openssl.org/"><b>openssl</b></a> - is a robust, commercial-grade, and full-featured toolkit for the TLS and SSL protocols.<br>
-&nbsp;&nbsp; <a href="https://gnutls.org/manual/html_node/gnutls_002dcli-Invocation.html"><b>gnutls-cli</b></a> - client program to set up a TLS connection to some other computer.<br>
+&nbsp;&nbsp; <a href="https://www.openssl.org/"><b>openssl</b></a> - TLS·SSL 프로토콜을 위한 견고하고 상용 수준이며 기능을 두루 갖춘 툴킷.<br>
+&nbsp;&nbsp; <a href="https://gnutls.org/manual/html_node/gnutls_002dcli-Invocation.html"><b>gnutls-cli</b></a> - 다른 컴퓨터와 TLS 연결을 맺는 클라이언트 프로그램.<br>
 &nbsp;&nbsp; <a href="https://github.com/nabla-c0d3/sslyze"><b>sslyze
-</b></a> - fast and powerful SSL/TLS server scanning library.<br>
-&nbsp;&nbsp; <a href="https://github.com/rbsec/sslscan"><b>sslscan</b></a> - tests SSL/TLS enabled services to discover supported cipher suites.<br>
-&nbsp;&nbsp; <a href="https://github.com/drwetter/testssl.sh"><b>testssl.sh</b></a> - testing TLS/SSL encryption anywhere on any port.<br>
-&nbsp;&nbsp; <a href="https://github.com/mozilla/cipherscan"><b>cipherscan</b></a> - a very simple way to find out which SSL ciphersuites are supported by a target.<br>
-&nbsp;&nbsp; <a href="http://www.tarsnap.com/spiped.html"><b>spiped</b></a> - is a utility for creating symmetrically encrypted and authenticated pipes between socket addresses.<br>
-&nbsp;&nbsp; <a href="https://github.com/certbot/certbot"><b>Certbot</b></a> - is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.<br>
-&nbsp;&nbsp; <a href="https://github.com/FiloSottile/mkcert"><b>mkcert</b></a> - simple zero-config tool to make locally trusted development certificates with any names you'd like.<br>
-&nbsp;&nbsp; <a href="https://github.com/square/certstrap"><b>certstrap</b></a> - tools to bootstrap CAs, certificate requests, and signed certificates.<br>
-&nbsp;&nbsp; <a href="https://github.com/yassineaboukir/sublert"><b>Sublert</b></a> - is a security and reconnaissance tool to automatically monitor new subdomains.<br>
-&nbsp;&nbsp; <a href="https://github.com/trimstray/mkchain"><b>mkchain</b></a> - open source tool to help you build a valid SSL certificate chain.<br>
-&nbsp;&nbsp; <a href="https://github.com/Matty9191/ssl-cert-check"><b>ssl-cert-check</b></a> - SSL Certification Expiration Checker.<br>
+</b></a> - 빠르고 강력한 SSL/TLS 서버 스캔 라이브러리.<br>
+&nbsp;&nbsp; <a href="https://github.com/rbsec/sslscan"><b>sslscan</b></a> - SSL/TLS를 쓰는 서비스를 테스트해 지원하는 암호 스위트를 찾는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/drwetter/testssl.sh"><b>testssl.sh</b></a> - 어디서든 어느 포트에서든 TLS/SSL 암호화를 테스트하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/mozilla/cipherscan"><b>cipherscan</b></a> - 대상이 어떤 SSL 암호 스위트를 지원하는지 아주 간단히 알아내는 도구.<br>
+&nbsp;&nbsp; <a href="http://www.tarsnap.com/spiped.html"><b>spiped</b></a> - 소켓 주소 사이에 대칭 암호화와 인증을 적용한 파이프를 만드는 유틸리티.<br>
+&nbsp;&nbsp; <a href="https://github.com/certbot/certbot"><b>Certbot</b></a> - Let's Encrypt에서 인증서를 받고 (원하면) 서버에 HTTPS를 자동으로 켜 주는 EFF의 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/FiloSottile/mkcert"><b>mkcert</b></a> - 원하는 이름으로 로컬에서 신뢰하는 개발용 인증서를 설정 없이 만드는 간단한 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/square/certstrap"><b>certstrap</b></a> - CA, 인증서 요청, 서명된 인증서를 처음부터 만드는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/yassineaboukir/sublert"><b>Sublert</b></a> - 새 하위 도메인을 자동으로 감시하는 보안·정찰 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/trimstray/mkchain"><b>mkchain</b></a> - 올바른 SSL 인증서 체인을 만들도록 돕는 오픈소스 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/Matty9191/ssl-cert-check"><b>ssl-cert-check</b></a> - SSL 인증서 만료 확인 도구.<br>
 </p>
 
-##### :black_small_square: Security
+##### :black_small_square: 보안
 
 <p>
-&nbsp;&nbsp; <a href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/5/html/deployment_guide/ch-selinux"><b>SELinux</b></a> - provides a flexible Mandatory Access Control (MAC) system built into the Linux kernel.<br>
-&nbsp;&nbsp; <a href="https://wiki.ubuntu.com/AppArmor"><b>AppArmor</b></a> - proactively protects the operating system and applications from external or internal threats.<br>
-&nbsp;&nbsp; <a href="https://github.com/grapheneX/grapheneX"><b>grapheneX</b></a> - Automated System Hardening Framework.<br>
-&nbsp;&nbsp; <a href="https://github.com/dev-sec/"><b>DevSec Hardening Framework</b></a> - Security + DevOps: Automatic Server Hardening.<br>
+&nbsp;&nbsp; <a href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/5/html/deployment_guide/ch-selinux"><b>SELinux</b></a> - Linux 커널에 내장된 유연한 강제 접근 제어(MAC) 시스템.<br>
+&nbsp;&nbsp; <a href="https://wiki.ubuntu.com/AppArmor"><b>AppArmor</b></a> - 외부·내부 위협으로부터 운영체제와 애플리케이션을 선제적으로 보호하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/grapheneX/grapheneX"><b>grapheneX</b></a> - 시스템 하드닝 자동화 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://github.com/dev-sec/"><b>DevSec Hardening Framework</b></a> - 보안 + DevOps: 서버 하드닝 자동화.<br>
 </p>
 
-##### :black_small_square: Auditing Tools
+##### :black_small_square: 감사 도구
 
 <p>
-&nbsp;&nbsp; <a href="https://www.ossec.net/"><b>ossec</b></a> - actively monitoring all aspects of system activity with file integrity monitoring.<br>
-&nbsp;&nbsp; <a href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/security_guide/chap-system_auditing"><b>auditd</b></a> - provides a way to track security-relevant information on your system.<br>
-&nbsp;&nbsp; <a href="https://www.nongnu.org/tiger/"><b>Tiger</b></a> - is a security tool that can be use both as a security audit and intrusion detection system.<br>
-&nbsp;&nbsp; <a href="https://cisofy.com/lynis/"><b>Lynis</b></a> - battle-tested security tool for systems running Linux, macOS, or Unix-based operating system.<br>
-&nbsp;&nbsp; <a href="https://github.com/rebootuser/LinEnum"><b>LinEnum</b></a> - scripted Local Linux Enumeration & Privilege Escalation Checks.<br>
-&nbsp;&nbsp; <a href="https://github.com/installation/rkhunter"><b>Rkhunter</b></a> - scanner tool for Linux systems that scans backdoors, rootkits and local exploits on your systems.<br>
-&nbsp;&nbsp; <a href="https://github.com/hasherezade/pe-sieve"><b>PE-sieve</b></a> - is a light-weight tool that helps to detect malware running on the system.<br>
-&nbsp;&nbsp; <a href="https://github.com/carlospolop/privilege-escalation-awesome-scripts-suite"><b>PEASS</b></a> - privilege escalation tools for Windows and Linux/Unix and MacOS.<br>
+&nbsp;&nbsp; <a href="https://www.ossec.net/"><b>ossec</b></a> - 파일 무결성 모니터링으로 시스템 활동 전반을 능동적으로 감시하는 도구.<br>
+&nbsp;&nbsp; <a href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/security_guide/chap-system_auditing"><b>auditd</b></a> - 시스템의 보안 관련 정보를 추적하는 수단.<br>
+&nbsp;&nbsp; <a href="https://www.nongnu.org/tiger/"><b>Tiger</b></a> - 보안 감사와 침입 탐지 시스템으로 모두 쓸 수 있는 보안 도구.<br>
+&nbsp;&nbsp; <a href="https://cisofy.com/lynis/"><b>Lynis</b></a> - Linux, macOS, Unix 계열 운영체제를 위한, 실전에서 검증된 보안 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/rebootuser/LinEnum"><b>LinEnum</b></a> - 로컬 Linux 정보 열거와 권한 상승 점검을 자동화한 스크립트.<br>
+&nbsp;&nbsp; <a href="https://github.com/installation/rkhunter"><b>Rkhunter</b></a> - 시스템의 백도어, 루트킷, 로컬 익스플로잇을 찾는 Linux용 스캐너.<br>
+&nbsp;&nbsp; <a href="https://github.com/hasherezade/pe-sieve"><b>PE-sieve</b></a> - 시스템에서 실행 중인 악성코드를 찾도록 돕는 가벼운 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/carlospolop/privilege-escalation-awesome-scripts-suite"><b>PEASS</b></a> - Windows, Linux/Unix, macOS용 권한 상승 도구.<br>
 </p>
 
-##### :black_small_square: System Diagnostics/Debuggers
+##### :black_small_square: 시스템 진단/디버거
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/strace/strace"><b>strace</b></a> - diagnostic, debugging and instructional userspace utility for Linux.<br>
-&nbsp;&nbsp; <a href="http://dtrace.org/blogs/about/"><b>DTrace</b></a> - is a performance analysis and troubleshooting tool.<br>
-&nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/Ltrace"><b>ltrace</b></a> - is a library call tracer, used to trace calls made by programs to library functions.<br>
-&nbsp;&nbsp; <a href="https://github.com/brainsmoke/ptrace-burrito"><b>ptrace-burrito</b></a> - is a friendly wrapper around ptrace.<br>
-&nbsp;&nbsp; <a href="https://github.com/brendangregg/perf-tools"><b>perf-tools</b></a> - performance analysis tools based on Linux perf_events (aka perf) and ftrace.<br>
-&nbsp;&nbsp; <a href="https://github.com/iovisor/bpftrace"><b>bpftrace</b></a> - high-level tracing language for Linux eBPF.<br>
-&nbsp;&nbsp; <a href="https://github.com/draios/sysdig"><b>sysdig</b></a> - system exploration and troubleshooting tool with first class support for containers.<br>
-&nbsp;&nbsp; <a href="http://www.valgrind.org/"><b>Valgrind</b></a> - is an instrumentation framework for building dynamic analysis tools.<br>
-&nbsp;&nbsp; <a href="https://github.com/gperftools/gperftools"><b>gperftools</b></a> - high-performance multi-threaded malloc() implementation, plus some performance analysis tools.<br>
-&nbsp;&nbsp; <a href="https://nicolargo.github.io/glances/"><b>glances</b></a> - cross-platform system monitoring tool written in Python.<br>
-&nbsp;&nbsp; <a href="https://github.com/hishamhm/htop"><b>htop</b></a> - interactive text-mode process viewer for Unix systems. It aims to be a better 'top'.<br>
-&nbsp;&nbsp; <a href="https://github.com/aristocratos/bashtop"><b>bashtop</b></a> - Linux resource monitor written in pure Bash.<br>
-&nbsp;&nbsp; <a href="http://nmon.sourceforge.net/pmwiki.php"><b>nmon</b></a> - a single executable for performance monitoring and data analysis.<br>
-&nbsp;&nbsp; <a href="https://www.atoptool.nl/"><b>atop</b></a> - ASCII performance monitor. Includes statistics for CPU, memory, disk, swap, network, and processes.<br>
-&nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/Lsof"><b>lsof</b></a> - displays in its output information about files that are opened by processes.<br>
-&nbsp;&nbsp; <a href="http://www.brendangregg.com/flamegraphs.html"><b>FlameGraph</b></a> - stack trace visualizer.<br>
-&nbsp;&nbsp; <a href="https://github.com/zevv/lsofgraph"><b>lsofgraph</b></a> - convert Unix lsof output to a graph showing FIFO and UNIX interprocess communication.<br>
-&nbsp;&nbsp; <a href="https://github.com/mozilla/rr"><b>rr</b></a> - is a lightweight tool for recording, replaying and debugging execution of applications.<br>
-&nbsp;&nbsp; <a href="https://pcp.io/index.html"><b>Performance Co-Pilot</b></a> - a system performance analysis toolkit.<br>
-&nbsp;&nbsp; <a href="https://github.com/sharkdp/hexyl"><b>hexyl</b></a> - a command-line hex viewer.<br>
-&nbsp;&nbsp; <a href="https://github.com/p403n1x87/austin"><b>Austin</b></a> - Python frame stack sampler for CPython.<br>
+&nbsp;&nbsp; <a href="https://github.com/strace/strace"><b>strace</b></a> - Linux용 진단·디버깅·학습용 사용자 공간 유틸리티.<br>
+&nbsp;&nbsp; <a href="http://dtrace.org/blogs/about/"><b>DTrace</b></a> - 성능 분석과 문제 해결 도구.<br>
+&nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/Ltrace"><b>ltrace</b></a> - 프로그램이 라이브러리 함수를 호출하는 것을 추적하는 라이브러리 호출 추적기.<br>
+&nbsp;&nbsp; <a href="https://github.com/brainsmoke/ptrace-burrito"><b>ptrace-burrito</b></a> - ptrace를 쓰기 편하게 감싼 래퍼.<br>
+&nbsp;&nbsp; <a href="https://github.com/brendangregg/perf-tools"><b>perf-tools</b></a> - Linux perf_events(perf)와 ftrace 기반 성능 분석 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/iovisor/bpftrace"><b>bpftrace</b></a> - Linux eBPF용 고수준 추적 언어.<br>
+&nbsp;&nbsp; <a href="https://github.com/draios/sysdig"><b>sysdig</b></a> - 컨테이너를 제대로 지원하는 시스템 탐색·문제 해결 도구.<br>
+&nbsp;&nbsp; <a href="http://www.valgrind.org/"><b>Valgrind</b></a> - 동적 분석 도구를 만들기 위한 계측 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://github.com/gperftools/gperftools"><b>gperftools</b></a> - 고성능 멀티스레드 malloc() 구현과 몇 가지 성능 분석 도구.<br>
+&nbsp;&nbsp; <a href="https://nicolargo.github.io/glances/"><b>glances</b></a> - Python으로 만든 크로스 플랫폼 시스템 모니터링 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/hishamhm/htop"><b>htop</b></a> - Unix 시스템용 대화형 텍스트 모드 프로세스 뷰어. 더 나은 'top'을 목표로 함.<br>
+&nbsp;&nbsp; <a href="https://github.com/aristocratos/bashtop"><b>bashtop</b></a> - 순수 Bash로 만든 Linux 자원 모니터.<br>
+&nbsp;&nbsp; <a href="http://nmon.sourceforge.net/pmwiki.php"><b>nmon</b></a> - 성능 모니터링과 데이터 분석을 실행 파일 하나로 하는 도구.<br>
+&nbsp;&nbsp; <a href="https://www.atoptool.nl/"><b>atop</b></a> - ASCII 성능 모니터. CPU, 메모리, 디스크, 스왑, 네트워크, 프로세스 통계를 보여 줌.<br>
+&nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/Lsof"><b>lsof</b></a> - 프로세스가 연 파일 정보를 출력하는 도구.<br>
+&nbsp;&nbsp; <a href="http://www.brendangregg.com/flamegraphs.html"><b>FlameGraph</b></a> - 스택 트레이스 시각화 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/zevv/lsofgraph"><b>lsofgraph</b></a> - Unix lsof 출력을 FIFO와 UNIX 프로세스 간 통신을 보여 주는 그래프로 바꾸는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/mozilla/rr"><b>rr</b></a> - 애플리케이션 실행을 기록, 재생, 디버깅하는 가벼운 도구.<br>
+&nbsp;&nbsp; <a href="https://pcp.io/index.html"><b>Performance Co-Pilot</b></a> - 시스템 성능 분석 툴킷.<br>
+&nbsp;&nbsp; <a href="https://github.com/sharkdp/hexyl"><b>hexyl</b></a> - 명령줄 16진수 뷰어.<br>
+&nbsp;&nbsp; <a href="https://github.com/p403n1x87/austin"><b>Austin</b></a> - CPython용 Python 프레임 스택 샘플러.<br>
 </p>
 
-##### :black_small_square: Log Analyzers
+##### :black_small_square: 로그 분석기
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/rcoh/angle-grinder"><b>angle-grinder</b></a> - slice and dice log files on the command line.<br>
-&nbsp;&nbsp; <a href="https://lnav.org"><b>lnav</b></a> - log file navigator with search and automatic refresh.<br>
-&nbsp;&nbsp; <a href="https://goaccess.io/"><b>GoAccess</b></a> - real-time web log analyzer and interactive viewer that runs in a terminal.<br>
-&nbsp;&nbsp; <a href="https://github.com/lebinh/ngxtop"><b>ngxtop</b></a> - real-time metrics for nginx server.<br>
+&nbsp;&nbsp; <a href="https://github.com/rcoh/angle-grinder"><b>angle-grinder</b></a> - 명령줄에서 로그 파일을 자르고 쪼개 분석하는 도구.<br>
+&nbsp;&nbsp; <a href="https://lnav.org"><b>lnav</b></a> - 검색과 자동 새로 고침을 지원하는 로그 파일 탐색기.<br>
+&nbsp;&nbsp; <a href="https://goaccess.io/"><b>GoAccess</b></a> - 터미널에서 돌아가는 실시간 웹 로그 분석기이자 대화형 뷰어.<br>
+&nbsp;&nbsp; <a href="https://github.com/lebinh/ngxtop"><b>ngxtop</b></a> - nginx 서버의 실시간 지표를 보여 주는 도구.<br>
 </p>
 
-##### :black_small_square: Databases
+##### :black_small_square: 데이터베이스
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/xo/usql"><b>usql</b></a> - universal command-line interface for SQL databases.<br>
-&nbsp;&nbsp; <a href="https://github.com/dbcli/pgcli"><b>pgcli</b></a> - postgres CLI with autocompletion and syntax highlighting.<br>
-&nbsp;&nbsp; <a href="https://github.com/dbcli/mycli"><b>mycli</b></a> - terminal client for MySQL with autocompletion and syntax highlighting.<br>
-&nbsp;&nbsp; <a href="https://github.com/dbcli/litecli"><b>litecli</b></a> - SQLite CLI with autocompletion and syntax highlighting.<br>
-  &nbsp;&nbsp; <a href="https://github.com/dbcli/mssql-cli"><b>mssql-cli</b></a> - SQL Server CLI with autocompletion and syntax highlighting.<br>
-&nbsp;&nbsp; <a href="https://github.com/osquery/osquery"><b>OSQuery</b></a> - is a SQL powered operating system instrumentation, monitoring, and analytics framework.<br>
-&nbsp;&nbsp; <a href="https://github.com/ankane/pgsync"><b>pgsync</b></a> - sync data from one Postgres database to another.<br>
-&nbsp;&nbsp; <a href="https://github.com/laixintao/iredis"><b>iredis</b></a> - a terminal client for redis with autocompletion and syntax highlighting.<br>
-&nbsp;&nbsp; <a href="https://www.schemacrawler.com/diagramming.html"><b>SchemaCrawler</b></a> - generates an E-R diagram of your database.<br>
+&nbsp;&nbsp; <a href="https://github.com/xo/usql"><b>usql</b></a> - SQL 데이터베이스용 범용 명령줄 인터페이스.<br>
+&nbsp;&nbsp; <a href="https://github.com/dbcli/pgcli"><b>pgcli</b></a> - 자동 완성과 문법 강조를 지원하는 postgres CLI.<br>
+&nbsp;&nbsp; <a href="https://github.com/dbcli/mycli"><b>mycli</b></a> - 자동 완성과 문법 강조를 지원하는 MySQL 터미널 클라이언트.<br>
+&nbsp;&nbsp; <a href="https://github.com/dbcli/litecli"><b>litecli</b></a> - 자동 완성과 문법 강조를 지원하는 SQLite CLI.<br>
+  &nbsp;&nbsp; <a href="https://github.com/dbcli/mssql-cli"><b>mssql-cli</b></a> - 자동 완성과 문법 강조를 지원하는 SQL Server CLI.<br>
+&nbsp;&nbsp; <a href="https://github.com/osquery/osquery"><b>OSQuery</b></a> - SQL로 운영체제를 계측하고 모니터링하고 분석하는 프레임워크.<br>
+&nbsp;&nbsp; <a href="https://github.com/ankane/pgsync"><b>pgsync</b></a> - 한 Postgres 데이터베이스의 데이터를 다른 데이터베이스로 동기화하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/laixintao/iredis"><b>iredis</b></a> - 자동 완성과 문법 강조를 지원하는 redis 터미널 클라이언트.<br>
+&nbsp;&nbsp; <a href="https://www.schemacrawler.com/diagramming.html"><b>SchemaCrawler</b></a> - 데이터베이스의 E-R 다이어그램을 만들어 주는 도구.<br>
 </p>
 
 ##### :black_small_square: TOR
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/GouveaHeitor/nipe"><b>Nipe</b></a> - script to make Tor Network your default gateway.<br>
-&nbsp;&nbsp; <a href="https://github.com/trimstray/multitor"><b>multitor</b></a> - a tool that lets you create multiple TOR instances with a load-balancing.<br>
+&nbsp;&nbsp; <a href="https://github.com/GouveaHeitor/nipe"><b>Nipe</b></a> - Tor 네트워크를 기본 게이트웨이로 만드는 스크립트.<br>
+&nbsp;&nbsp; <a href="https://github.com/trimstray/multitor"><b>multitor</b></a> - 부하 분산을 갖춘 TOR 인스턴스를 여러 개 만드는 도구.<br>
 </p>
 
-##### :black_small_square: Messengers/IRC Clients
+##### :black_small_square: 메신저/IRC 클라이언트
 
 <p>
-&nbsp;&nbsp; <a href="https://irssi.org"><b>Irssi</b></a> - is a free open source terminal based IRC client.<br>
-&nbsp;&nbsp; <a href="https://weechat.org/"><b>WeeChat</b></a> - is an extremely extensible and lightweight IRC client.<br>
+&nbsp;&nbsp; <a href="https://irssi.org"><b>Irssi</b></a> - 자유 오픈소스 터미널 기반 IRC 클라이언트.<br>
+&nbsp;&nbsp; <a href="https://weechat.org/"><b>WeeChat</b></a> - 확장성이 매우 뛰어나고 가벼운 IRC 클라이언트.<br>
 </p>
 
-##### :black_small_square: Productivity
+##### :black_small_square: 생산성
 
 <p>
-&nbsp;&nbsp; <a href="https://taskwarrior.org"><b>taskwarrior</b></a> - task management system, todo list <br>
+&nbsp;&nbsp; <a href="https://taskwarrior.org"><b>taskwarrior</b></a> - 작업 관리 시스템, 할 일 목록<br>
 </p>
 
-##### :black_small_square: Other
+##### :black_small_square: 기타
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/skx/sysadmin-util"><b>sysadmin-util</b></a> - tools for Linux/Unix sysadmins.<br>
-&nbsp;&nbsp; <a href="http://inotify.aiken.cz/"><b>incron</b></a> - is an inode-based filesystem notification technology.<br>
-&nbsp;&nbsp; <a href="https://github.com/axkibe/lsyncd"><b>lsyncd</b></a> - synchronizes local directories with remote targets (Live Syncing Daemon).<br>
-&nbsp;&nbsp; <a href="https://github.com/rgburke/grv"><b>GRV</b></a> - is a terminal based interface for viewing Git repositories.<br>
-&nbsp;&nbsp; <a href="https://jonas.github.io/tig/"><b>Tig</b></a> - text-mode interface for Git.<br>
-&nbsp;&nbsp; <a href="https://github.com/tldr-pages/tldr"><b>tldr</b></a> - simplified and community-driven man pages.<br>
-&nbsp;&nbsp; <a href="https://github.com/mholt/archiver"><b>archiver</b></a> - easily create and extract .zip, .tar, .tar.gz, .tar.bz2, .tar.xz, .tar.lz4, .tar.sz, and .rar.<br>
-&nbsp;&nbsp; <a href="https://github.com/tj/commander.js"><b>commander.js</b></a> - minimal CLI creator in JavaScript.<br>
-&nbsp;&nbsp; <a href="https://github.com/tomnomnom/gron"><b>gron</b></a> - make JSON greppable!<br>
-&nbsp;&nbsp; <a href="https://github.com/itchyny/bed"><b>bed</b></a> - binary editor written in Go.<br>
+&nbsp;&nbsp; <a href="https://github.com/skx/sysadmin-util"><b>sysadmin-util</b></a> - Linux/Unix 시스템 관리자를 위한 도구.<br>
+&nbsp;&nbsp; <a href="http://inotify.aiken.cz/"><b>incron</b></a> - inode 기반 파일 시스템 알림 기술.<br>
+&nbsp;&nbsp; <a href="https://github.com/axkibe/lsyncd"><b>lsyncd</b></a> - 로컬 디렉터리를 원격 대상과 동기화하는 도구(Live Syncing Daemon).<br>
+&nbsp;&nbsp; <a href="https://github.com/rgburke/grv"><b>GRV</b></a> - Git 저장소를 보는 터미널 기반 인터페이스.<br>
+&nbsp;&nbsp; <a href="https://jonas.github.io/tig/"><b>Tig</b></a> - Git용 텍스트 모드 인터페이스.<br>
+&nbsp;&nbsp; <a href="https://github.com/tldr-pages/tldr"><b>tldr</b></a> - 커뮤니티가 만들어 가는 간추린 man 페이지.<br>
+&nbsp;&nbsp; <a href="https://github.com/mholt/archiver"><b>archiver</b></a> - .zip, .tar, .tar.gz, .tar.bz2, .tar.xz, .tar.lz4, .tar.sz, .rar를 쉽게 만들고 푸는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/tj/commander.js"><b>commander.js</b></a> - JavaScript용 최소한의 CLI 생성기.<br>
+&nbsp;&nbsp; <a href="https://github.com/tomnomnom/gron"><b>gron</b></a> - JSON을 grep할 수 있게 만들어 주는 도구!<br>
+&nbsp;&nbsp; <a href="https://github.com/itchyny/bed"><b>bed</b></a> - Go로 만든 바이너리 편집기.<br>
 </p>
 
 #### GUI 도구 &nbsp;[<sup>[TOC]</sup>](#anger-목차)

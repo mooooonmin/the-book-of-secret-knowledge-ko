@@ -110,10 +110,12 @@ def progress(translated: str) -> list[tuple[str, int, int]]:
     """장(#### 제목)별로 (장 이름, 번역된 항목 수, 전체 항목 수)를 돌려줍니다.
 
     항목은 도구 목록의 한 줄(설명에 한글이 있으면 번역됨)과 one-liner 제목(######)입니다.
+    `</a>`가 다음 줄에 있는 목록 항목은 두 줄을 하나로 봅니다.
     """
     rows: list[tuple[str, int, int]] = []
     in_code = False
-    for line in NOTE_BLOCK.sub("", translated).splitlines():
+    lines = NOTE_BLOCK.sub("", translated).splitlines()
+    for i, line in enumerate(lines):
         if FENCE.match(line):
             in_code = not in_code
             continue
@@ -123,6 +125,8 @@ def progress(translated: str) -> list[tuple[str, int, int]]:
             rows.append((line[5:].split("&nbsp;")[0].strip(), 0, 0))
             continue
         if LIST_ENTRY.match(line):
+            if "</a>" not in line and i + 1 < len(lines):
+                line += lines[i + 1]
             text = line.split("</a>", 1)[-1]
         elif line.startswith("###### "):
             text = line[7:]

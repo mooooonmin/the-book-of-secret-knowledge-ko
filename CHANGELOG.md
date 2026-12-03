@@ -10,3 +10,8 @@
 - 번역본과 원문의 제목·코드·링크를 대조하고 장별 진행률을 보여 주는 `scripts/check_translation.py`
 - 문체·용어를 정한 TRANSLATION.md
 - README 번역: 앞부분(소개·기여 안내·목차)과 장 제목 15개
+- README 번역: CLI 도구 장(절 제목 18개, 목록 176개)
+
+### 수정
+
+- `check_translation.py --progress`가 두 줄로 나뉜 목록 항목(sslyze)을 번역된 것으로 세도록 수정

@@ -84,6 +84,16 @@ def test_장별_진행률을_센다():
     assert ct.progress(ORIGINAL) == [("CLI Tools", 0, 2)]
 
 
+def test_두_줄로_나뉜_목록_항목도_번역으로_센다():
+    # 원문의 sslyze 항목처럼 </a>가 다음 줄에 있는 경우
+    text = (
+        "#### CLI 도구 &nbsp;\n"
+        '&nbsp;&nbsp; <a href="https://example.com/x"><b>x\n'
+        "</b></a> - 빠른 도구.<br>\n"
+    )
+    assert ct.progress(text) == [("CLI 도구", 1, 1)]
+
+
 def test_저장소의_번역본이_원문과_구조가_같다():
     original = (ROOT / "upstream" / "README.md").read_text(encoding="utf-8")
     translated = (ROOT / "README.md").read_text(encoding="utf-8")
