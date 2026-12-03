@@ -56,3 +56,7 @@
 | open source | 오픈소스 |
 | command-line | 명령줄 |
 | file system | 파일 시스템 |
+| subdomain | 하위 도메인 |
+| load testing | 부하 테스트 |
+| brute forcer (디렉터리·DNS) | 무차별 탐색 도구 |
+| swiss army knife | 맥가이버 칼 |
