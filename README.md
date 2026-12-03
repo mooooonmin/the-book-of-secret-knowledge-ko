@@ -388,331 +388,331 @@ GitHub는 커밋의 [RSS/Atom](https://github.com/trimstray/the-book-of-secret-k
 
 #### GUI 도구 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### :black_small_square: Terminal emulators
+##### :black_small_square: 터미널 에뮬레이터
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/Guake/guake"><b>Guake</b></a> - is a dropdown terminal made for the GNOME desktop environment.<br>
-&nbsp;&nbsp; <a href="https://gnometerminator.blogspot.com/p/introduction.html"><b>Terminator</b></a> - is based on GNOME Terminal, useful features for sysadmins and other users.<br>
-&nbsp;&nbsp; <a href="https://sw.kovidgoyal.net/kitty/"><b>Kitty</b></a> - is a GPU based terminal emulator that supports smooth scrolling and images.<br>
-&nbsp;&nbsp; <a href="https://github.com/alacritty/alacritty"><b>Alacritty</b></a> - is a fast, cross-platform, OpenGL terminal emulator.<br>
+&nbsp;&nbsp; <a href="https://github.com/Guake/guake"><b>Guake</b></a> - GNOME 데스크톱 환경용 드롭다운 터미널.<br>
+&nbsp;&nbsp; <a href="https://gnometerminator.blogspot.com/p/introduction.html"><b>Terminator</b></a> - GNOME Terminal 기반으로, 시스템 관리자와 일반 사용자에게 유용한 기능을 더한 터미널.<br>
+&nbsp;&nbsp; <a href="https://sw.kovidgoyal.net/kitty/"><b>Kitty</b></a> - 부드러운 스크롤과 이미지를 지원하는 GPU 기반 터미널 에뮬레이터.<br>
+&nbsp;&nbsp; <a href="https://github.com/alacritty/alacritty"><b>Alacritty</b></a> - 빠른 크로스 플랫폼 OpenGL 터미널 에뮬레이터.<br>
 </p>
 
-##### :black_small_square: Network
+##### :black_small_square: 네트워크
 
 <p>
-&nbsp;&nbsp; <a href="https://www.wireshark.org/"><b>Wireshark</b></a> - is the world’s foremost and widely-used network protocol analyzer.<br>
-&nbsp;&nbsp; <a href="https://www.ettercap-project.org/"><b>Ettercap</b></a> - is a comprehensive network monitor tool.<br>
-&nbsp;&nbsp; <a href="https://etherape.sourceforge.io/"><b>EtherApe</b></a> - is a graphical network monitoring solution.<br>
-&nbsp;&nbsp; <a href="https://packetsender.com/"><b>Packet Sender</b></a> - is a networking utility for packet generation and built-in UDP/TCP/SSL client and servers.<br>
-&nbsp;&nbsp; <a href="https://ostinato.org/"><b>Ostinato</b></a> - is a packet crafter and traffic generator.<br>
-&nbsp;&nbsp; <a href="https://jmeter.apache.org/"><b>JMeter™</b></a> - open source software to load test functional behavior and measure performance.<br>
-&nbsp;&nbsp; <a href="https://github.com/locustio/locust"><b>locust</b></a> - scalable user load testing tool written in Python.<br>
+&nbsp;&nbsp; <a href="https://www.wireshark.org/"><b>Wireshark</b></a> - 세계에서 가장 앞서 있고 널리 쓰이는 네트워크 프로토콜 분석기.<br>
+&nbsp;&nbsp; <a href="https://www.ettercap-project.org/"><b>Ettercap</b></a> - 종합 네트워크 모니터링 도구.<br>
+&nbsp;&nbsp; <a href="https://etherape.sourceforge.io/"><b>EtherApe</b></a> - 그래픽 네트워크 모니터링 솔루션.<br>
+&nbsp;&nbsp; <a href="https://packetsender.com/"><b>Packet Sender</b></a> - 패킷을 만들고 UDP/TCP/SSL 클라이언트·서버를 내장한 네트워크 유틸리티.<br>
+&nbsp;&nbsp; <a href="https://ostinato.org/"><b>Ostinato</b></a> - 패킷 조립기이자 트래픽 생성기.<br>
+&nbsp;&nbsp; <a href="https://jmeter.apache.org/"><b>JMeter™</b></a> - 기능 동작을 부하 테스트하고 성능을 측정하는 오픈소스 소프트웨어.<br>
+&nbsp;&nbsp; <a href="https://github.com/locustio/locust"><b>locust</b></a> - Python으로 만든, 규모를 키울 수 있는 사용자 부하 테스트 도구.<br>
 </p>
 
-##### :black_small_square: Browsers
+##### :black_small_square: 브라우저
 
 <p>
-&nbsp;&nbsp; <a href="https://www.torproject.org/"><b>TOR Browser</b></a> - protect your privacy and defend yourself against network surveillance and traffic analysis.<br>
+&nbsp;&nbsp; <a href="https://www.torproject.org/"><b>TOR Browser</b></a> - 네트워크 감시와 트래픽 분석으로부터 프라이버시를 지키는 브라우저.<br>
 </p>
 
-##### :black_small_square: Password Managers
+##### :black_small_square: 비밀번호 관리자
 
 <p>
-&nbsp;&nbsp; <a href="https://keepassxc.org/"><b>KeePassXC</b></a> - store your passwords safely and auto-type them into your everyday websites and apps.<br>
-&nbsp;&nbsp; <a href="https://bitwarden.com/"><b>Bitwarden</b></a> - open source password manager with built-in sync.<br>
-&nbsp;&nbsp; <a href="https://github.com/dani-garcia/vaultwarden/"><b>Vaultwarden</b></a> - unofficial Bitwarden compatible server written in Rust.<br>
+&nbsp;&nbsp; <a href="https://keepassxc.org/"><b>KeePassXC</b></a> - 비밀번호를 안전하게 저장하고 매일 쓰는 웹사이트와 앱에 자동으로 입력해 주는 도구.<br>
+&nbsp;&nbsp; <a href="https://bitwarden.com/"><b>Bitwarden</b></a> - 동기화를 내장한 오픈소스 비밀번호 관리자.<br>
+&nbsp;&nbsp; <a href="https://github.com/dani-garcia/vaultwarden/"><b>Vaultwarden</b></a> - Rust로 만든 비공식 Bitwarden 호환 서버.<br>
 </p>
 
-##### :black_small_square: Messengers/IRC Clients
+##### :black_small_square: 메신저/IRC 클라이언트
 
 <p>
-&nbsp;&nbsp; <a href="https://hexchat.github.io/index.html"><b>HexChat</b></a> - is an IRC client based on XChat.<br>
-&nbsp;&nbsp; <a href="https://pidgin.im/"><b>Pidgin</b></a> - is an easy to use and free chat client used by millions.<br>
+&nbsp;&nbsp; <a href="https://hexchat.github.io/index.html"><b>HexChat</b></a> - XChat 기반 IRC 클라이언트.<br>
+&nbsp;&nbsp; <a href="https://pidgin.im/"><b>Pidgin</b></a> - 수백만 명이 쓰는, 쓰기 쉬운 무료 채팅 클라이언트.<br>
 </p>
 
-##### :black_small_square: Messengers (end-to-end encryption)
+##### :black_small_square: 메신저 (종단 간 암호화)
 
 <p>
-&nbsp;&nbsp; <a href="https://www.signal.org/"><b>Signal</b></a> - is an encrypted communications app.<br>
-&nbsp;&nbsp; <a href="https://wire.com/en/"><b>Wire</b></a> - secure messaging, file sharing, voice calls and video conferences.<br>
-&nbsp;&nbsp; <a href="https://github.com/prof7bit/TorChat"><b>TorChat</b></a> - decentralized anonymous instant messenger on top of Tor Hidden Services.<br>
-&nbsp;&nbsp; <a href="https://matrix.org/"><b>Matrix</b></a> - an open network for secure, decentralized, real-time communication.<br>
+&nbsp;&nbsp; <a href="https://www.signal.org/"><b>Signal</b></a> - 암호화 통신 앱.<br>
+&nbsp;&nbsp; <a href="https://wire.com/en/"><b>Wire</b></a> - 보안 메시지, 파일 공유, 음성 통화, 화상 회의.<br>
+&nbsp;&nbsp; <a href="https://github.com/prof7bit/TorChat"><b>TorChat</b></a> - Tor Hidden Service 위에서 동작하는 탈중앙 익명 메신저.<br>
+&nbsp;&nbsp; <a href="https://matrix.org/"><b>Matrix</b></a> - 안전한 탈중앙 실시간 통신을 위한 개방형 네트워크.<br>
 </p>
 
-##### :black_small_square: Text editors
+##### :black_small_square: 텍스트 편집기
 
 <p>
-&nbsp;&nbsp; <a href="https://www.sublimetext.com/3"><b>Sublime Text</b></a> - is a lightweight, cross-platform code editor known for its speed, ease of use.<br>
-&nbsp;&nbsp; <a href="https://code.visualstudio.com/"><b>Visual Studio Code</b></a> - an open-source and free source code editor developed by Microsoft.<br>
-&nbsp;&nbsp; <a href="https://atom.io/"><b>Atom</b></a> - a hackable text editor for the 21st Century.<br>
+&nbsp;&nbsp; <a href="https://www.sublimetext.com/3"><b>Sublime Text</b></a> - 빠르고 쓰기 쉬운 것으로 알려진 가벼운 크로스 플랫폼 코드 편집기.<br>
+&nbsp;&nbsp; <a href="https://code.visualstudio.com/"><b>Visual Studio Code</b></a> - Microsoft가 개발한 무료 오픈소스 코드 편집기.<br>
+&nbsp;&nbsp; <a href="https://atom.io/"><b>Atom</b></a> - 21세기를 위한, 마음대로 고쳐 쓸 수 있는 텍스트 편집기.<br>
 </p>
 
 #### 웹 도구 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### :black_small_square: Browsers
+##### :black_small_square: 브라우저
 
 <p>
-&nbsp;&nbsp; <a href="https://www.ssllabs.com/ssltest/viewMyClient.html"><b>SSL/TLS Capabilities of Your Browser</b></a> - test your browser's SSL implementation.<br>
-&nbsp;&nbsp; <a href="https://caniuse.com/"><b>Can I use</b></a> - provides up-to-date browser support tables for support of front-end web technologies.<br>
-&nbsp;&nbsp; <a href="https://panopticlick.eff.org/"><b>Panopticlick 3.0</b></a> - is your browser safe against tracking?<br>
-&nbsp;&nbsp; <a href="https://privacy.net/analyzer/"><b>Privacy Analyzer</b></a> - see what data is exposed from your browser.<br>
-&nbsp;&nbsp; <a href="https://browserleaks.com/"><b>Web Browser Security</b></a> - it's all about Web Browser fingerprinting.<br>
-&nbsp;&nbsp; <a href="https://www.howsmyssl.com/"><b>How's My SSL?</b></a> - help a web server developer learn what real world TLS clients were capable of.<br>
-&nbsp;&nbsp; <a href="https://suche.org/sslClientInfo"><b>sslClientInfo</b></a> - client test (incl TLSv1.3 information).<br>
+&nbsp;&nbsp; <a href="https://www.ssllabs.com/ssltest/viewMyClient.html"><b>SSL/TLS Capabilities of Your Browser</b></a> - 브라우저의 SSL 구현 테스트.<br>
+&nbsp;&nbsp; <a href="https://caniuse.com/"><b>Can I use</b></a> - 프런트엔드 웹 기술의 최신 브라우저 지원 현황표.<br>
+&nbsp;&nbsp; <a href="https://panopticlick.eff.org/"><b>Panopticlick 3.0</b></a> - 내 브라우저는 추적으로부터 안전한가?<br>
+&nbsp;&nbsp; <a href="https://privacy.net/analyzer/"><b>Privacy Analyzer</b></a> - 브라우저에서 어떤 데이터가 드러나는지 확인.<br>
+&nbsp;&nbsp; <a href="https://browserleaks.com/"><b>Web Browser Security</b></a> - 웹 브라우저 핑거프린팅의 모든 것.<br>
+&nbsp;&nbsp; <a href="https://www.howsmyssl.com/"><b>How's My SSL?</b></a> - 웹 서버 개발자가 실제 TLS 클라이언트의 지원 기능을 알 수 있게 돕는 서비스.<br>
+&nbsp;&nbsp; <a href="https://suche.org/sslClientInfo"><b>sslClientInfo</b></a> - 클라이언트 테스트(TLSv1.3 정보 포함).<br>
 </p>
 
-##### :black_small_square: SSL/Security
+##### :black_small_square: SSL/보안
 
 <p>
-&nbsp;&nbsp; <a href="https://www.ssllabs.com/ssltest/"><b>SSLLabs Server Test</b></a> - performs a deep analysis of the configuration of any SSL web server.<br>
-&nbsp;&nbsp; <a href="https://dev.ssllabs.com/ssltest/"><b>SSLLabs Server Test (DEV)</b></a> - performs a deep analysis of the configuration of any SSL web server.<br>
-&nbsp;&nbsp; <a href="https://www.immuniweb.com/ssl/"><b>ImmuniWeb® SSLScan</b></a> - test SSL/TLS (PCI DSS, HIPAA and NIST).<br>
-&nbsp;&nbsp; <a href="https://www.jitbit.com/sslcheck/"><b>SSL Check</b></a> - scan your website for non-secure content.<br>
-&nbsp;&nbsp; <a href="http://www.ssltools.com"><b>SSL Scanner</b></a> - analyze website security.<br>
-&nbsp;&nbsp; <a href="https://cryptcheck.fr/"><b>CryptCheck</b></a> - test your TLS server configuration (e.g. ciphers).<br>
-&nbsp;&nbsp; <a href="https://urlscan.io/"><b>urlscan.io</b></a> - service to scan and analyse websites.<br>
-&nbsp;&nbsp; <a href="https://report-uri.com/home/tools"><b>Report URI</b></a> - monitoring security policies like CSP and HPKP.<br>
-&nbsp;&nbsp; <a href="https://csp-evaluator.withgoogle.com/"><b>CSP Evaluator</b></a> - allows developers and security experts to check if a Content Security Policy.<br>
-&nbsp;&nbsp; <a href="https://uselesscsp.com/"><b>Useless CSP</b></a> - public list about CSP in some big players (might make them care a bit more).<br>
-&nbsp;&nbsp; <a href="https://whynohttps.com/"><b>Why No HTTPS?</b></a> - top 100 websites by Alexa rank not automatically redirecting insecure requests.<br>
-&nbsp;&nbsp; <a href="https://ciphersuite.info/"><b>TLS Cipher Suite Search</b></a>- cipher suite search engine.<br>
-&nbsp;&nbsp; <a href="https://github.com/RaymiiOrg/cipherli.st"><b>cipherli.st</b></a> - strong ciphers for Apache, Nginx, Lighttpd, and more.<b>*</b><br>
-&nbsp;&nbsp; <a href="https://2ton.com.au/dhtool/"><b>dhtool</b></a> - public Diffie-Hellman parameter service/tool.<br>
-&nbsp;&nbsp; <a href="https://badssl.com/"><b>badssl.com</b></a> - memorable site for testing clients against bad SSL configs.<br>
-&nbsp;&nbsp; <a href="https://tlsfun.de/"><b>tlsfun.de</b></a> - registered for various tests regarding the TLS/SSL protocol.<br>
-&nbsp;&nbsp; <a href="https://sslmate.com/caa/"><b>CAA Record Helper</b></a> - generate a CAA policy.<br>
-&nbsp;&nbsp; <a href="https://ccadb.org/resources"><b>Common CA Database</b></a> - repository of information about CAs, and their root and intermediate certificates.<br>
-&nbsp;&nbsp; <a href="https://certstream.calidog.io/"><b>CERTSTREAM</b></a> - real-time certificate transparency log update stream.<br>
-&nbsp;&nbsp; <a href="https://crt.sh/"><b>crt.sh</b></a> - discovers certificates by continually monitoring all of the publicly known CT.<br>
-&nbsp;&nbsp; <a href="https://www.hardenize.com/"><b>Hardenize</b></a> - deploy the security standards.<br>
-&nbsp;&nbsp; <a href="https://cryptcheck.fr/suite/"><b>Cipher suite compatibility</b></a> - test TLS cipher suite compatibility.<br>
-&nbsp;&nbsp; <a href="https://www.urlvoid.com/"><b>urlvoid</b></a> - this service helps you detect potentially malicious websites.<br>
-&nbsp;&nbsp; <a href="https://securitytxt.org/"><b>security.txt</b></a> - a proposed standard (generator) which allows websites to define security policies.<br>
-&nbsp;&nbsp; <a href="https://github.com/mozilla/ssl-config-generator"><b>ssl-config-generator</b></a> - help you follow the Mozilla Server Side TLS configuration guidelines.<br>
-&nbsp;&nbsp; <a href="https://github.com/mjol/TLScan"><b>TLScan</b></a> - pure python, SSL/TLS protocol and cipher scanner/enumerator.<br>
+&nbsp;&nbsp; <a href="https://www.ssllabs.com/ssltest/"><b>SSLLabs Server Test</b></a> - SSL 웹 서버의 설정을 깊이 분석.<br>
+&nbsp;&nbsp; <a href="https://dev.ssllabs.com/ssltest/"><b>SSLLabs Server Test (DEV)</b></a> - SSL 웹 서버의 설정을 깊이 분석.<br>
+&nbsp;&nbsp; <a href="https://www.immuniweb.com/ssl/"><b>ImmuniWeb® SSLScan</b></a> - SSL/TLS 테스트(PCI DSS, HIPAA, NIST).<br>
+&nbsp;&nbsp; <a href="https://www.jitbit.com/sslcheck/"><b>SSL Check</b></a> - 웹사이트에서 안전하지 않은 콘텐츠 찾기.<br>
+&nbsp;&nbsp; <a href="http://www.ssltools.com"><b>SSL Scanner</b></a> - 웹사이트 보안 분석.<br>
+&nbsp;&nbsp; <a href="https://cryptcheck.fr/"><b>CryptCheck</b></a> - TLS 서버 설정(예: 암호 스위트) 테스트.<br>
+&nbsp;&nbsp; <a href="https://urlscan.io/"><b>urlscan.io</b></a> - 웹사이트를 스캔하고 분석하는 서비스.<br>
+&nbsp;&nbsp; <a href="https://report-uri.com/home/tools"><b>Report URI</b></a> - CSP, HPKP 같은 보안 정책 모니터링.<br>
+&nbsp;&nbsp; <a href="https://csp-evaluator.withgoogle.com/"><b>CSP Evaluator</b></a> - 개발자와 보안 전문가가 Content Security Policy를 점검하는 도구.<br>
+&nbsp;&nbsp; <a href="https://uselesscsp.com/"><b>Useless CSP</b></a> - 몇몇 대형 서비스의 CSP를 모은 공개 목록(조금 더 신경 쓰게 만들지도 모름).<br>
+&nbsp;&nbsp; <a href="https://whynohttps.com/"><b>Why No HTTPS?</b></a> - 안전하지 않은 요청을 자동으로 리디렉션하지 않는 Alexa 순위 상위 100개 웹사이트.<br>
+&nbsp;&nbsp; <a href="https://ciphersuite.info/"><b>TLS Cipher Suite Search</b></a> - 암호 스위트 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://github.com/RaymiiOrg/cipherli.st"><b>cipherli.st</b></a> - Apache, Nginx, Lighttpd 등을 위한 강력한 암호 설정.<b>*</b><br>
+&nbsp;&nbsp; <a href="https://2ton.com.au/dhtool/"><b>dhtool</b></a> - 공개 Diffie-Hellman 파라미터 서비스/도구.<br>
+&nbsp;&nbsp; <a href="https://badssl.com/"><b>badssl.com</b></a> - 잘못된 SSL 설정에 대해 클라이언트를 테스트하는, 기억하기 쉬운 사이트.<br>
+&nbsp;&nbsp; <a href="https://tlsfun.de/"><b>tlsfun.de</b></a> - TLS/SSL 프로토콜의 여러 테스트를 위해 등록한 사이트.<br>
+&nbsp;&nbsp; <a href="https://sslmate.com/caa/"><b>CAA Record Helper</b></a> - CAA 정책 생성.<br>
+&nbsp;&nbsp; <a href="https://ccadb.org/resources"><b>Common CA Database</b></a> - CA와 그 루트·중간 인증서 정보 저장소.<br>
+&nbsp;&nbsp; <a href="https://certstream.calidog.io/"><b>CERTSTREAM</b></a> - 인증서 투명성(CT) 로그 갱신을 실시간으로 받아 보는 스트림.<br>
+&nbsp;&nbsp; <a href="https://crt.sh/"><b>crt.sh</b></a> - 공개된 모든 CT 로그를 계속 감시해 인증서를 찾아 주는 서비스.<br>
+&nbsp;&nbsp; <a href="https://www.hardenize.com/"><b>Hardenize</b></a> - 보안 표준 적용.<br>
+&nbsp;&nbsp; <a href="https://cryptcheck.fr/suite/"><b>Cipher suite compatibility</b></a> - TLS 암호 스위트 호환성 테스트.<br>
+&nbsp;&nbsp; <a href="https://www.urlvoid.com/"><b>urlvoid</b></a> - 악성일 수 있는 웹사이트를 찾도록 돕는 서비스.<br>
+&nbsp;&nbsp; <a href="https://securitytxt.org/"><b>security.txt</b></a> - 웹사이트가 보안 정책을 정의하게 해 주는 제안 표준(과 생성기).<br>
+&nbsp;&nbsp; <a href="https://github.com/mozilla/ssl-config-generator"><b>ssl-config-generator</b></a> - Mozilla Server Side TLS 설정 지침을 따르도록 돕는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/mjol/TLScan"><b>TLScan</b></a> - 순수 Python으로 만든 SSL/TLS 프로토콜·암호 스캐너/열거 도구.<br>
 </p>
 
-##### :black_small_square: HTTP Headers & Web Linters
+##### :black_small_square: HTTP 헤더와 웹 린터
 
 <p>
-&nbsp;&nbsp; <a href="https://securityheaders.com/"><b>Security Headers</b></a> - analyse the HTTP response headers (with rating system to the results).<br>
-&nbsp;&nbsp; <a href="https://observatory.mozilla.org/"><b>Observatory by Mozilla</b></a> - set of tools to analyze your website.<br>
-&nbsp;&nbsp; <a href="https://webhint.io/"><b>webhint</b></a> - is a linting tool that will help you with your site's accessibility, speed, security, and more.<br>
+&nbsp;&nbsp; <a href="https://securityheaders.com/"><b>Security Headers</b></a> - HTTP 응답 헤더 분석(결과에 등급을 매김).<br>
+&nbsp;&nbsp; <a href="https://observatory.mozilla.org/"><b>Observatory by Mozilla</b></a> - 웹사이트를 분석하는 도구 모음.<br>
+&nbsp;&nbsp; <a href="https://webhint.io/"><b>webhint</b></a> - 사이트의 접근성, 속도, 보안 등을 개선하도록 돕는 린트 도구.<br>
 </p>
 
 ##### :black_small_square: DNS
 
 <p>
-&nbsp;&nbsp; <a href="http://viewdns.info/"><b>ViewDNS</b></a> - one source for free DNS related tools and information.<br>
-&nbsp;&nbsp; <a href="https://dnslookup.org/"><b>DNSLookup</b></a> - is an advanced DNS lookup tool.<br>
-&nbsp;&nbsp; <a href="https://dnslytics.com/"><b>DNSlytics</b></a> - online DNS investigation tool.<br>
-&nbsp;&nbsp; <a href="https://dnsspy.io/"><b>DNS Spy</b></a> - monitor, validate and verify your DNS configurations.<br>
-&nbsp;&nbsp; <a href="https://zonemaster.iis.se/en/"><b>Zonemaster</b></a> - helps you to control how your DNS works.<br>
-&nbsp;&nbsp; <a href="http://leafdns.com/"><b>Leaf DNS</b></a> - comprehensive DNS tester.<br>
-&nbsp;&nbsp; <a href="https://findsubdomains.com/"><b>Find subdomains online</b></a> - find subdomains for security assessment penetration test.<br>
-&nbsp;&nbsp; <a href="https://dnsdumpster.com/"><b>DNSdumpster</b></a> - dns recon & research, find & lookup dns records.<br>
-&nbsp;&nbsp; <a href="https://dnstable.com/"><b>DNS Table online</b></a> - search for DNS records by domain, IP, CIDR, ISP.<br>
-&nbsp;&nbsp; <a href="https://intodns.com/"><b>intoDNS</b></a> - DNS and mail server health checker.<br>
-&nbsp;&nbsp; <a href="http://www.zonecut.net/dns/"><b>DNS Bajaj</b></a> - check the delegation of your domain.<br>
-&nbsp;&nbsp; <a href="https://www.buddyns.com/delegation-lab/"><b>BuddyDNS Delegation LAB</b></a> - check, trace and visualize delegation of your domain.<br>
-&nbsp;&nbsp; <a href="https://dnssec-debugger.verisignlabs.com/"><b>dnssec-debugger</b></a> - DS or DNSKEY records validator.<br>
-&nbsp;&nbsp; <a href="http://ptrarchive.com/"><b>PTRarchive.com</b></a> - this site is responsible for the safekeeping of historical reverse DNS records.<br>
-&nbsp;&nbsp; <a href="http://xip.io/"><b>xip.io</b></a> - wildcard DNS for everyone.<br>
-&nbsp;&nbsp; <a href="https://nip.io/"><b>nip.io</b></a> - dead simple wildcard DNS for any IP Address.<br>
-&nbsp;&nbsp; <a href="https://ceipam.eu/en/dnslookup.php"><b>dnslookup (ceipam)</b></a> - one of the best DNS propagation checker (and not only).<br>
-&nbsp;&nbsp; <a href="https://whatsmydns.com"><b>What's My DNS</b></a> - DNS propagation checking tool.<br>
-&nbsp;&nbsp; <a href="https://blog.erbbysam.com/index.php/2019/02/09/dnsgrep/"><b>DNSGrep</b></a> - quickly searching large DNS datasets.<br>
+&nbsp;&nbsp; <a href="http://viewdns.info/"><b>ViewDNS</b></a> - 무료 DNS 관련 도구와 정보를 한곳에서.<br>
+&nbsp;&nbsp; <a href="https://dnslookup.org/"><b>DNSLookup</b></a> - 고급 DNS 조회 도구.<br>
+&nbsp;&nbsp; <a href="https://dnslytics.com/"><b>DNSlytics</b></a> - 온라인 DNS 조사 도구.<br>
+&nbsp;&nbsp; <a href="https://dnsspy.io/"><b>DNS Spy</b></a> - DNS 설정 모니터링·검증.<br>
+&nbsp;&nbsp; <a href="https://zonemaster.iis.se/en/"><b>Zonemaster</b></a> - DNS가 어떻게 동작하는지 점검하도록 돕는 도구.<br>
+&nbsp;&nbsp; <a href="http://leafdns.com/"><b>Leaf DNS</b></a> - 종합 DNS 테스터.<br>
+&nbsp;&nbsp; <a href="https://findsubdomains.com/"><b>Find subdomains online</b></a> - 보안 평가와 침투 테스트를 위한 하위 도메인 찾기.<br>
+&nbsp;&nbsp; <a href="https://dnsdumpster.com/"><b>DNSdumpster</b></a> - DNS 정찰과 조사, DNS 레코드 찾기·조회.<br>
+&nbsp;&nbsp; <a href="https://dnstable.com/"><b>DNS Table online</b></a> - 도메인, IP, CIDR, ISP로 DNS 레코드 검색.<br>
+&nbsp;&nbsp; <a href="https://intodns.com/"><b>intoDNS</b></a> - DNS·메일 서버 상태 점검.<br>
+&nbsp;&nbsp; <a href="http://www.zonecut.net/dns/"><b>DNS Bajaj</b></a> - 도메인 위임 확인.<br>
+&nbsp;&nbsp; <a href="https://www.buddyns.com/delegation-lab/"><b>BuddyDNS Delegation LAB</b></a> - 도메인 위임 확인, 추적, 시각화.<br>
+&nbsp;&nbsp; <a href="https://dnssec-debugger.verisignlabs.com/"><b>dnssec-debugger</b></a> - DS·DNSKEY 레코드 검증기.<br>
+&nbsp;&nbsp; <a href="http://ptrarchive.com/"><b>PTRarchive.com</b></a> - 과거 역방향 DNS 레코드를 보관하는 사이트.<br>
+&nbsp;&nbsp; <a href="http://xip.io/"><b>xip.io</b></a> - 누구나 쓰는 와일드카드 DNS.<br>
+&nbsp;&nbsp; <a href="https://nip.io/"><b>nip.io</b></a> - 어떤 IP 주소에든 쓸 수 있는 아주 간단한 와일드카드 DNS.<br>
+&nbsp;&nbsp; <a href="https://ceipam.eu/en/dnslookup.php"><b>dnslookup (ceipam)</b></a> - 손꼽히는 DNS 전파 확인 도구(그 밖의 기능도 있음).<br>
+&nbsp;&nbsp; <a href="https://whatsmydns.com"><b>What's My DNS</b></a> - DNS 전파 확인 도구.<br>
+&nbsp;&nbsp; <a href="https://blog.erbbysam.com/index.php/2019/02/09/dnsgrep/"><b>DNSGrep</b></a> - 대규모 DNS 데이터셋 빠르게 검색하기.<br>
 </p>
 
-##### :black_small_square: Mail
+##### :black_small_square: 메일
 
 <p>
-&nbsp;&nbsp; <a href="https://luxsci.com/smtp-tls-checker"><b>smtp-tls-checker</b></a> - check an email domain for SMTP TLS support.<br>
-&nbsp;&nbsp; <a href="https://mxtoolbox.com/SuperTool.aspx"><b>MX Toolbox</b></a> - all of your MX record, DNS, blacklist and SMTP diagnostics in one integrated tool.<br>
-&nbsp;&nbsp; <a href="https://www.checktls.com/index.html"><b>Secure Email</b></a> - complete email test tools for email technicians.<br>
-&nbsp;&nbsp; <a href="http://www.blacklistalert.org/"><b>blacklistalert</b></a> - checks to see if your domain is on a Real Time Spam Blacklist.<br>
-&nbsp;&nbsp; <a href="http://multirbl.valli.org/"><b>MultiRBL</b></a> - complete IP check for sending Mailservers.<br>
-&nbsp;&nbsp; <a href="https://dkimvalidator.com/"><b>DKIM SPF & Spam Assassin Validator</b></a> - checks mail authentication and scores messages with Spam Assassin.<br>
+&nbsp;&nbsp; <a href="https://luxsci.com/smtp-tls-checker"><b>smtp-tls-checker</b></a> - 이메일 도메인의 SMTP TLS 지원 여부 확인.<br>
+&nbsp;&nbsp; <a href="https://mxtoolbox.com/SuperTool.aspx"><b>MX Toolbox</b></a> - MX 레코드, DNS, 블랙리스트, SMTP 진단을 하나로 합친 도구.<br>
+&nbsp;&nbsp; <a href="https://www.checktls.com/index.html"><b>Secure Email</b></a> - 이메일 기술자를 위한 종합 이메일 테스트 도구.<br>
+&nbsp;&nbsp; <a href="http://www.blacklistalert.org/"><b>blacklistalert</b></a> - 도메인이 실시간 스팸 블랙리스트에 올랐는지 확인.<br>
+&nbsp;&nbsp; <a href="http://multirbl.valli.org/"><b>MultiRBL</b></a> - 발송 메일 서버의 IP를 종합 점검.<br>
+&nbsp;&nbsp; <a href="https://dkimvalidator.com/"><b>DKIM SPF & Spam Assassin Validator</b></a> - 메일 인증을 확인하고 Spam Assassin으로 메시지 점수를 매기는 도구.<br>
 </p>
 
-##### :black_small_square: Encoders/Decoders and Regex testing
+##### :black_small_square: 인코더/디코더와 정규식 테스트
 
 <p>
-&nbsp;&nbsp; <a href="https://www.url-encode-decode.com/"><b>URL Encode/Decode</b></a> - tool from above to either encode or decode a string of text.<br>
-&nbsp;&nbsp; <a href="https://uncoder.io/"><b>Uncoder</b></a> - the online translator for search queries on log data.<br>
-&nbsp;&nbsp; <a href="https://regex101.com/"><b>Regex101</b></a> - online regex tester and debugger: PHP, PCRE, Python, Golang and JavaScript.<br>
-&nbsp;&nbsp; <a href="https://regexr.com/"><b>RegExr</b></a> - online tool to learn, build, & test Regular Expressions (RegEx / RegExp).<br>
-&nbsp;&nbsp; <a href="https://www.regextester.com/"><b>RegEx Testing</b></a> - online regex testing tool.<br>
-&nbsp;&nbsp; <a href="https://www.regexpal.com/"><b>RegEx Pal</b></a> - online regex testing tool + other tools.<br>
-&nbsp;&nbsp; <a href="https://gchq.github.io/CyberChef/"><b>The Cyber Swiss Army Knife</b></a> - a web app for encryption, encoding, compression and data analysis.<br>
+&nbsp;&nbsp; <a href="https://www.url-encode-decode.com/"><b>URL Encode/Decode</b></a> - 문자열을 인코딩하거나 디코딩하는 도구.<br>
+&nbsp;&nbsp; <a href="https://uncoder.io/"><b>Uncoder</b></a> - 로그 데이터 검색 쿼리를 다른 형식으로 바꿔 주는 온라인 변환기.<br>
+&nbsp;&nbsp; <a href="https://regex101.com/"><b>Regex101</b></a> - 온라인 정규식 테스터·디버거: PHP, PCRE, Python, Golang, JavaScript.<br>
+&nbsp;&nbsp; <a href="https://regexr.com/"><b>RegExr</b></a> - 정규식(RegEx / RegExp)을 배우고 만들고 테스트하는 온라인 도구.<br>
+&nbsp;&nbsp; <a href="https://www.regextester.com/"><b>RegEx Testing</b></a> - 온라인 정규식 테스트 도구.<br>
+&nbsp;&nbsp; <a href="https://www.regexpal.com/"><b>RegEx Pal</b></a> - 온라인 정규식 테스트 도구와 그 밖의 도구.<br>
+&nbsp;&nbsp; <a href="https://gchq.github.io/CyberChef/"><b>The Cyber Swiss Army Knife</b></a> - 암호화, 인코딩, 압축, 데이터 분석을 위한 웹 앱.<br>
 </p>
 
-##### :black_small_square: Net-tools
+##### :black_small_square: 네트워크 도구
 
 <p>
-&nbsp;&nbsp; <a href="https://toolbar.netcraft.com/site_report"><b>Netcraft</b></a> - detailed report about the site, helping you to make informed choices about their integrity.<b>*</b><br>
-&nbsp;&nbsp; <a href="https://atlas.ripe.net/"><b>RIPE NCC Atlas</b></a> - a global, open, distributed Internet measurement platform.<br>
-&nbsp;&nbsp; <a href="https://www.robtex.com/"><b>Robtex</b></a> - uses various sources to gather public information about IP numbers, domain names, host names, etc.<br>
-&nbsp;&nbsp; <a href="https://securitytrails.com/"><b>Security Trails</b></a> - APIs for Security Companies, Researchers and Teams.<br>
-&nbsp;&nbsp; <a href="https://tools.keycdn.com/curl"><b>Online Curl</b></a> - curl test, analyze HTTP Response Headers.<br>
-&nbsp;&nbsp; <a href="https://extendsclass.com/"><b>Online Tools for Developers</b></a> - HTTP API tools, testers, encoders, converters, formatters, and other tools.<br>
-&nbsp;&nbsp; <a href="https://ping.eu/"><b>Ping.eu</b></a> - online Ping, Traceroute, DNS lookup, WHOIS and others.<br>
-&nbsp;&nbsp; <a href="https://network-tools.com/"><b>Network-Tools</b></a> - network tools for webmasters, IT technicians & geeks.<br>
-&nbsp;&nbsp; <a href="https://bgpview.io/"><b>BGPview</b></a> - search for any ASN, IP, Prefix or Resource name.<br>
-&nbsp;&nbsp; <a href="https://isbgpsafeyet.com/"><b>Is BGP safe yet?</b></a> - check BGP (RPKI) security of ISPs and other major Internet players.<br>
-&nbsp;&nbsp; <a href="https://riseup.net/"><b>Riseup</b></a> - provides online communication tools for people and groups working on liberatory social change.<br>
-&nbsp;&nbsp; <a href="https://www.virustotal.com/gui/home/upload"><b>VirusTotal</b></a> - analyze suspicious files and URLs to detect types of malware.<br>
+&nbsp;&nbsp; <a href="https://toolbar.netcraft.com/site_report"><b>Netcraft</b></a> - 사이트의 무결성을 판단하도록 돕는 상세 보고서.<b>*</b><br>
+&nbsp;&nbsp; <a href="https://atlas.ripe.net/"><b>RIPE NCC Atlas</b></a> - 전 세계에 분산된 개방형 인터넷 측정 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://www.robtex.com/"><b>Robtex</b></a> - 여러 출처에서 IP 번호, 도메인 이름, 호스트 이름 등의 공개 정보를 모으는 서비스.<br>
+&nbsp;&nbsp; <a href="https://securitytrails.com/"><b>Security Trails</b></a> - 보안 회사, 연구자, 팀을 위한 API.<br>
+&nbsp;&nbsp; <a href="https://tools.keycdn.com/curl"><b>Online Curl</b></a> - curl 테스트, HTTP 응답 헤더 분석.<br>
+&nbsp;&nbsp; <a href="https://extendsclass.com/"><b>Online Tools for Developers</b></a> - HTTP API 도구, 테스터, 인코더, 변환기, 포매터 등.<br>
+&nbsp;&nbsp; <a href="https://ping.eu/"><b>Ping.eu</b></a> - 온라인 Ping, Traceroute, DNS 조회, WHOIS 등.<br>
+&nbsp;&nbsp; <a href="https://network-tools.com/"><b>Network-Tools</b></a> - 웹마스터, IT 기술자, 괴짜를 위한 네트워크 도구.<br>
+&nbsp;&nbsp; <a href="https://bgpview.io/"><b>BGPview</b></a> - ASN, IP, 프리픽스, 자원 이름 검색.<br>
+&nbsp;&nbsp; <a href="https://isbgpsafeyet.com/"><b>Is BGP safe yet?</b></a> - ISP와 주요 인터넷 사업자의 BGP(RPKI) 보안 확인.<br>
+&nbsp;&nbsp; <a href="https://riseup.net/"><b>Riseup</b></a> - 해방적 사회 변화를 위해 일하는 개인과 단체에게 온라인 통신 도구를 제공하는 곳.<br>
+&nbsp;&nbsp; <a href="https://www.virustotal.com/gui/home/upload"><b>VirusTotal</b></a> - 의심스러운 파일과 URL을 분석해 악성코드 종류를 찾아 주는 서비스.<br>
 </p>
 
-##### :black_small_square: Privacy
+##### :black_small_square: 프라이버시
 
 <p>
-&nbsp;&nbsp; <a href="https://www.privacyguides.org/"><b>privacyguides.org</b></a> - provides knowledge and tools to protect your privacy against global mass surveillance.<br>
-&nbsp;&nbsp; <a href="https://dnsprivacy.org/wiki/display/DP/DNS+Privacy+Test+Servers"><b>DNS Privacy Test Servers</b></a> - DNS privacy recursive servers list (with a 'no logging' policy).<br>
+&nbsp;&nbsp; <a href="https://www.privacyguides.org/"><b>privacyguides.org</b></a> - 전 세계적 대량 감시로부터 프라이버시를 지키는 지식과 도구.<br>
+&nbsp;&nbsp; <a href="https://dnsprivacy.org/wiki/display/DP/DNS+Privacy+Test+Servers"><b>DNS Privacy Test Servers</b></a> - DNS 프라이버시 재귀 서버 목록('로그를 남기지 않는' 정책).<br>
 </p>
 
-##### :black_small_square: Code parsers/playgrounds
+##### :black_small_square: 코드 분석기/플레이그라운드
 
 <p>
-&nbsp;&nbsp; <a href="https://www.shellcheck.net/"><b>ShellCheck</b></a> - finds bugs in your shell scripts.<br>
-&nbsp;&nbsp; <a href="https://explainshell.com/"><b>explainshell</b></a> - get interactive help texts for shell commands.<br>
-&nbsp;&nbsp; <a href="https://jsbin.com/?html,output"><b>jsbin</b></a> - live pastebin for HTML, CSS & JavaScript, and more.<br>
-&nbsp;&nbsp; <a href="https://codesandbox.io/"><b>CodeSandbox</b></a> - online code editor for web application development.<br>
-&nbsp;&nbsp; <a href="http://sandbox.onlinephpfunctions.com/"><b>PHP Sandbox</b></a> - test your PHP code with this code tester.<br>
-&nbsp;&nbsp; <a href="https://www.repl.it/"><b>Repl.it</b></a> - an instant IDE to learn, build, collaborate, and host all in one place.<br>
-&nbsp;&nbsp; <a href="http://www.vclfiddle.net/"><b>vclFiddle</b></a> - is an online tool for experimenting with the Varnish Cache VCL.<br>
-&nbsp;&nbsp; <a href="https://github.com/hadolint/hadolint"><b>Haskell Dockerfile Linter</b></a> - a smarter Dockerfile linter that helps you build best practice Docker images.<br>
+&nbsp;&nbsp; <a href="https://www.shellcheck.net/"><b>ShellCheck</b></a> - 셸 스크립트의 버그를 찾아 주는 도구.<br>
+&nbsp;&nbsp; <a href="https://explainshell.com/"><b>explainshell</b></a> - 셸 명령의 도움말을 대화형으로 보여 주는 도구.<br>
+&nbsp;&nbsp; <a href="https://jsbin.com/?html,output"><b>jsbin</b></a> - HTML, CSS, JavaScript 등을 위한 실시간 pastebin.<br>
+&nbsp;&nbsp; <a href="https://codesandbox.io/"><b>CodeSandbox</b></a> - 웹 애플리케이션 개발용 온라인 코드 편집기.<br>
+&nbsp;&nbsp; <a href="http://sandbox.onlinephpfunctions.com/"><b>PHP Sandbox</b></a> - PHP 코드를 테스트하는 도구.<br>
+&nbsp;&nbsp; <a href="https://www.repl.it/"><b>Repl.it</b></a> - 배우고 만들고 협업하고 호스팅하는 일을 한곳에서 하는 즉석 IDE.<br>
+&nbsp;&nbsp; <a href="http://www.vclfiddle.net/"><b>vclFiddle</b></a> - Varnish Cache VCL을 실험하는 온라인 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/hadolint/hadolint"><b>Haskell Dockerfile Linter</b></a> - 모범 사례에 맞는 Docker 이미지를 만들도록 돕는 더 똑똑한 Dockerfile 린터.<br>
 </p>
 
-##### :black_small_square: Performance
+##### :black_small_square: 성능
 
 <p>
-&nbsp;&nbsp; <a href="https://gtmetrix.com/"><b>GTmetrix</b></a> - analyze your site’s speed and make it faster.<br>
-&nbsp;&nbsp; <a href="https://performance.sucuri.net/"><b>Sucuri loadtimetester</b></a> - test here the
-performance of any of your sites from across the globe.<br>
-&nbsp;&nbsp; <a href="https://tools.pingdom.com/"><b>Pingdom Tools</b></a> - analyze your site’s speed around the world.<br>
-&nbsp;&nbsp; <a href="https://pingme.io/"><b>PingMe.io</b></a> - run website latency tests across multiple geographic regions.<br>
-&nbsp;&nbsp; <a href="https://developers.google.com/speed/pagespeed/insights/"><b>PageSpeed Insights</b></a> - analyze your site’s speed and make it faster.<br>
-&nbsp;&nbsp; <a href="https://web.dev/"><b>web.dev</b></a> - helps developers like you learn and apply the web's modern capabilities to your own sites and apps.<br>
-&nbsp;&nbsp; <a href="https://github.com/GoogleChrome/lighthouse"><b>Lighthouse</b></a> - automated auditing, performance metrics, and best practices for the web.<br>
+&nbsp;&nbsp; <a href="https://gtmetrix.com/"><b>GTmetrix</b></a> - 사이트 속도를 분석하고 더 빠르게 만들기.<br>
+&nbsp;&nbsp; <a href="https://performance.sucuri.net/"><b>Sucuri loadtimetester</b></a> - 전 세계 여러 곳에서
+내 사이트의 성능을 테스트하는 도구.<br>
+&nbsp;&nbsp; <a href="https://tools.pingdom.com/"><b>Pingdom Tools</b></a> - 전 세계에서 사이트 속도 분석.<br>
+&nbsp;&nbsp; <a href="https://pingme.io/"><b>PingMe.io</b></a> - 여러 지역에서 웹사이트 지연 시간 테스트.<br>
+&nbsp;&nbsp; <a href="https://developers.google.com/speed/pagespeed/insights/"><b>PageSpeed Insights</b></a> - 사이트 속도를 분석하고 더 빠르게 만들기.<br>
+&nbsp;&nbsp; <a href="https://web.dev/"><b>web.dev</b></a> - 개발자가 웹의 최신 기능을 배워 자신의 사이트와 앱에 적용하도록 돕는 곳.<br>
+&nbsp;&nbsp; <a href="https://github.com/GoogleChrome/lighthouse"><b>Lighthouse</b></a> - 웹을 위한 자동 감사, 성능 지표, 모범 사례.<br>
 </p>
 
-##### :black_small_square: Mass scanners (search engines)
+##### :black_small_square: 대량 스캐너 (검색 엔진)
 
 <p>
-&nbsp;&nbsp; <a href="https://censys.io/"><b>Censys</b></a> - platform that helps information security practitioners discover, monitor, and analyze devices.<br>
-&nbsp;&nbsp; <a href="https://www.shodan.io/"><b>Shodan</b></a> - the world's first search engine for Internet-connected devices.<br>
-&nbsp;&nbsp; <a href="https://2000.shodan.io/#/"><b>Shodan 2000</b></a> - this tool looks for randomly generated data from Shodan.<br>
-&nbsp;&nbsp; <a href="https://viz.greynoise.io/table"><b>GreyNoise</b></a> - mass scanner such as Shodan and Censys.<br>
-&nbsp;&nbsp; <a href="https://www.zoomeye.org/"><b>ZoomEye</b></a> - search engine for cyberspace that lets the user find specific network components.<br>
-&nbsp;&nbsp; <a href="https://netograph.io/"><b>netograph</b></a> - tools to monitor and understand deep structure of the web.<br>
-&nbsp;&nbsp; <a href="https://fofa.so/"><b>FOFA</b></a> - is a cyberspace search engine.<br>
-&nbsp;&nbsp; <a href="https://www.onyphe.io/"><b>onyphe</b></a> - is a search engine for open-source and cyber threat intelligence data collected.<br>
-&nbsp;&nbsp; <a href="https://intelx.io/"><b>IntelligenceX</b></a> - is a search engine and data archive.<br>
-&nbsp;&nbsp; <a href="https://app.binaryedge.io/"><b>binaryedge</b></a> - it scan the entire internet space and create real-time threat intelligence streams and reports.<br>
-&nbsp;&nbsp; <a href="https://spyse.com/"><b>Spyse</b></a> - Internet assets registry: networks, threats, web objects, etc.<br>
-&nbsp;&nbsp; <a href="https://wigle.net/"><b>wigle</b></a> - is a submission-based catalog of wireless networks. All the networks. Found by Everyone.<br>
-&nbsp;&nbsp; <a href="https://publicwww.com/"><b>PublicWWW</b></a> - find any alphanumeric snippet, signature or keyword in the web pages HTML, JS and CSS code.<br>
-&nbsp;&nbsp; <a href="https://inteltechniques.com/index.html"><b>IntelTechniques</b></a> - this repository contains hundreds of online search utilities.<br>
-&nbsp;&nbsp; <a href="https://hunter.io/"><b>hunter</b></a> - lets you find email addresses in seconds and connect with the people that matter for your business.<br>
-&nbsp;&nbsp; <a href="https://ghostproject.fr/"><b>GhostProject?</b></a> - search by full email address or username.<br>
-&nbsp;&nbsp; <a href="https://www.databreaches.live/"><b>databreaches</b></a> - was my email affected by data breach?<br>
-&nbsp;&nbsp; <a href="https://weleakinfo.com"><b>We Leak Info</b></a> - world's fastest and largest data breach search engine.<br>
-&nbsp;&nbsp; <a href="https://pulsedive.com/"><b>Pulsedive</b></a> - scans of malicious URLs, IPs, and domains, including port scans and web requests.<br>
-&nbsp;&nbsp; <a href="https://buckets.grayhatwarfare.com/"><b>Buckets by Grayhatwarfar</b></a> - database with public search for Open Amazon S3 Buckets and their contents.<br>
-&nbsp;&nbsp; <a href="https://vigilante.pw/"><b>Vigilante.pw</b></a> - the breached database directory.<br>
-&nbsp;&nbsp; <a href="https://builtwith.com/"><b>builtwith</b></a> - find out what websites are built with.<br>
-&nbsp;&nbsp; <a href="https://nerdydata.com/"><b>NerdyData</b></a> - search the web's source code for technologies, across millions of sites.<br>
-&nbsp;&nbsp; <a href="http://zorexeye.com/"><b>zorexeye</b></a> - search for sites, images, apps, softwares & more.<br>
-&nbsp;&nbsp; <a href="https://www.mmnt.net/"><b>Mamont's open FTP Index</b></a> - if a target has an open FTP site with accessible content it will be listed here.<br>
-&nbsp;&nbsp; <a href="https://osintframework.com/"><b>OSINT Framework</b></a> - focused on gathering information from free tools or resources.<br>
-&nbsp;&nbsp; <a href="https://www.maltiverse.com/search"><b>maltiverse</b></a> - is a service oriented to cybersecurity analysts.<br>
-&nbsp;&nbsp; <a href="https://leakedsource.ru/main/"><b>Leaked Source</b></a> - is a collaboration of data found online in the form of a lookup.<br>
-&nbsp;&nbsp; <a href="https://search.weleakinfo.com/"><b>We Leak Info</b></a> - to help everyday individuals secure their online life, avoiding getting hacked.<br>
-&nbsp;&nbsp; <a href="https://pipl.com/"><b>pipl</b></a> - is the place to find the person behind the email address, social username or phone number.<br>
-&nbsp;&nbsp; <a href="https://abuse.ch/"><b>abuse.ch</b></a> - is operated by a random swiss guy fighting malware for non-profit.<br>
-&nbsp;&nbsp; <a href="http://malc0de.com/database/"><b>malc0de</b></a> - malware search engine.<br>
-&nbsp;&nbsp; <a href="https://cybercrime-tracker.net/index.php"><b>Cybercrime Tracker</b></a> - monitors and tracks various malware families that are used to perpetrate cyber crimes.<br>
-&nbsp;&nbsp; <a href="https://github.com/eth0izzle/shhgit/"><b>shhgit</b></a> - find GitHub secrets in real time.<br>
-&nbsp;&nbsp; <a href="https://searchcode.com/"><b>searchcode</b></a> - helping you find real world examples of functions, API's and libraries.<br>
-&nbsp;&nbsp; <a href="http://www.insecam.org/"><b>Insecam</b></a> - the world biggest directory of online surveillance security cameras.<br>
-&nbsp;&nbsp; <a href="http://index-of.es/"><b>index-of</b></a> - contains great stuff like: security, hacking, reverse engineering, cryptography, programming etc.<br>
-&nbsp;&nbsp; <a href="https://opendata.rapid7.com/"><b>Rapid7 Labs Open Data</b></a> - is a great resources of datasets from Project Sonar.<br>
-&nbsp;&nbsp; <a href="https://webtechsurvey.com/common-response-headers"><b>Common Response Headers</b></a> - the largest database of HTTP response headers.<br>
-&nbsp;&nbsp; <a href="https://labs.inquest.net"><b>InQuest Labs</b></a> - InQuest Labs is an open, interactive, and API driven data portal for security researchers.<br>
+&nbsp;&nbsp; <a href="https://censys.io/"><b>Censys</b></a> - 정보 보안 실무자가 장치를 찾고 모니터링하고 분석하도록 돕는 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://www.shodan.io/"><b>Shodan</b></a> - 세계 최초의 인터넷 연결 장치 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://2000.shodan.io/#/"><b>Shodan 2000</b></a> - Shodan의 데이터를 무작위로 골라 보여 주는 도구.<br>
+&nbsp;&nbsp; <a href="https://viz.greynoise.io/table"><b>GreyNoise</b></a> - Shodan, Censys 같은 대량 스캐너.<br>
+&nbsp;&nbsp; <a href="https://www.zoomeye.org/"><b>ZoomEye</b></a> - 특정 네트워크 구성 요소를 찾게 해 주는 사이버 공간 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://netograph.io/"><b>netograph</b></a> - 웹의 깊은 구조를 모니터링하고 이해하는 도구.<br>
+&nbsp;&nbsp; <a href="https://fofa.so/"><b>FOFA</b></a> - 사이버 공간 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://www.onyphe.io/"><b>onyphe</b></a> - 수집한 오픈소스·사이버 위협 인텔리전스 데이터의 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://intelx.io/"><b>IntelligenceX</b></a> - 검색 엔진이자 데이터 아카이브.<br>
+&nbsp;&nbsp; <a href="https://app.binaryedge.io/"><b>binaryedge</b></a> - 인터넷 공간 전체를 스캔해 실시간 위협 인텔리전스 스트림과 보고서를 만드는 서비스.<br>
+&nbsp;&nbsp; <a href="https://spyse.com/"><b>Spyse</b></a> - 인터넷 자산 등록부: 네트워크, 위협, 웹 객체 등.<br>
+&nbsp;&nbsp; <a href="https://wigle.net/"><b>wigle</b></a> - 제보로 만드는 무선 네트워크 목록. 모두가 찾은 모든 네트워크.<br>
+&nbsp;&nbsp; <a href="https://publicwww.com/"><b>PublicWWW</b></a> - 웹 페이지의 HTML, JS, CSS 코드에서 영숫자 조각, 시그니처, 키워드를 찾는 서비스.<br>
+&nbsp;&nbsp; <a href="https://inteltechniques.com/index.html"><b>IntelTechniques</b></a> - 수백 가지 온라인 검색 유틸리티를 모은 곳.<br>
+&nbsp;&nbsp; <a href="https://hunter.io/"><b>hunter</b></a> - 몇 초 만에 이메일 주소를 찾아 비즈니스에 중요한 사람과 연결해 주는 서비스.<br>
+&nbsp;&nbsp; <a href="https://ghostproject.fr/"><b>GhostProject?</b></a> - 전체 이메일 주소나 사용자 이름으로 검색.<br>
+&nbsp;&nbsp; <a href="https://www.databreaches.live/"><b>databreaches</b></a> - 내 이메일이 데이터 유출에 포함됐을까?<br>
+&nbsp;&nbsp; <a href="https://weleakinfo.com"><b>We Leak Info</b></a> - 세계에서 가장 빠르고 큰 데이터 유출 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://pulsedive.com/"><b>Pulsedive</b></a> - 포트 스캔과 웹 요청을 포함한 악성 URL, IP, 도메인 스캔.<br>
+&nbsp;&nbsp; <a href="https://buckets.grayhatwarfare.com/"><b>Buckets by Grayhatwarfar</b></a> - 공개된 Amazon S3 버킷과 그 내용을 검색하는 데이터베이스.<br>
+&nbsp;&nbsp; <a href="https://vigilante.pw/"><b>Vigilante.pw</b></a> - 유출된 데이터베이스 목록.<br>
+&nbsp;&nbsp; <a href="https://builtwith.com/"><b>builtwith</b></a> - 웹사이트가 무엇으로 만들어졌는지 알아보기.<br>
+&nbsp;&nbsp; <a href="https://nerdydata.com/"><b>NerdyData</b></a> - 수백만 사이트의 소스 코드에서 기술 스택 검색.<br>
+&nbsp;&nbsp; <a href="http://zorexeye.com/"><b>zorexeye</b></a> - 사이트, 이미지, 앱, 소프트웨어 등 검색.<br>
+&nbsp;&nbsp; <a href="https://www.mmnt.net/"><b>Mamont's open FTP Index</b></a> - 대상에 내용을 볼 수 있는 공개 FTP 사이트가 있으면 여기에 나옴.<br>
+&nbsp;&nbsp; <a href="https://osintframework.com/"><b>OSINT Framework</b></a> - 무료 도구나 자료에서 정보를 모으는 데 초점을 맞춘 곳.<br>
+&nbsp;&nbsp; <a href="https://www.maltiverse.com/search"><b>maltiverse</b></a> - 사이버 보안 분석가를 위한 서비스.<br>
+&nbsp;&nbsp; <a href="https://leakedsource.ru/main/"><b>Leaked Source</b></a> - 온라인에서 찾은 데이터를 조회할 수 있게 모은 곳.<br>
+&nbsp;&nbsp; <a href="https://search.weleakinfo.com/"><b>We Leak Info</b></a> - 평범한 사람이 해킹당하지 않고 온라인 생활을 안전하게 지키도록 돕는 서비스.<br>
+&nbsp;&nbsp; <a href="https://pipl.com/"><b>pipl</b></a> - 이메일 주소, 소셜 사용자 이름, 전화번호 뒤에 있는 사람을 찾는 곳.<br>
+&nbsp;&nbsp; <a href="https://abuse.ch/"><b>abuse.ch</b></a> - 어느 스위스인이 비영리로 악성코드와 싸우며 운영하는 곳.<br>
+&nbsp;&nbsp; <a href="http://malc0de.com/database/"><b>malc0de</b></a> - 악성코드 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://cybercrime-tracker.net/index.php"><b>Cybercrime Tracker</b></a> - 사이버 범죄에 쓰이는 여러 악성코드 계열을 감시하고 추적하는 곳.<br>
+&nbsp;&nbsp; <a href="https://github.com/eth0izzle/shhgit/"><b>shhgit</b></a> - GitHub에 올라온 비밀값을 실시간으로 찾는 도구.<br>
+&nbsp;&nbsp; <a href="https://searchcode.com/"><b>searchcode</b></a> - 함수, API, 라이브러리의 실제 사용 예를 찾도록 돕는 곳.<br>
+&nbsp;&nbsp; <a href="http://www.insecam.org/"><b>Insecam</b></a> - 세계 최대의 온라인 보안 감시 카메라 목록.<br>
+&nbsp;&nbsp; <a href="http://index-of.es/"><b>index-of</b></a> - 보안, 해킹, 리버스 엔지니어링, 암호학, 프로그래밍 같은 좋은 자료가 있는 곳.<br>
+&nbsp;&nbsp; <a href="https://opendata.rapid7.com/"><b>Rapid7 Labs Open Data</b></a> - Project Sonar 데이터셋을 담은 훌륭한 자료.<br>
+&nbsp;&nbsp; <a href="https://webtechsurvey.com/common-response-headers"><b>Common Response Headers</b></a> - 가장 큰 HTTP 응답 헤더 데이터베이스.<br>
+&nbsp;&nbsp; <a href="https://labs.inquest.net"><b>InQuest Labs</b></a> - InQuest Labs는 보안 연구자를 위한 API 기반 대화형 개방 데이터 포털.<br>
 </p>
 
-##### :black_small_square: Generators
+##### :black_small_square: 생성기
 
 <p>
-&nbsp;&nbsp; <a href="https://thispersondoesnotexist.com/"><b>thispersondoesnotexist</b></a> - generate fake faces in one click - endless possibilities.<br>
-&nbsp;&nbsp; <a href="https://generated.photos"><b>AI Generated Photos</b></a> - 100.000 AI generated faces.<br>
-&nbsp;&nbsp; <a href="https://www.fakenamegenerator.com/"><b>fakenamegenerator</b></a> - your randomly generated identity.<br>
-&nbsp;&nbsp; <a href="https://tools.intigriti.io/redirector/"><b>Intigriti Redirector</b></a> - open redirect/SSRF payload generator.<br>
+&nbsp;&nbsp; <a href="https://thispersondoesnotexist.com/"><b>thispersondoesnotexist</b></a> - 클릭 한 번으로 가짜 얼굴 생성. 가능성은 끝이 없음.<br>
+&nbsp;&nbsp; <a href="https://generated.photos"><b>AI Generated Photos</b></a> - AI로 만든 얼굴 10만 개.<br>
+&nbsp;&nbsp; <a href="https://www.fakenamegenerator.com/"><b>fakenamegenerator</b></a> - 무작위로 만든 신원.<br>
+&nbsp;&nbsp; <a href="https://tools.intigriti.io/redirector/"><b>Intigriti Redirector</b></a> - 오픈 리디렉트/SSRF 페이로드 생성기.<br>
 </p>
 
-##### :black_small_square: Passwords
+##### :black_small_square: 비밀번호
 
 <p>
-&nbsp;&nbsp; <a href="https://haveibeenpwned.com/"><b>have i been pwned?</b></a> - check if you have an account that has been compromised in a data breach.<br>
-&nbsp;&nbsp; <a href="https://www.dehashed.com/"><b>dehashed</b></a> - is a hacked database search engine.<br>
-&nbsp;&nbsp; <a href="https://leakedsource.ru/"><b>Leaked Source</b></a> - is a collaboration of data found online in the form of a lookup.<br>
+&nbsp;&nbsp; <a href="https://haveibeenpwned.com/"><b>have i been pwned?</b></a> - 데이터 유출로 계정이 노출됐는지 확인.<br>
+&nbsp;&nbsp; <a href="https://www.dehashed.com/"><b>dehashed</b></a> - 해킹된 데이터베이스 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://leakedsource.ru/"><b>Leaked Source</b></a> - 온라인에서 찾은 데이터를 조회할 수 있게 모은 곳.<br>
 </p>
 
-##### :black_small_square: CVE/Exploits databases
+##### :black_small_square: CVE/익스플로잇 데이터베이스
 
 <p>
-&nbsp;&nbsp; <a href="https://cve.mitre.org/"><b>CVE Mitre</b></a> - list of publicly known cybersecurity vulnerabilities.<br>
-&nbsp;&nbsp; <a href="https://www.cvedetails.com/"><b>CVE Details</b></a> - CVE security vulnerability advanced database.<br>
-&nbsp;&nbsp; <a href="https://www.exploit-db.com/"><b>Exploit DB</b></a> - CVE compliant archive of public exploits and corresponding vulnerable software.<br>
-&nbsp;&nbsp; <a href="https://0day.today/"><b>0day.today</b></a> - exploits market provides you the possibility to buy/sell zero-day exploits.<br>
-&nbsp;&nbsp; <a href="https://sploitus.com/"><b>sploitus</b></a> - the exploit and tools database.<br>
-&nbsp;&nbsp; <a href="https://cxsecurity.com/exploit/"><b>cxsecurity</b></a> - free vulnerability database.<br>
-&nbsp;&nbsp; <a href="https://www.vulncode-db.com/"><b>Vulncode-DB</b></a> - is a database for vulnerabilities and their corresponding source code if available.<br>
-&nbsp;&nbsp; <a href="https://cveapi.com/"><b>cveapi</b></a> - free API for CVE data.<br>
+&nbsp;&nbsp; <a href="https://cve.mitre.org/"><b>CVE Mitre</b></a> - 공개된 사이버 보안 취약점 목록.<br>
+&nbsp;&nbsp; <a href="https://www.cvedetails.com/"><b>CVE Details</b></a> - CVE 보안 취약점 고급 데이터베이스.<br>
+&nbsp;&nbsp; <a href="https://www.exploit-db.com/"><b>Exploit DB</b></a> - 공개 익스플로잇과 해당 취약 소프트웨어를 모은 CVE 호환 아카이브.<br>
+&nbsp;&nbsp; <a href="https://0day.today/"><b>0day.today</b></a> - 제로데이 익스플로잇을 사고팔 수 있는 익스플로잇 시장.<br>
+&nbsp;&nbsp; <a href="https://sploitus.com/"><b>sploitus</b></a> - 익스플로잇과 도구 데이터베이스.<br>
+&nbsp;&nbsp; <a href="https://cxsecurity.com/exploit/"><b>cxsecurity</b></a> - 무료 취약점 데이터베이스.<br>
+&nbsp;&nbsp; <a href="https://www.vulncode-db.com/"><b>Vulncode-DB</b></a> - 취약점과 (있다면) 해당 소스 코드를 모은 데이터베이스.<br>
+&nbsp;&nbsp; <a href="https://cveapi.com/"><b>cveapi</b></a> - CVE 데이터용 무료 API.<br>
 </p>
 
-##### :black_small_square: Mobile apps scanners
+##### :black_small_square: 모바일 앱 스캐너
 
 <p>
-&nbsp;&nbsp; <a href="https://www.immuniweb.com/mobile/"><b>ImmuniWeb® Mobile App Scanner</b></a> - test security and privacy of mobile apps (iOS & Android).<br>
-&nbsp;&nbsp; <a href="https://vulnerabilitytest.quixxi.com/"><b>Quixxi</b></a> - free Mobile App Vulnerability Scanner for Android & iOS.<br>
-&nbsp;&nbsp; <a href="https://www.ostorlab.co/scan/mobile/"><b>Ostorlab</b></a> - analyzes mobile application to identify vulnerabilities and potential weaknesses.<br>
+&nbsp;&nbsp; <a href="https://www.immuniweb.com/mobile/"><b>ImmuniWeb® Mobile App Scanner</b></a> - 모바일 앱(iOS·Android)의 보안과 프라이버시 테스트.<br>
+&nbsp;&nbsp; <a href="https://vulnerabilitytest.quixxi.com/"><b>Quixxi</b></a> - Android·iOS용 무료 모바일 앱 취약점 스캐너.<br>
+&nbsp;&nbsp; <a href="https://www.ostorlab.co/scan/mobile/"><b>Ostorlab</b></a> - 모바일 애플리케이션을 분석해 취약점과 약점을 찾는 서비스.<br>
 </p>
 
-##### :black_small_square: Private Search Engines
+##### :black_small_square: 프라이버시 검색 엔진
 
 <p>
-&nbsp;&nbsp; <a href="https://www.startpage.com/"><b>Startpage</b></a> - the world's most private search engine.<br>
-&nbsp;&nbsp; <a href="https://searx.me/"><b>searX</b></a> - a privacy-respecting, hackable metasearch engine.<br>
-&nbsp;&nbsp; <a href="https://darksearch.io/"><b>darksearch</b></a> - the 1st real Dark Web search engine.<br>
-&nbsp;&nbsp; <a href="https://www.qwant.com/"><b>Qwant</b></a> - the search engine that respects your privacy.<br>
-&nbsp;&nbsp; <a href="https://duckduckgo.com/"><b>DuckDuckGo</b></a> - the search engine that doesn't track you.<br>
-&nbsp;&nbsp; <a href="https://swisscows.com/"><b>Swisscows</b></a> - privacy safe web search<br>
-&nbsp;&nbsp; <a href="https://search.disconnect.me/"><b>Disconnect</b></a> - the search engine that anonymizes your searches.<br>
-&nbsp;&nbsp; <a href="https://metager.org/"><b>MetaGer</b></a> - the search engine that uses anonymous proxy and hidden Tor branches.<br>
+&nbsp;&nbsp; <a href="https://www.startpage.com/"><b>Startpage</b></a> - 세계에서 가장 프라이버시를 지키는 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://searx.me/"><b>searX</b></a> - 프라이버시를 존중하고 마음대로 고쳐 쓸 수 있는 메타 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://darksearch.io/"><b>darksearch</b></a> - 최초의 진짜 다크 웹 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://www.qwant.com/"><b>Qwant</b></a> - 프라이버시를 존중하는 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://duckduckgo.com/"><b>DuckDuckGo</b></a> - 사용자를 추적하지 않는 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://swisscows.com/"><b>Swisscows</b></a> - 프라이버시를 지키는 웹 검색<br>
+&nbsp;&nbsp; <a href="https://search.disconnect.me/"><b>Disconnect</b></a> - 검색을 익명으로 만들어 주는 검색 엔진.<br>
+&nbsp;&nbsp; <a href="https://metager.org/"><b>MetaGer</b></a> - 익명 프록시와 숨겨진 Tor 경로를 쓰는 검색 엔진.<br>
 </p>
 
-##### :black_small_square: Secure Webmail Providers
+##### :black_small_square: 보안 웹메일 서비스
 
 <p>
-&nbsp;&nbsp; <a href="https://countermail.com/"><b>CounterMail</b></a> - online email service, designed to provide maximum security and privacy.<br>
-&nbsp;&nbsp; <a href="http://mail2tor.com/"><b>Mail2Tor</b></a> - is a Tor Hidden Service that allows anyone to send and receive emails anonymously.<br>
-&nbsp;&nbsp; <a href="https://tutanota.com/"><b>Tutanota</b></a> - is the world's most secure email service and amazingly easy to use.<br>
-&nbsp;&nbsp; <a href="https://protonmail.com/"><b>Protonmail</b></a> - is the world's largest secure email service, developed by CERN and MIT scientists.<br>
-&nbsp;&nbsp; <a href="https://www.startmail.com/en/"><b>Startmail</b></a> - private & encrypted email made easy.<br>
+&nbsp;&nbsp; <a href="https://countermail.com/"><b>CounterMail</b></a> - 최대한의 보안과 프라이버시를 목표로 설계한 온라인 이메일 서비스.<br>
+&nbsp;&nbsp; <a href="http://mail2tor.com/"><b>Mail2Tor</b></a> - 누구나 익명으로 이메일을 주고받을 수 있는 Tor Hidden Service.<br>
+&nbsp;&nbsp; <a href="https://tutanota.com/"><b>Tutanota</b></a> - 세계에서 가장 안전하면서도 놀랄 만큼 쓰기 쉬운 이메일 서비스.<br>
+&nbsp;&nbsp; <a href="https://protonmail.com/"><b>Protonmail</b></a> - CERN과 MIT 과학자들이 개발한 세계 최대의 보안 이메일 서비스.<br>
+&nbsp;&nbsp; <a href="https://www.startmail.com/en/"><b>Startmail</b></a> - 쉽게 쓰는 비공개 암호화 이메일.<br>
 </p>
 
-##### :black_small_square: Crypto
+##### :black_small_square: 암호
 
 <p>
-&nbsp;&nbsp; <a href="https://keybase.io/"><b>Keybase</b></a> - it's open source and powered by public-key cryptography.<br>
+&nbsp;&nbsp; <a href="https://keybase.io/"><b>Keybase</b></a> - 공개 키 암호를 바탕으로 한 오픈소스 서비스.<br>
 </p>
 
-##### :black_small_square: PGP Keyservers
+##### :black_small_square: PGP 키 서버
 
 <p>
-&nbsp;&nbsp; <a href="https://keyserver.ubuntu.com/"><b>SKS OpenPGP Key server</b></a> - services for the SKS keyservers used by OpenPGP.<br>
+&nbsp;&nbsp; <a href="https://keyserver.ubuntu.com/"><b>SKS OpenPGP Key server</b></a> - OpenPGP가 쓰는 SKS 키 서버 서비스.<br>
 </p>
 
 #### 시스템/서비스 &nbsp;[<sup>[TOC]</sup>](#anger-목차)

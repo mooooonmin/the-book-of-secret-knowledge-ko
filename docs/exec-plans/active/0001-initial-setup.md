@@ -12,9 +12,9 @@
 
 이어서 할 일을 여기에 갱신하고, 이전 검사 결과는 [검증](#검증)에서 확인합니다.
 
-- 마지막 커밋: `translate/cli-tools` 브랜치의 `docs(ko): CLI 도구 장 번역` (PR로 병합)
-- 진행 중: 3단계 장별 번역 (앞부분·장 제목·CLI 도구 완료)
-- 다음 할 일: GUI 도구·웹 도구 장 번역. 남은 양은 `check_translation.py --progress`로 확인
+- 마지막 커밋: `translate/gui-web-tools` 브랜치의 `docs(ko): GUI·웹 도구 장 번역` (PR로 병합)
+- 진행 중: 3단계 장별 번역 (앞부분·장 제목·CLI·GUI·웹 도구 완료)
+- 다음 할 일: 시스템/서비스부터 매뉴얼/사용법/튜토리얼까지 번역. 남은 양은 `check_translation.py --progress`로 확인
 - 막힌 것: 없음
 
 ## 범위
