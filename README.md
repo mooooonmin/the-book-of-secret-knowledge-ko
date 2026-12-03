@@ -4,9 +4,9 @@
   </a>
 </p>
 
-<p align="center">"<i>Knowledge is powerful, be careful how you use it!</i>"</p>
+<p align="center">"<i>지식은 힘입니다. 쓰는 법에 주의하세요!</i>"</p>
 
-<h4 align="center">A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools, and more.</h4>
+<h4 align="center">영감을 주는 목록, 매뉴얼, 치트시트, 블로그, 해킹 기법, 원라이너, CLI·웹 도구 등을 모은 자료집입니다.</h4>
 
 <br>
 
@@ -30,46 +30,46 @@
 > 번역 기준 원본 커밋: [`7d37069`](https://github.com/trimstray/the-book-of-secret-knowledge/commit/7d37069a361d3fd9f214480755f7969744e866fa) (2024-11-19) · 원본 라이선스: [MIT](LICENSE.md) · 번역 안내: [NOTICE](NOTICE) · 용어: [TRANSLATION.md](TRANSLATION.md) · 저장소 작업 방법: [docs/development.md](docs/development.md)
 <!-- ko-note:end -->
 
-## :notebook_with_decorative_cover: &nbsp;What is it?
+## :notebook_with_decorative_cover: &nbsp;무엇인가요?
 
-This repository is a collection of various materials and tools that I use every day in my work. It contains a lot of useful information gathered in one piece. It is an invaluable source of knowledge for me that I often look back on.
+이 저장소는 제가 일하면서 매일 쓰는 여러 자료와 도구를 모은 것입니다. 유용한 정보를 한곳에 많이 모아 두었습니다. 제게는 자주 다시 찾아보는 소중한 지식의 원천입니다.
 
-## :restroom: &nbsp;For whom?
+## :restroom: &nbsp;누구를 위한 것인가요?
 
-For everyone, really. Here everyone can find their favourite tastes. But to be perfectly honest, it is aimed towards System and Network administrators, DevOps, Pentesters, and Security Researchers.
+사실 누구에게나 쓸모가 있습니다. 누구든 여기서 마음에 드는 것을 찾을 수 있습니다. 다만 솔직히 말하면 시스템·네트워크 관리자, DevOps 엔지니어, 침투 테스터, 보안 연구자를 염두에 두고 만들었습니다.
 
-## :information_source: &nbsp;Contributing
+## :information_source: &nbsp;기여하기
 
-If you find something which doesn't make sense, or something doesn't seem right, please make a pull request and please add valid and well-reasoned explanations about your changes or comments.
+말이 안 되거나 옳지 않아 보이는 것을 발견하면 풀 리퀘스트를 보내 주세요. 변경 내용이나 의견에 대해 타당하고 근거 있는 설명을 함께 적어 주시기 바랍니다.
 
-A few simple rules for this project:
+이 프로젝트의 몇 가지 간단한 원칙은 다음과 같습니다.
 
-- inviting and clear
-- not tiring
-- useful
+- 친근하고 명확할 것
+- 지루하지 않을 것
+- 쓸모 있을 것
 
-These below rules may be better:
+다음 원칙이 더 나을 수도 있습니다.
 
-- easy to contribute to (Markdown + HTML ...)
-- easy to find (simple TOC, maybe it's worth extending them?)
+- 기여하기 쉬울 것 (Markdown + HTML ...)
+- 찾기 쉬울 것 (간단한 목차. 더 늘려 볼 만할지도?)
 
-Url marked **\*** is temporary unavailable. Please don't delete it without confirming that it has permanently expired.
+**\*** 표시가 붙은 URL은 일시적으로 접속할 수 없는 곳입니다. 영구히 사라졌는지 확인하지 않고 지우지 마세요.
 
-Before adding a pull request, please see the **[contributing guidelines](https://github.com/trimstray/the-book-of-secret-knowledge/blob/master/.github/CONTRIBUTING.md)**. You should also remember about this:
+풀 리퀘스트를 보내기 전에 **[기여 안내](https://github.com/trimstray/the-book-of-secret-knowledge/blob/master/.github/CONTRIBUTING.md)** 문서를 읽어 주세요. 다음 사항도 기억해 주세요.
 
 ```diff
 + This repository is not meant to contain everything but only good quality stuff.
 ```
 
-All **suggestions/PR** are welcome!
+모든 **제안과 PR**을 환영합니다!
 
-### Code Contributors
+### 코드 기여자
 
-This project exists thanks to all the people who contribute.
+이 프로젝트는 기여해 주신 모든 분 덕분에 존재합니다.
 
 <a href="https://github.com/trimstray/the-book-of-secret-knowledge/graphs/contributors"><img src="https://opencollective.com/the-book-of-secret-knowledge/contributors.svg?width=890&button=false"></a>
 
-### Financial Contributors
+### 후원자
 
 <p align="left">
   <a href="https://opencollective.com/the-book-of-secret-knowledge" alt="Financial Contributors on Open Collective">
@@ -80,42 +80,42 @@ This project exists thanks to all the people who contribute.
   </a>
 </p>
 
-## :newspaper: &nbsp;RSS Feed & Updates
+## :newspaper: &nbsp;RSS 피드와 업데이트
 
-GitHub exposes an [RSS/Atom](https://github.com/trimstray/the-book-of-secret-knowledge/commits.atom) feed of the commits, which may also be useful if you want to be kept informed about all changes.
+GitHub는 커밋의 [RSS/Atom](https://github.com/trimstray/the-book-of-secret-knowledge/commits.atom) 피드를 제공합니다. 모든 변경 사항을 계속 받아 보고 싶다면 유용할 수 있습니다.
 
-## :ballot_box_with_check: &nbsp;ToDo
+## :ballot_box_with_check: &nbsp;할 일
 
-- [ ] Add new stuff...
-- [ ] Add useful shell functions
-- [ ] Add one-liners for collection tools (eg. CLI Tools)
-- [ ] Sort order in lists
+- [ ] 새로운 것 추가하기...
+- [ ] 유용한 셸 함수 추가하기
+- [ ] 모아 둔 도구(예: CLI 도구)의 원라이너 추가하기
+- [ ] 목록 순서 정렬하기
 
-New items are also added on a regular basis.
+새 항목도 꾸준히 추가합니다.
 
-## :anger: &nbsp;Table of Contents
+## :anger: &nbsp;목차
 
-Only main chapters:
+주요 장만 적었습니다.
 
-- **[CLI Tools](#cli-tools-toc)**
-- **[GUI Tools](#gui-tools-toc)**
-- **[Web Tools](#web-tools-toc)**
-- **[Systems/Services](#systemsservices-toc)**
-- **[Networks](#networks-toc)**
-- **[Containers/Orchestration](#containersorchestration-toc)**
-- **[Manuals/Howtos/Tutorials](#manualshowtostutorials-toc)**
-- **[Inspiring Lists](#inspiring-lists-toc)**
-- **[Blogs/Podcasts/Videos](#blogspodcastsvideos-toc)**
-- **[Hacking/Penetration Testing](#hackingpenetration-testing-toc)**
-- **[Your daily knowledge and news](#your-daily-knowledge-and-news-toc)**
-- **[Other Cheat Sheets](#other-cheat-sheets-toc)**
-- **[Shell One-liners](#shell-one-liners-toc)**
-- **[Shell Tricks](#shell-tricks-toc)**
-- **[Shell Functions](#shell-functions-toc)**
+- **[CLI 도구](#cli-도구-toc)**
+- **[GUI 도구](#gui-도구-toc)**
+- **[웹 도구](#웹-도구-toc)**
+- **[시스템/서비스](#시스템서비스-toc)**
+- **[네트워크](#네트워크-toc)**
+- **[컨테이너/오케스트레이션](#컨테이너오케스트레이션-toc)**
+- **[매뉴얼/사용법/튜토리얼](#매뉴얼사용법튜토리얼-toc)**
+- **[영감을 주는 목록](#영감을-주는-목록-toc)**
+- **[블로그/팟캐스트/영상](#블로그팟캐스트영상-toc)**
+- **[해킹/침투 테스트](#해킹침투-테스트-toc)**
+- **[매일 보는 지식과 뉴스](#매일-보는-지식과-뉴스-toc)**
+- **[그 밖의 치트시트](#그-밖의-치트시트-toc)**
+- **[셸 원라이너](#셸-원라이너-toc)**
+- **[셸 트릭](#셸-트릭-toc)**
+- **[셸 함수](#셸-함수-toc)**
 
-## :trident: &nbsp;The Book of Secret Knowledge (Chapters)
+## :trident: &nbsp;The Book of Secret Knowledge (장)
 
-#### CLI Tools &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### CLI 도구 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: Shells
 
@@ -386,7 +386,7 @@ Only main chapters:
 &nbsp;&nbsp; <a href="https://github.com/itchyny/bed"><b>bed</b></a> - binary editor written in Go.<br>
 </p>
 
-#### GUI Tools &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### GUI 도구 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: Terminal emulators
 
@@ -447,7 +447,7 @@ Only main chapters:
 &nbsp;&nbsp; <a href="https://atom.io/"><b>Atom</b></a> - a hackable text editor for the 21st Century.<br>
 </p>
 
-#### Web Tools &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 웹 도구 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: Browsers
 
@@ -715,7 +715,7 @@ performance of any of your sites from across the globe.<br>
 &nbsp;&nbsp; <a href="https://keyserver.ubuntu.com/"><b>SKS OpenPGP Key server</b></a> - services for the SKS keyservers used by OpenPGP.<br>
 </p>
 
-#### Systems/Services &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 시스템/서비스 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: Operating Systems
 
@@ -770,7 +770,7 @@ performance of any of your sites from across the globe.<br>
 &nbsp;&nbsp; <a href="https://github.com/StreisandEffect/streisand"><b>streisand</b></a> - sets up a new server running your choice of WireGuard, OpenSSH, OpenVPN, and more.<br>
 </p>
 
-#### Networks &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 네트워크 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: Tools
 
@@ -791,7 +791,7 @@ performance of any of your sites from across the globe.<br>
 &nbsp;&nbsp; <a href="https://ee.lbl.gov/"><b>LBNL's Network Research Group</b></a> - home page of the Network Research Group (NRG).<br>
 </p>
 
-#### Containers/Orchestration &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 컨테이너/오케스트레이션 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: CLI Tools
 
@@ -839,7 +839,7 @@ performance of any of your sites from across the globe.<br>
 &nbsp;&nbsp; <a href="https://github.com/hjacobs/kubernetes-failure-stories"><b>kubernetes-failure-stories</b></a> - is a compilation of public failure/horror stories related to Kubernetes.<br>
 </p>
 
-#### Manuals/Howtos/Tutorials &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 매뉴얼/사용법/튜토리얼 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: Shell/Command line
 
@@ -1021,7 +1021,7 @@ performance of any of your sites from across the globe.<br>
 &nbsp;&nbsp; <a href="https://postgresqlco.nf/en/doc/param/"><b>POSTGRESQLCO.NF</b></a> - your postgresql.conf documentation and recommendations.<br>
 </p>
 
-#### Inspiring Lists &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 영감을 주는 목록 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: SysOps/DevOps
 
@@ -1100,7 +1100,7 @@ performance of any of your sites from across the globe.<br>
 &nbsp;&nbsp; <a href="https://github.com/Sahith02/machine-learning-algorithms"><b>machine-learning-algorithms</b></a> - a curated list of all machine learning algorithms and concepts.<br>
 </p>
 
-#### Blogs/Podcasts/Videos &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 블로그/팟캐스트/영상 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: SysOps/DevOps
 
@@ -1235,7 +1235,7 @@ CyberTalks</b></a> - talks, interviews, and article about cybersecurity.<br>
 &nbsp;&nbsp; <a href="https://www.youtube.com/watch?v=3QnD2c4Xovk"><b>Diffie-Hellman Key Exchange (short version)</b></a> - how Diffie-Hellman Key Exchange worked.<br>
 </p>
 
-#### Hacking/Penetration Testing &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 해킹/침투 테스트 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: Pentesters arsenal tools
 
@@ -1485,7 +1485,7 @@ AWS deployment tool.<br>
 &nbsp;&nbsp; <a href="https://github.com/Gr1mmie/Practical-Ethical-Hacking-Resources"><b>Practical-Ethical-Hacking-Resources</b></a> - compilation of resources from TCM's Udemy Course.<br>
 </p>
 
-#### Your daily knowledge and news &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 매일 보는 지식과 뉴스 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### :black_small_square: RSS Readers
 
@@ -1523,7 +1523,7 @@ AWS deployment tool.<br>
 &nbsp;&nbsp; <a href="https://changelog.com/"><b>Changelog</b></a> - is a community of hackers; news & podcasts for developers and hackers.<br>
 </p>
 
-#### Other Cheat Sheets &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 그 밖의 치트시트 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ###### Build your own DNS Servers
 
@@ -1665,7 +1665,7 @@ _Encoding_
 text :arrow_right: encoded<br>
 text :arrow_left: encoded
 
-#### Shell One-liners &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 셸 원라이너 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### Table of Contents
 
@@ -4350,7 +4350,7 @@ perl -p -i -e 's/\t/  /g' filename
 perl -lne '$i++; $in += length($_); END { print "$i lines, $in characters"; }' filename
 ```
 
-#### Shell Tricks &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 셸 트릭 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 When you get a shell, it is generally not very clean, but after following these steps, you will have a fairly clean and comfortable shell to work with.
 
@@ -4361,7 +4361,7 @@ When you get a shell, it is generally not very clean, but after following these 
 5) `xterm` (when asked for terminal type)
 6) `export TERM=xterm; export SHELL=bash`
 
-#### Shell functions &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
+#### 셸 함수 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
 ##### Table of Contents
 

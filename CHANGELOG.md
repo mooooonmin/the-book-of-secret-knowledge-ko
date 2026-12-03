@@ -9,3 +9,4 @@
 - 원본 커밋 `7d37069` 기준 원문(`upstream/README.md`)과 번역 안내 블록을 넣은 README, NOTICE, MIT 라이선스
 - 번역본과 원문의 제목·코드·링크를 대조하고 장별 진행률을 보여 주는 `scripts/check_translation.py`
 - 문체·용어를 정한 TRANSLATION.md
+- README 번역: 앞부분(소개·기여 안내·목차)과 장 제목 15개
