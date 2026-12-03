@@ -9,8 +9,9 @@ Changes made in this translation:
 - Prose, list descriptions, headings and code comments in README.md were translated into Korean.
   Tool names, commands, code, identifiers and all external links were left unchanged.
 - A translation notice block was added near the top of README.md.
-- The link to .github/CONTRIBUTING.md points to the upstream repository,
-  because that file is not copied here.
+- Sections about running the upstream project (the "PRs welcome" badge, Contributing,
+  Code/Financial Contributors, RSS Feed & Updates, ToDo) were removed from README.md;
+  readers are pointed to the upstream repository for them.
 - upstream/README.md keeps the original text at the commit above,
   and scripts/check_translation.py compares the two.
 

@@ -7,7 +7,8 @@
   (앵커 링크 `#...`는 제목 번역으로 바뀌므로 빼고, 링크 검사에서 따로 확인)
 
 번역 안내 블록(`<!-- ko-note:start -->` ~ `<!-- ko-note:end -->`)은
-번역본에만 있으므로 비교에서 뺍니다.
+번역본에만 있으므로 비교에서 뺍니다. 원본 프로젝트 운영에 관한 원문 구간(OMIT)은
+번역본에서 지웠으므로 원문 쪽에서 빼고 비교합니다.
 
 사용법:
     python -I scripts/check_translation.py              # 구조 검사, 다르면 종료 코드 1
@@ -26,6 +27,20 @@ ROOT = Path(__file__).resolve().parent.parent
 UPSTREAM_BLOB = "https://github.com/trimstray/the-book-of-secret-knowledge/blob/master/"
 
 NOTE_BLOCK = re.compile(r"<!-- ko-note:start -->.*?<!-- ko-note:end -->\n?", re.DOTALL)
+# 번역본에서 지운 원문 구간. 원본 저장소 운영(기여, 후원, 커밋 피드, 할 일)에 관한 내용입니다.
+OMIT = [
+    # "PRs welcome" 배지
+    re.compile(
+        r'^  <a href="https://github\.com/trimstray/the-book-of-secret-knowledge/pulls">\n'
+        r".*?\n  </a>\n",
+        re.MULTILINE | re.DOTALL,
+    ),
+    # Contributing, Code/Financial Contributors, RSS Feed & Updates, ToDo
+    re.compile(
+        r"^## :information_source: &nbsp;Contributing\n.*?(?=^## :anger: )",
+        re.MULTILINE | re.DOTALL,
+    ),
+]
 HEADING = re.compile(r"^(#{1,6}) ")
 FENCE = re.compile(r"^\s*```")
 MD_LINK = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)\)")
@@ -84,8 +99,15 @@ def parse(text: str) -> Structure:
     return result
 
 
+def without_omitted(original: str) -> str:
+    """원문에서 번역본이 일부러 뺀 구간(OMIT)을 지운 글을 돌려줍니다."""
+    for pattern in OMIT:
+        original = pattern.sub("", original, count=1)
+    return original
+
+
 def compare(original: str, translated: str) -> list[str]:
-    a, b = parse(original), parse(translated)
+    a, b = parse(without_omitted(original)), parse(translated)
     errors: list[str] = []
     if a.fences != b.fences:
         errors.append(f"코드 블록 경계(```) 개수가 다릅니다: 원문 {a.fences}, 번역 {b.fences}")

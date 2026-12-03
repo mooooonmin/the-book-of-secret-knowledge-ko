@@ -19,6 +19,11 @@
 - README 번역: 셸 원라이너 1부(terminal~system-other 도구의 one-liner 제목 151개, 코드 주석, 옵션 설명)
 - README 번역: 셸 원라이너 2부(curl~network-other 도구의 one-liner 제목 64개, 코드 주석, 옵션 설명)
 - README 번역: 셸 원라이너 3부(git~perl 도구의 one-liner 제목 47개), 셸 트릭, 셸 함수. README 전체 번역 완료
+- `check_translation.py`의 `OMIT`: 번역본에서 일부러 뺀 원문 구간을 구조 검사에서 제외
+
+### 삭제
+
+- README에서 원본 프로젝트 운영에 관한 내용(PRs welcome 배지, 기여하기, 코드 기여자, 후원자, RSS 피드와 업데이트, 할 일) 삭제. `*` 표시 설명은 번역 안내 블록으로 옮김
 
 ### 수정
 
