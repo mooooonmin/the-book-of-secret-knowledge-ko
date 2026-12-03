@@ -1026,78 +1026,78 @@ GitHub는 커밋의 [RSS/Atom](https://github.com/trimstray/the-book-of-secret-k
 ##### :black_small_square: SysOps/DevOps
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/kahun/awesome-sysadmin"><b>Awesome Sysadmin</b></a> - amazingly awesome open source sysadmin resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/alebcay/awesome-shell"><b>Awesome Shell</b></a> - awesome command-line frameworks, toolkits, guides and gizmos.<br>
-&nbsp;&nbsp; <a href="https://github.com/learnbyexample/Command-line-text-processing"><b>Command-line-text-processing</b></a> - finding text to search and replace, sorting to beautifying, and more.<br>
-&nbsp;&nbsp; <a href="https://github.com/caesar0301/awesome-pcaptools"><b>Awesome Pcaptools</b></a> - collection of tools developed by other researchers to process network traces.<br>
-&nbsp;&nbsp; <a href="https://github.com/zoidbergwill/awesome-ebpf"><b>awesome-ebpf</b></a> - a curated list of awesome projects related to eBPF.<br>
-&nbsp;&nbsp; <a href="https://github.com/leandromoreira/linux-network-performance-parameters"><b>Linux Network Performance</b></a> - where some of the network sysctl variables fit into the Linux/Kernel network flow.<br>
-&nbsp;&nbsp; <a href="https://github.com/dhamaniasad/awesome-postgres"><b>Awesome Postgres</b></a> - list of awesome PostgreSQL software, libraries, tools and resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/enochtangg/quick-SQL-cheatsheet"><b>quick-SQL-cheatsheet</b></a> - a quick reminder of all SQL queries and examples on how to use them.<br>
-&nbsp;&nbsp; <a href="https://github.com/Kickball/awesome-selfhosted"><b>Awesome-Selfhosted</b></a> - list of Free Software network services and web applications which can be hosted locally.<br>
-&nbsp;&nbsp; <a href="https://wiki.archlinux.org/index.php/List_of_applications"><b>List of applications</b></a> - huge list of apps sorted by category, as a reference for those looking for packages.<br>
-&nbsp;&nbsp; <a href="https://github.com/InterviewMap/CS-Interview-Knowledge-Map"><b>CS-Interview-Knowledge-Map</b></a> - build the best interview map.<br>
-&nbsp;&nbsp; <a href="https://github.com/Tikam02/DevOps-Guide"><b>DevOps-Guide</b></a> - DevOps Guide from basic to advanced with Interview Questions and Notes.<br>
-&nbsp;&nbsp; <a href="https://issue.freebsdfoundation.org/publication/?m=33057&l=1&view=issuelistBrowser"><b>FreeBSD Journal</b></a> - it is a great list of periodical magazines about FreeBSD and other important things.<br>
-&nbsp;&nbsp; <a href="https://github.com/bregman-arie/devops-interview-questions"><b>devops-interview-questions</b></a> - contains interview questions on various DevOps and SRE related topics.<br></p>
+&nbsp;&nbsp; <a href="https://github.com/kahun/awesome-sysadmin"><b>Awesome Sysadmin</b></a> - 놀랄 만큼 멋진 오픈소스 시스템 관리 자료.<br>
+&nbsp;&nbsp; <a href="https://github.com/alebcay/awesome-shell"><b>Awesome Shell</b></a> - 멋진 명령줄 프레임워크, 툴킷, 가이드, 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/learnbyexample/Command-line-text-processing"><b>Command-line-text-processing</b></a> - 텍스트 찾기와 바꾸기부터 정렬, 보기 좋게 다듬기까지.<br>
+&nbsp;&nbsp; <a href="https://github.com/caesar0301/awesome-pcaptools"><b>Awesome Pcaptools</b></a> - 다른 연구자들이 만든 네트워크 트레이스 처리 도구 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/zoidbergwill/awesome-ebpf"><b>awesome-ebpf</b></a> - eBPF 관련 멋진 프로젝트를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/leandromoreira/linux-network-performance-parameters"><b>Linux Network Performance</b></a> - 네트워크 sysctl 변수가 Linux 커널 네트워크 흐름의 어디에 해당하는지 설명.<br>
+&nbsp;&nbsp; <a href="https://github.com/dhamaniasad/awesome-postgres"><b>Awesome Postgres</b></a> - 멋진 PostgreSQL 소프트웨어, 라이브러리, 도구, 자료 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/enochtangg/quick-SQL-cheatsheet"><b>quick-SQL-cheatsheet</b></a> - 모든 SQL 쿼리와 사용 예를 빠르게 떠올리게 해 주는 자료.<br>
+&nbsp;&nbsp; <a href="https://github.com/Kickball/awesome-selfhosted"><b>Awesome-Selfhosted</b></a> - 직접 호스팅할 수 있는 자유 소프트웨어 네트워크 서비스와 웹 애플리케이션 목록.<br>
+&nbsp;&nbsp; <a href="https://wiki.archlinux.org/index.php/List_of_applications"><b>List of applications</b></a> - 패키지를 찾는 사람을 위한, 분류별 앱 대형 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/InterviewMap/CS-Interview-Knowledge-Map"><b>CS-Interview-Knowledge-Map</b></a> - 최고의 면접 지도 만들기.<br>
+&nbsp;&nbsp; <a href="https://github.com/Tikam02/DevOps-Guide"><b>DevOps-Guide</b></a> - 면접 질문과 노트를 곁들인, 기초부터 고급까지의 DevOps 가이드.<br>
+&nbsp;&nbsp; <a href="https://issue.freebsdfoundation.org/publication/?m=33057&l=1&view=issuelistBrowser"><b>FreeBSD Journal</b></a> - FreeBSD와 그 밖의 중요한 주제를 다루는 정기 간행물 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/bregman-arie/devops-interview-questions"><b>devops-interview-questions</b></a> - 여러 DevOps·SRE 주제의 면접 질문 모음.<br></p>
 
-##### :black_small_square: Developers
+##### :black_small_square: 개발자
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/kamranahmedse/developer-roadmap"><b>Web Developer Roadmap</b></a> - roadmaps, articles and resources to help you choose your path, learn and improve.<br>
-&nbsp;&nbsp; <a href="https://github.com/thedaviddias/Front-End-Checklist"><b>Front-End-Checklist</b></a> - the perfect Front-End Checklist for modern websites and meticulous developers.<br>
-&nbsp;&nbsp; <a href="https://github.com/thedaviddias/Front-End-Performance-Checklist"><b>Front-End-Performance-Checklist</b></a> - Front-End Performance Checklist that runs faster than the others.<br>
-&nbsp;&nbsp; <a href="https://rszalski.github.io/magicmethods/"><b>Python's Magic Methods</b></a> - what are magic methods? They're everything in object-oriented Python.<br>
-&nbsp;&nbsp; <a href="https://github.com/satwikkansal/wtfpython"><b>wtfpython</b></a> - a collection of surprising Python snippets and lesser-known features.<br>
-&nbsp;&nbsp; <a href="https://github.com/twhite96/js-dev-reads"><b>js-dev-reads</b></a> - a list of books and articles for the discerning web developer to read.<br>
-&nbsp;&nbsp; <a href="https://github.com/RomuloOliveira/commit-messages-guide"><b>Commit messages guide</b></a> - a guide to understand the importance of commit messages.<br>
+&nbsp;&nbsp; <a href="https://github.com/kamranahmedse/developer-roadmap"><b>Web Developer Roadmap</b></a> - 진로를 고르고 배우고 성장하도록 돕는 로드맵, 글, 자료.<br>
+&nbsp;&nbsp; <a href="https://github.com/thedaviddias/Front-End-Checklist"><b>Front-End-Checklist</b></a> - 현대 웹사이트와 꼼꼼한 개발자를 위한 완벽한 프런트엔드 체크리스트.<br>
+&nbsp;&nbsp; <a href="https://github.com/thedaviddias/Front-End-Performance-Checklist"><b>Front-End-Performance-Checklist</b></a> - 다른 어떤 것보다 빨리 도는 프런트엔드 성능 체크리스트.<br>
+&nbsp;&nbsp; <a href="https://rszalski.github.io/magicmethods/"><b>Python's Magic Methods</b></a> - 매직 메서드란? 객체 지향 Python의 모든 것.<br>
+&nbsp;&nbsp; <a href="https://github.com/satwikkansal/wtfpython"><b>wtfpython</b></a> - 놀라운 Python 코드 조각과 잘 알려지지 않은 기능 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/twhite96/js-dev-reads"><b>js-dev-reads</b></a> - 안목 있는 웹 개발자가 읽을 책과 글 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/RomuloOliveira/commit-messages-guide"><b>Commit messages guide</b></a> - 커밋 메시지가 왜 중요한지 이해하는 가이드.<br>
 </p>
 
-##### :black_small_square: Security/Pentesting
+##### :black_small_square: 보안/침투 테스트
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/qazbnm456/awesome-web-security"><b>Awesome Web Security</b></a> - a curated list of Web Security materials and resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/joe-shenouda/awesome-cyber-skills"><b>awesome-cyber-skills</b></a> - a curated list of hacking environments where you can train your cyber skills.<br>
-&nbsp;&nbsp; <a href="https://github.com/devsecops/awesome-devsecops"><b>awesome-devsecops</b></a> - an authoritative list of awesome devsecops tools.<br>
-&nbsp;&nbsp; <a href="https://github.com/jivoi/awesome-osint"><b>awesome-osint</b></a> - is a curated list of amazingly awesome OSINT.<br>
-&nbsp;&nbsp; <a href="https://github.com/HolyBugx/HolyTips"><b>HolyTips</b></a> - tips and tutorials on Bug Bounty Hunting and Web App Security.<br>
-&nbsp;&nbsp; <a href="https://github.com/hslatman/awesome-threat-intelligence"><b>awesome-threat-intelligence</b></a> - a curated list of Awesome Threat Intelligence resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/infosecn1nja/Red-Teaming-Toolkit"><b>Red-Teaming-Toolkit</b></a> - a collection of open source and commercial tools that aid in red team operations.<br>
-&nbsp;&nbsp; <a href="https://github.com/snoopysecurity/awesome-burp-extensions"><b>awesome-burp-extensions</b></a> - a curated list of amazingly awesome Burp Extensions.<br>
-&nbsp;&nbsp; <a href="https://github.com/Hack-with-Github/Free-Security-eBooks"><b>Free Security eBooks</b></a> - list of a Free Security and Hacking eBooks.<br>
-&nbsp;&nbsp; <a href="https://github.com/yeahhub/Hacking-Security-Ebooks"><b>Hacking-Security-Ebooks</b></a> - top 100 Hacking & Security E-Books.<br>
-&nbsp;&nbsp; <a href="https://github.com/nikitavoloboev/privacy-respecting"><b>privacy-respecting</b></a> - curated list of privacy respecting services and software.<br>
-&nbsp;&nbsp; <a href="https://github.com/wtsxDev/reverse-engineering"><b>reverse-engineering</b></a> - list of awesome reverse engineering resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/michalmalik/linux-re-101"><b>linux-re-101</b></a> - a collection of resources for linux reverse engineering.<br>
-&nbsp;&nbsp; <a href="https://github.com/onethawt/reverseengineering-reading-list"><b>reverseengineering-reading-list</b></a> - a list of Reverse Engineering articles, books, and papers.<br>
-&nbsp;&nbsp; <a href="https://github.com/0xInfection/Awesome-WAF"><b>Awesome-WAF</b></a> - a curated list of awesome web-app firewall (WAF) stuff.<br>
-&nbsp;&nbsp; <a href="https://github.com/jakejarvis/awesome-shodan-queries"><b>awesome-shodan-queries</b></a> - interesting, funny, and depressing search queries to plug into shodan.io.<br>
-&nbsp;&nbsp; <a href="https://github.com/danielmiessler/RobotsDisallowed"><b>RobotsDisallowed</b></a> - a curated list of the most common and most interesting robots.txt disallowed directories.<br>
-&nbsp;&nbsp; <a href="https://github.com/Kayzaks/HackingNeuralNetworks"><b>HackingNeuralNetworks</b></a> - is a small course on exploiting and defending neural networks.<br>
-&nbsp;&nbsp; <a href="https://gist.github.com/joepie91/7e5cad8c0726fd6a5e90360a754fc568"><b>wildcard-certificates</b></a> - why you probably shouldn't use a wildcard certificate.<br>
-&nbsp;&nbsp; <a href="https://gist.github.com/joepie91/5a9909939e6ce7d09e29"><b>Don't use VPN services</b></a> -  which is what every third-party "VPN provider" does.<br>
-&nbsp;&nbsp; <a href="https://github.com/InQuest/awesome-yara"><b>awesome-yara</b></a> - a curated list of awesome YARA rules, tools, and people.<br>
-&nbsp;&nbsp; <a href="https://github.com/drduh/macOS-Security-and-Privacy-Guide"><b>macOS-Security-and-Privacy-Guide</b></a> - guide to securing and improving privacy on macOS.<br>
-&nbsp;&nbsp; <a href="https://github.com/usnistgov/macos_security"><b>macos_security</b></a> - macOS Security Compliance Project.<br>
-&nbsp;&nbsp; <a href="https://github.com/PaulSec/awesome-sec-talks"><b>awesome-sec-talks</b></a> - is a collected list of awesome security talks.<br>
-&nbsp;&nbsp; <a href="https://github.com/k4m4/movies-for-hackers"><b>Movies for Hackers</b></a> - list of movies every hacker & cyberpunk must watch.<br>
-&nbsp;&nbsp; <a href="https://github.com/danieldizzy/Cryptography_1"><b>Cryptography_1</b></a> - materials used whilst taking Prof. Dan Boneh Stanford Crypto course.<br>
-&nbsp;&nbsp; <a href="https://github.com/ashutosh1206/Crypton"><b>Crypton</b></a> - library to learn and practice Offensive and Defensive Cryptography.<br>
+&nbsp;&nbsp; <a href="https://github.com/qazbnm456/awesome-web-security"><b>Awesome Web Security</b></a> - 엄선한 웹 보안 자료 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/joe-shenouda/awesome-cyber-skills"><b>awesome-cyber-skills</b></a> - 사이버 보안 실력을 기를 수 있는 해킹 환경을 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/devsecops/awesome-devsecops"><b>awesome-devsecops</b></a> - 멋진 devsecops 도구의 권위 있는 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/jivoi/awesome-osint"><b>awesome-osint</b></a> - 놀랄 만큼 멋진 OSINT를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/HolyBugx/HolyTips"><b>HolyTips</b></a> - 버그 바운티 헌팅과 웹 앱 보안에 관한 팁과 튜토리얼.<br>
+&nbsp;&nbsp; <a href="https://github.com/hslatman/awesome-threat-intelligence"><b>awesome-threat-intelligence</b></a> - 멋진 위협 인텔리전스 자료를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/infosecn1nja/Red-Teaming-Toolkit"><b>Red-Teaming-Toolkit</b></a> - 레드 팀 작전에 도움이 되는 오픈소스·상용 도구 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/snoopysecurity/awesome-burp-extensions"><b>awesome-burp-extensions</b></a> - 놀랄 만큼 멋진 Burp 확장을 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/Hack-with-Github/Free-Security-eBooks"><b>Free Security eBooks</b></a> - 무료 보안·해킹 전자책 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/yeahhub/Hacking-Security-Ebooks"><b>Hacking-Security-Ebooks</b></a> - 해킹·보안 전자책 상위 100권.<br>
+&nbsp;&nbsp; <a href="https://github.com/nikitavoloboev/privacy-respecting"><b>privacy-respecting</b></a> - 프라이버시를 존중하는 서비스와 소프트웨어를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/wtsxDev/reverse-engineering"><b>reverse-engineering</b></a> - 멋진 리버스 엔지니어링 자료 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/michalmalik/linux-re-101"><b>linux-re-101</b></a> - Linux 리버스 엔지니어링 자료 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/onethawt/reverseengineering-reading-list"><b>reverseengineering-reading-list</b></a> - 리버스 엔지니어링 글, 책, 논문 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/0xInfection/Awesome-WAF"><b>Awesome-WAF</b></a> - 웹 애플리케이션 방화벽(WAF)에 관한 멋진 자료를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/jakejarvis/awesome-shodan-queries"><b>awesome-shodan-queries</b></a> - shodan.io에 넣어 볼 만한 흥미롭고 웃기고 우울한 검색어.<br>
+&nbsp;&nbsp; <a href="https://github.com/danielmiessler/RobotsDisallowed"><b>RobotsDisallowed</b></a> - robots.txt에서 가장 흔하고 흥미로운 접근 금지 디렉터리를 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/Kayzaks/HackingNeuralNetworks"><b>HackingNeuralNetworks</b></a> - 신경망을 공격하고 방어하는 짧은 강좌.<br>
+&nbsp;&nbsp; <a href="https://gist.github.com/joepie91/7e5cad8c0726fd6a5e90360a754fc568"><b>wildcard-certificates</b></a> - 와일드카드 인증서를 쓰지 않는 편이 좋은 이유.<br>
+&nbsp;&nbsp; <a href="https://gist.github.com/joepie91/5a9909939e6ce7d09e29"><b>Don't use VPN services</b></a> - 모든 제3자 "VPN 제공자"가 하는 일에 대한 이야기.<br>
+&nbsp;&nbsp; <a href="https://github.com/InQuest/awesome-yara"><b>awesome-yara</b></a> - 멋진 YARA 규칙, 도구, 사람을 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/drduh/macOS-Security-and-Privacy-Guide"><b>macOS-Security-and-Privacy-Guide</b></a> - macOS의 보안을 강화하고 프라이버시를 개선하는 가이드.<br>
+&nbsp;&nbsp; <a href="https://github.com/usnistgov/macos_security"><b>macos_security</b></a> - macOS 보안 규정 준수 프로젝트.<br>
+&nbsp;&nbsp; <a href="https://github.com/PaulSec/awesome-sec-talks"><b>awesome-sec-talks</b></a> - 멋진 보안 발표 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/k4m4/movies-for-hackers"><b>Movies for Hackers</b></a> - 모든 해커와 사이버펑크가 봐야 할 영화 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/danieldizzy/Cryptography_1"><b>Cryptography_1</b></a> - Dan Boneh 교수의 Stanford 암호학 강의를 들으며 쓴 자료.<br>
+&nbsp;&nbsp; <a href="https://github.com/ashutosh1206/Crypton"><b>Crypton</b></a> - 공격·방어 암호학을 배우고 연습하는 자료 모음.<br>
 </p>
 
-##### :black_small_square: Other
+##### :black_small_square: 기타
 
 <p>
-&nbsp;&nbsp; <a href="https://www.cheatography.com/"><b>Cheatography</b></a> - over 3,000 free cheat sheets, revision aids and quick references.<br>
-&nbsp;&nbsp; <a href="https://github.com/mre/awesome-static-analysis"><b>awesome-static-analysis</b></a> - static analysis tools for all programming languages.<br>
-&nbsp;&nbsp; <a href="https://github.com/ossu/computer-science"><b>computer-science</b></a> - path to a free self-taught education in Computer Science.<br>
-&nbsp;&nbsp; <a href="https://github.com/danluu/post-mortems"><b>post-mortems</b></a> - is a collection of postmortems (config errors, hardware failures, and more).<br>
-&nbsp;&nbsp; <a href="https://github.com/danistefanovic/build-your-own-x"><b>build-your-own-x</b></a> - build your own (insert technology here).<br>
-&nbsp;&nbsp; <a href="https://github.com/rby90/Project-Based-Tutorials-in-C"><b>Project-Based-Tutorials-in-C</b></a> - is a curated list of project-based tutorials in C.<br>
-&nbsp;&nbsp; <a href="https://github.com/kylelobo/The-Documentation-Compendium"><b>The-Documentation-Compendium</b></a> - various README templates & tips on writing high-quality documentation.<br>
-&nbsp;&nbsp; <a href="https://github.com/mahmoud/awesome-python-applications"><b>awesome-python-applications</b></a> - free software that works great, and also happens to be open-source Python.<br>
-&nbsp;&nbsp; <a href="https://github.com/awesomedata/awesome-public-datasets"><b>awesome-public-datasets</b></a> - a topic-centric list of HQ open datasets.<br>
-&nbsp;&nbsp; <a href="https://github.com/Sahith02/machine-learning-algorithms"><b>machine-learning-algorithms</b></a> - a curated list of all machine learning algorithms and concepts.<br>
+&nbsp;&nbsp; <a href="https://www.cheatography.com/"><b>Cheatography</b></a> - 3,000개가 넘는 무료 치트시트, 복습 자료, 빠른 참고서.<br>
+&nbsp;&nbsp; <a href="https://github.com/mre/awesome-static-analysis"><b>awesome-static-analysis</b></a> - 모든 프로그래밍 언어용 정적 분석 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/ossu/computer-science"><b>computer-science</b></a> - 컴퓨터 과학을 무료로 독학하는 길.<br>
+&nbsp;&nbsp; <a href="https://github.com/danluu/post-mortems"><b>post-mortems</b></a> - 사후 분석 모음(설정 오류, 하드웨어 장애 등).<br>
+&nbsp;&nbsp; <a href="https://github.com/danistefanovic/build-your-own-x"><b>build-your-own-x</b></a> - 직접 만들어 보는 (여기에 기술 이름을 넣으세요).<br>
+&nbsp;&nbsp; <a href="https://github.com/rby90/Project-Based-Tutorials-in-C"><b>Project-Based-Tutorials-in-C</b></a> - C로 하는 프로젝트 기반 튜토리얼을 엄선한 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/kylelobo/The-Documentation-Compendium"><b>The-Documentation-Compendium</b></a> - 여러 README 템플릿과 좋은 문서를 쓰는 팁.<br>
+&nbsp;&nbsp; <a href="https://github.com/mahmoud/awesome-python-applications"><b>awesome-python-applications</b></a> - 잘 동작하면서 마침 오픈소스 Python이기도 한 자유 소프트웨어.<br>
+&nbsp;&nbsp; <a href="https://github.com/awesomedata/awesome-public-datasets"><b>awesome-public-datasets</b></a> - 주제별로 정리한 고품질 공개 데이터셋 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/Sahith02/machine-learning-algorithms"><b>machine-learning-algorithms</b></a> - 모든 머신러닝 알고리즘과 개념을 엄선한 목록.<br>
 </p>
 
 #### 블로그/팟캐스트/영상 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
@@ -1105,134 +1105,134 @@ GitHub는 커밋의 [RSS/Atom](https://github.com/trimstray/the-book-of-secret-k
 ##### :black_small_square: SysOps/DevOps
 
 <p>
-&nbsp;&nbsp; <a href="https://www.youtube.com/watch?v=nAFpkV5-vuI"><b>Varnish for PHP developers</b></a> - very interesting presentation of Varnish by Mattias Geniar.<br>
-&nbsp;&nbsp; <a href="https://www.youtube.com/watch?v=CZ3wIuvmHeM"><b>A Netflix Guide to Microservices</b></a> - talks about the chaotic and vibrant world of microservices at Netflix.<br>
+&nbsp;&nbsp; <a href="https://www.youtube.com/watch?v=nAFpkV5-vuI"><b>Varnish for PHP developers</b></a> - Mattias Geniar의 아주 흥미로운 Varnish 발표.<br>
+&nbsp;&nbsp; <a href="https://www.youtube.com/watch?v=CZ3wIuvmHeM"><b>A Netflix Guide to Microservices</b></a> - Netflix 마이크로서비스의 혼란스럽고 활기찬 세계에 관한 발표.<br>
 </p>
 
-##### :black_small_square: Developers
+##### :black_small_square: 개발자
 
 <p>
-&nbsp;&nbsp; <a href="https://www.youtube.com/watch?v=yOyaJXpAYZQ"><b>Comparing C to machine lang</b></a> - compare a simple C app with the compiled machine code of that program.<br>
+&nbsp;&nbsp; <a href="https://www.youtube.com/watch?v=yOyaJXpAYZQ"><b>Comparing C to machine lang</b></a> - 간단한 C 앱과 그 프로그램을 컴파일한 기계어 코드 비교.<br>
 </p>
 
-##### :black_small_square: Geeky Persons
+##### :black_small_square: 괴짜들
 
 <p>
-&nbsp;&nbsp; <a href="http://www.brendangregg.com/"><b>Brendan Gregg's Blog</b></a> - is an industry expert in computing performance and cloud computing.<br>
-&nbsp;&nbsp; <a href="https://gynvael.coldwind.pl/"><b>Gynvael "GynDream" Coldwind</b></a> - is a IT security engineer at Google.<br>
-&nbsp;&nbsp; <a href="http://lcamtuf.coredump.cx/"><b>Michał "lcamtuf" Zalewski</b></a> - white hat hacker, computer security expert.<br>
-&nbsp;&nbsp; <a href="https://ma.ttias.be/"><b>Mattias Geniar</b></a> - developer, sysadmin, blogger, podcaster and public speaker.<br>
-&nbsp;&nbsp; <a href="https://nickcraver.com/"><b>Nick Craver</b></a> - software developer and systems administrator for Stack Exchange.<br>
-&nbsp;&nbsp; <a href="https://scotthelme.co.uk/"><b>Scott Helme</b></a> - security researcher, speaker and founder of securityheaders.com and report-uri.com.<br>
-&nbsp;&nbsp; <a href="https://krebsonsecurity.com/"><b>Brian Krebs</b></a> - The Washington Post and now an Independent investigative journalist.<br>
-&nbsp;&nbsp; <a href="https://www.schneier.com/"><b>Bruce Schneier</b></a> - is an internationally renowned security technologist, called a "security guru".<br>
-&nbsp;&nbsp; <a href="https://chrissymorgan.co.uk/"><b>Chrissy Morgan</b></a> - advocate of practical learning, Chrissy also takes part in bug bounty programs.<br>
-&nbsp;&nbsp; <a href="https://blog.zsec.uk/"><b>Andy Gill</b></a> - is a hacker at heart who works as a senior penetration tester.<br>
-&nbsp;&nbsp; <a href="https://danielmiessler.com/"><b>Daniel Miessler</b></a> - cybersecurity expert and writer.<br>
-&nbsp;&nbsp; <a href="https://samy.pl/"><b>Samy Kamkar</b></a> -  is an American privacy and security researcher, computer hacker.<br>
-&nbsp;&nbsp; <a href="https://www.j4vv4d.com/"><b>Javvad Malik</b></a> - is a security advocate at AlienVault, a blogger event speaker and industry commentator.<br>
-&nbsp;&nbsp; <a href="https://www.grahamcluley.com/"><b>Graham Cluley</b></a> - public speaker and independent computer security analyst.<br>
-&nbsp;&nbsp; <a href="https://security.szurek.pl/"><b>Kacper Szurek</b></a> - detection engineer at ESET.<br>
-&nbsp;&nbsp; <a href="https://www.troyhunt.com/"><b>Troy Hunt</b></a> - web security expert known for public education and outreach on security topics.<br>
-&nbsp;&nbsp; <a href="https://raymii.org/s/index.html"><b>raymii.org</b></a> - sysadmin specializing in building high availability cloud environments.<br>
-&nbsp;&nbsp; <a href="https://robert.penz.name/"><b>Robert Penz</b></a> - IT security expert.<br>
+&nbsp;&nbsp; <a href="http://www.brendangregg.com/"><b>Brendan Gregg's Blog</b></a> - 컴퓨팅 성능과 클라우드 컴퓨팅 분야의 업계 전문가.<br>
+&nbsp;&nbsp; <a href="https://gynvael.coldwind.pl/"><b>Gynvael "GynDream" Coldwind</b></a> - Google의 IT 보안 엔지니어.<br>
+&nbsp;&nbsp; <a href="http://lcamtuf.coredump.cx/"><b>Michał "lcamtuf" Zalewski</b></a> - 화이트햇 해커이자 컴퓨터 보안 전문가.<br>
+&nbsp;&nbsp; <a href="https://ma.ttias.be/"><b>Mattias Geniar</b></a> - 개발자, 시스템 관리자, 블로거, 팟캐스터, 연사.<br>
+&nbsp;&nbsp; <a href="https://nickcraver.com/"><b>Nick Craver</b></a> - Stack Exchange의 소프트웨어 개발자이자 시스템 관리자.<br>
+&nbsp;&nbsp; <a href="https://scotthelme.co.uk/"><b>Scott Helme</b></a> - 보안 연구자, 연사, securityheaders.com과 report-uri.com 설립자.<br>
+&nbsp;&nbsp; <a href="https://krebsonsecurity.com/"><b>Brian Krebs</b></a> - The Washington Post 출신의 현 독립 탐사 기자.<br>
+&nbsp;&nbsp; <a href="https://www.schneier.com/"><b>Bruce Schneier</b></a> - "보안 구루"로 불리는, 국제적으로 이름난 보안 기술자.<br>
+&nbsp;&nbsp; <a href="https://chrissymorgan.co.uk/"><b>Chrissy Morgan</b></a> - 실전 학습을 지지하며 버그 바운티 프로그램에도 참여하는 Chrissy.<br>
+&nbsp;&nbsp; <a href="https://blog.zsec.uk/"><b>Andy Gill</b></a> - 선임 침투 테스터로 일하는 뼛속까지 해커.<br>
+&nbsp;&nbsp; <a href="https://danielmiessler.com/"><b>Daniel Miessler</b></a> - 사이버 보안 전문가이자 작가.<br>
+&nbsp;&nbsp; <a href="https://samy.pl/"><b>Samy Kamkar</b></a> - 미국의 프라이버시·보안 연구자이자 컴퓨터 해커.<br>
+&nbsp;&nbsp; <a href="https://www.j4vv4d.com/"><b>Javvad Malik</b></a> - AlienVault의 보안 전도사이자 블로거, 행사 연사, 업계 논평가.<br>
+&nbsp;&nbsp; <a href="https://www.grahamcluley.com/"><b>Graham Cluley</b></a> - 연사이자 독립 컴퓨터 보안 분석가.<br>
+&nbsp;&nbsp; <a href="https://security.szurek.pl/"><b>Kacper Szurek</b></a> - ESET의 탐지 엔지니어.<br>
+&nbsp;&nbsp; <a href="https://www.troyhunt.com/"><b>Troy Hunt</b></a> - 보안 주제의 대중 교육과 홍보로 알려진 웹 보안 전문가.<br>
+&nbsp;&nbsp; <a href="https://raymii.org/s/index.html"><b>raymii.org</b></a> - 고가용성 클라우드 환경 구축을 전문으로 하는 시스템 관리자.<br>
+&nbsp;&nbsp; <a href="https://robert.penz.name/"><b>Robert Penz</b></a> - IT 보안 전문가.<br>
 </p>
 
-##### :black_small_square: Geeky Blogs
+##### :black_small_square: 괴짜 블로그
 
 <p>
-&nbsp;&nbsp; <a href="https://linux-audit.com/"><b>Linux Audit</b></a> - the Linux security blog about auditing, hardening and compliance by Michael Boelen.<br>
+&nbsp;&nbsp; <a href="https://linux-audit.com/"><b>Linux Audit</b></a> - Michael Boelen이 감사, 하드닝, 규정 준수를 다루는 Linux 보안 블로그.<br>
 &nbsp;&nbsp; <a href="https://linuxsecurity.expert/"><b>
-Linux Security Expert</b></a> - trainings, howtos, checklists, security tools, and more.<br>
-&nbsp;&nbsp; <a href="http://www.grymoire.com/"><b>The Grymoire</b></a> - collection of useful incantations for wizards, be you computer wizards, magicians, or whatever.<br>
-&nbsp;&nbsp; <a href="https://www.secjuice.com"><b>Secjuice</b></a> - is the only non-profit, independent and volunteer led publication in the information security space.<br>
-&nbsp;&nbsp; <a href="https://duo.com/decipher"><b>Decipher</b></a> - security news that informs and inspires.<br>
+Linux Security Expert</b></a> - 교육, 사용법, 체크리스트, 보안 도구 등.<br>
+&nbsp;&nbsp; <a href="http://www.grymoire.com/"><b>The Grymoire</b></a> - 컴퓨터 마법사든 마술사든, 마법사를 위한 쓸모 있는 주문 모음.<br>
+&nbsp;&nbsp; <a href="https://www.secjuice.com"><b>Secjuice</b></a> - 정보 보안 분야의 유일한 비영리·독립·자원봉사 기반 매체.<br>
+&nbsp;&nbsp; <a href="https://duo.com/decipher"><b>Decipher</b></a> - 정보를 주고 영감을 주는 보안 뉴스.<br>
 </p>
 
-##### :black_small_square: Geeky Vendor Blogs
+##### :black_small_square: 괴짜 기업 블로그
 
 <p>
-&nbsp;&nbsp; <a href="https://www.tenable.com/podcast"><b>Tenable Podcast</b></a> - conversations and interviews related to Cyber Exposure, and more.<br>
-&nbsp;&nbsp; <a href="https://nakedsecurity.sophos.com/"><b>Sophos</b></a> - threat news room, giving you news, opinion, advice and research on computer security issues.<br>
-&nbsp;&nbsp; <a href="https://www.tripwire.com/state-of-security/"><b>Tripwire State of Security</b></a> - blog featuring the latest news, trends and insights on current security issues.<br>
-&nbsp;&nbsp; <a href="https://blog.malwarebytes.com/"><b>Malwarebytes Labs Blog</b></a> - security blog aims to provide insider news about cybersecurity.<br>
-&nbsp;&nbsp; <a href="https://www.trustedsec.com/category/articles/"><b>TrustedSec</b></a> - latest news, and trends about cybersecurity.<br>
-&nbsp;&nbsp; <a href="https://portswigger.net/blog"><b>PortSwigger Web Security Blog</b></a> - about web app security vulns and top tips from our team of web security.<br>
-&nbsp;&nbsp; <a href="https://www.alienvault.com/blogs"><b>AT&T Cybersecurity blog</b></a> - news on emerging threats and practical advice to simplify threat detection.<br>
-&nbsp;&nbsp; <a href="https://thycotic.com/company/blog/"><b>Thycotic</b></a> - where CISOs and IT Admins come to learn about industry trends, IT security, and more.<br>
+&nbsp;&nbsp; <a href="https://www.tenable.com/podcast"><b>Tenable Podcast</b></a> - Cyber Exposure 등에 관한 대화와 인터뷰.<br>
+&nbsp;&nbsp; <a href="https://nakedsecurity.sophos.com/"><b>Sophos</b></a> - 컴퓨터 보안 문제에 관한 뉴스, 의견, 조언, 연구를 전하는 위협 뉴스룸.<br>
+&nbsp;&nbsp; <a href="https://www.tripwire.com/state-of-security/"><b>Tripwire State of Security</b></a> - 현재 보안 문제의 최신 뉴스, 동향, 통찰을 다루는 블로그.<br>
+&nbsp;&nbsp; <a href="https://blog.malwarebytes.com/"><b>Malwarebytes Labs Blog</b></a> - 사이버 보안 내부 소식을 전하는 것을 목표로 하는 보안 블로그.<br>
+&nbsp;&nbsp; <a href="https://www.trustedsec.com/category/articles/"><b>TrustedSec</b></a> - 사이버 보안 최신 뉴스와 동향.<br>
+&nbsp;&nbsp; <a href="https://portswigger.net/blog"><b>PortSwigger Web Security Blog</b></a> - 웹 앱 보안 취약점과 PortSwigger 웹 보안 팀의 팁.<br>
+&nbsp;&nbsp; <a href="https://www.alienvault.com/blogs"><b>AT&T Cybersecurity blog</b></a> - 새로운 위협 소식과 위협 탐지를 단순하게 하는 실전 조언.<br>
+&nbsp;&nbsp; <a href="https://thycotic.com/company/blog/"><b>Thycotic</b></a> - CISO와 IT 관리자가 업계 동향, IT 보안 등을 배우러 오는 곳.<br>
 </p>
 
-##### :black_small_square: Geeky Cybersecurity Podcasts
+##### :black_small_square: 괴짜 사이버 보안 팟캐스트
 
 <p>
-&nbsp;&nbsp; <a href="https://risky.biz/netcasts/risky-business/"><b>Risky Business</b></a> - is a weekly information security podcast featuring news and in-depth interviews.<br>
-&nbsp;&nbsp; <a href="https://www.vice.com/en_us/topic/cyber"><b>Cyber, by Motherboard</b></a> - stories, and focus on the ideas  about cybersecurity.<br>
-&nbsp;&nbsp; <a href="https://www.tenable.com/podcast"><b>Tenable Podcast</b></a> - conversations and interviews related to Cyber Exposure, and more.<br>
+&nbsp;&nbsp; <a href="https://risky.biz/netcasts/risky-business/"><b>Risky Business</b></a> - 뉴스와 심층 인터뷰를 다루는 주간 정보 보안 팟캐스트.<br>
+&nbsp;&nbsp; <a href="https://www.vice.com/en_us/topic/cyber"><b>Cyber, by Motherboard</b></a> - 사이버 보안에 관한 이야기와 생각에 집중하는 방송.<br>
+&nbsp;&nbsp; <a href="https://www.tenable.com/podcast"><b>Tenable Podcast</b></a> - Cyber Exposure 등에 관한 대화와 인터뷰.<br>
 &nbsp;&nbsp; <a href="https://podcasts.apple.com/gb/podcast/cybercrime-investigations/id1428801405"><b>
-Cybercrime Investigations</b></a> - podcast by Geoff White about cybercrimes.<br>
-&nbsp;&nbsp; <a href="https://themanyhats.club/tag/episodes/"><b>The many hats club</b></a> - featuring stories from a wide range of Infosec people (Whitehat, Greyhat and Blackhat).<br>
-&nbsp;&nbsp; <a href="https://darknetdiaries.com/"><b>Darknet Diaries</b></a> - true stories from the dark side of the Internet.<br>
-&nbsp;&nbsp; <a href="https://www.youtube.com/playlist?list=PL423I_gHbWUXah3dmt_q_XNp0NlGAKjis"><b>OSINTCurious Webcasts</b></a> - is the investigative curiosity that helps people be successful in OSINT.<br>
-&nbsp;&nbsp; <a href="https://www.youtube.com/user/SecurityWeeklyTV"><b>Security Weekly</b></a> - the latest information security and hacking news.<br>
+Cybercrime Investigations</b></a> - Geoff White가 사이버 범죄를 다루는 팟캐스트.<br>
+&nbsp;&nbsp; <a href="https://themanyhats.club/tag/episodes/"><b>The many hats club</b></a> - 화이트햇, 그레이햇, 블랙햇까지 다양한 정보 보안인의 이야기.<br>
+&nbsp;&nbsp; <a href="https://darknetdiaries.com/"><b>Darknet Diaries</b></a> - 인터넷 어두운 면의 실화.<br>
+&nbsp;&nbsp; <a href="https://www.youtube.com/playlist?list=PL423I_gHbWUXah3dmt_q_XNp0NlGAKjis"><b>OSINTCurious Webcasts</b></a> - OSINT에서 성공하도록 돕는 탐구적 호기심.<br>
+&nbsp;&nbsp; <a href="https://www.youtube.com/user/SecurityWeeklyTV"><b>Security Weekly</b></a> - 최신 정보 보안·해킹 뉴스.<br>
 </p>
 
-##### :black_small_square: Geeky Cybersecurity Video Blogs
+##### :black_small_square: 괴짜 사이버 보안 영상 블로그
 
 <p>
-&nbsp;&nbsp; <a href="https://www.youtube.com/channel/UCzvJStjySZVvOBsPl-Vgj0g"><b>rev3rse security</b></a> - offensive, binary exploitation, web app security, hardening, red team, blue team.<br>
-&nbsp;&nbsp; <a href="https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w"><b>LiveOverflow</b></a> - a lot more advanced topics than what is typically offered in paid online courses - but for free.<br>
-&nbsp;&nbsp; <a href="https://www.youtube.com/infoseccynic"><b>J4vv4D</b></a> - the important information regarding our internet security.<br>
+&nbsp;&nbsp; <a href="https://www.youtube.com/channel/UCzvJStjySZVvOBsPl-Vgj0g"><b>rev3rse security</b></a> - 공격, 바이너리 익스플로잇, 웹 앱 보안, 하드닝, 레드 팀, 블루 팀.<br>
+&nbsp;&nbsp; <a href="https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w"><b>LiveOverflow</b></a> - 보통 유료 온라인 강의보다 훨씬 고급 주제를 무료로 다루는 채널.<br>
+&nbsp;&nbsp; <a href="https://www.youtube.com/infoseccynic"><b>J4vv4D</b></a> - 인터넷 보안에 관한 중요한 정보.<br>
 &nbsp;&nbsp; <a href="https://cybertalks.co.uk/"><b>
-CyberTalks</b></a> - talks, interviews, and article about cybersecurity.<br>
+CyberTalks</b></a> - 사이버 보안에 관한 발표, 인터뷰, 글.<br>
 </p>
 
-##### :black_small_square: Best Personal Twitter Accounts
+##### :black_small_square: 추천 개인 Twitter 계정
 
 <p>
-&nbsp;&nbsp; <a href="https://twitter.com/blackroomsec"><b>@blackroomsec</b></a> - a white-hat hacker/pentester. Intergalactic Minesweeper Champion 1990.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/MarcoCiappelli"><b>@MarcoCiappelli</b></a> - Co-Founder @ITSPmagazine, at the intersection of IT security and society.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/binitamshah"><b>@binitamshah</b></a> - Linux Evangelist. Malwares. Kernel Dev. Security Enthusiast.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/joe_carson"><b>@joe_carson</b></a> - an InfoSec Professional and Tech Geek.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/mikko"><b>@mikko</b></a> - CRO at F-Secure, Reverse Engineer, TED Speaker, Supervillain.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/esrtweet"><b>@esrtweet</b></a> - often referred to as ESR, is an American software developer, and open-source software advocate.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/gynvael"><b>@gynvael</b></a> - security researcher/programmer, @DragonSectorCTF founder/player, technical streamer.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/x0rz"><b>@x0rz</b></a> - Security Researcher & Cyber Observer.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/hasherezade"><b>@hasherezade</b></a> - programmer, malware analyst. Author of PEbear, PEsieve, libPeConv.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/TinkerSec"><b>@TinkerSec</b></a> - tinkerer, cypherpunk, hacker.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/alisaesage"><b>@alisaesage</b></a> - independent hacker and researcher.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/SwiftOnSecurity"><b>@SwiftOnSecurity</b></a> - systems security, industrial safety, sysadmin, author of decentsecurity.com.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/dakami"><b>@dakami</b></a> - is one of just seven people with the authority to restore the DNS root keys.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/samykamkar"><b>@samykamkar</b></a> - is a famous "grey hat" hacker, security researcher, creator of the MySpace "Samy" worm.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/securityweekly"><b>@securityweekly</b></a> - founder & CTO of Security Weekly podcast network.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/jack_daniel"><b>@jack_daniel</b></a> - @SecurityBSides co-founder.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/thegrugq"><b>@thegrugq</b></a> - Security Researcher.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/matthew_d_green"><b>@matthew_d_green</b></a> - a cryptographer and professor at Johns Hopkins University.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/blackroomsec"><b>@blackroomsec</b></a> - 화이트햇 해커/침투 테스터. 1990년 은하계 지뢰 찾기 챔피언.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/MarcoCiappelli"><b>@MarcoCiappelli</b></a> - @ITSPmagazine 공동 설립자. IT 보안과 사회의 접점에서 활동.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/binitamshah"><b>@binitamshah</b></a> - Linux 전도사. 악성코드. 커널 개발. 보안 애호가.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/joe_carson"><b>@joe_carson</b></a> - 정보 보안 전문가이자 기술 괴짜.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/mikko"><b>@mikko</b></a> - F-Secure의 CRO, 리버스 엔지니어, TED 연사, 슈퍼 악당.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/esrtweet"><b>@esrtweet</b></a> - 흔히 ESR로 불리는 미국의 소프트웨어 개발자이자 오픈소스 옹호자.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/gynvael"><b>@gynvael</b></a> - 보안 연구자/프로그래머, @DragonSectorCTF 설립자이자 선수, 기술 스트리머.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/x0rz"><b>@x0rz</b></a> - 보안 연구자이자 사이버 관찰자.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/hasherezade"><b>@hasherezade</b></a> - 프로그래머, 악성코드 분석가. PEbear, PEsieve, libPeConv 제작자.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/TinkerSec"><b>@TinkerSec</b></a> - 땜장이, 사이퍼펑크, 해커.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/alisaesage"><b>@alisaesage</b></a> - 독립 해커이자 연구자.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/SwiftOnSecurity"><b>@SwiftOnSecurity</b></a> - 시스템 보안, 산업 안전, 시스템 관리자, decentsecurity.com 작성자.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/dakami"><b>@dakami</b></a> - DNS 루트 키를 복구할 권한을 가진 단 일곱 명 가운데 한 명.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/samykamkar"><b>@samykamkar</b></a> - 유명한 "그레이햇" 해커, 보안 연구자, MySpace "Samy" 웜 제작자.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/securityweekly"><b>@securityweekly</b></a> - Security Weekly 팟캐스트 네트워크 설립자이자 CTO.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/jack_daniel"><b>@jack_daniel</b></a> - @SecurityBSides 공동 설립자.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/thegrugq"><b>@thegrugq</b></a> - 보안 연구자.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/matthew_d_green"><b>@matthew_d_green</b></a> - Johns Hopkins 대학교의 암호학자이자 교수.<br>
 </p>
 
-##### :black_small_square: Best Commercial Twitter Accounts
+##### :black_small_square: 추천 기업 Twitter 계정
 
 <p>
-&nbsp;&nbsp; <a href="https://twitter.com/haveibeenpwned"><b>@haveibeenpwned</b></a> - check if you have an account that has been compromised in a data breach.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/bugcrowd"><b>@bugcrowd</b></a> - trusted by more of the Fortune 500 than any other crowdsourced security platform.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/Malwarebytes"><b>@Malwarebytes</b></a> - most trusted security company. Unmatched threat visibility.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/sansforensics"><b>@sansforensics</b></a> - the world's leading Digital Forensics and Incident Response provider.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/attcyber"><b>@attcyber</b></a> - AT&T Cybersecurity’s Edge-to-Edge technologies provide threat intelligence, and more.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/TheManyHatsClub"><b>@TheManyHatsClub</b></a> - an information security focused podcast and group of individuals from all walks of life.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/hedgehogsec"><b>@hedgehogsec</b></a> - Hedgehog Cyber. Gibraltar and Manchester's top boutique information security firm.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/NCSC"><b>@NCSC</b></a> - the National Cyber Security Centre. Helping to make the UK the safest place to live and work online.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/Synacktiv"><b>@Synacktiv</b></a> - IT security experts.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/haveibeenpwned"><b>@haveibeenpwned</b></a> - 데이터 유출로 계정이 노출됐는지 확인.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/bugcrowd"><b>@bugcrowd</b></a> - Fortune 500 기업에게 가장 많이 신뢰받는 크라우드소싱 보안 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/Malwarebytes"><b>@Malwarebytes</b></a> - 가장 신뢰받는 보안 회사. 타의 추종을 불허하는 위협 가시성.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/sansforensics"><b>@sansforensics</b></a> - 세계 최고의 디지털 포렌식·침해 대응 기관.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/attcyber"><b>@attcyber</b></a> - 위협 인텔리전스 등을 제공하는 AT&T Cybersecurity의 Edge-to-Edge 기술.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/TheManyHatsClub"><b>@TheManyHatsClub</b></a> - 정보 보안 중심 팟캐스트이자 각계각층 사람들의 모임.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/hedgehogsec"><b>@hedgehogsec</b></a> - Hedgehog Cyber. Gibraltar와 Manchester 최고의 부티크 정보 보안 회사.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/NCSC"><b>@NCSC</b></a> - 영국 국가사이버보안센터. 영국을 온라인에서 살고 일하기 가장 안전한 곳으로 만들도록 돕는 기관.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/Synacktiv"><b>@Synacktiv</b></a> - IT 보안 전문가.<br>
 </p>
 
-##### :black_small_square: A piece of history
+##### :black_small_square: 역사의 한 조각
 
 <p>
-&nbsp;&nbsp; <a href="http://web.archive.org/web/20190221103734/https://ftp.arl.army.mil/~mike/howto/"><b>How to Do Things at ARL</b></a> - how to configure modems, scan images, record CD-ROMs, and other.<b>*</b><br>
+&nbsp;&nbsp; <a href="http://web.archive.org/web/20190221103734/https://ftp.arl.army.mil/~mike/howto/"><b>How to Do Things at ARL</b></a> - 모뎀 설정, 이미지 스캔, CD-ROM 굽기 등의 방법.<b>*</b><br>
 </p>
 
-##### :black_small_square: Other
+##### :black_small_square: 기타
 
 <p>
-&nbsp;&nbsp; <a href="https://www.youtube.com/watch?v=3QnD2c4Xovk"><b>Diffie-Hellman Key Exchange (short version)</b></a> - how Diffie-Hellman Key Exchange worked.<br>
+&nbsp;&nbsp; <a href="https://www.youtube.com/watch?v=3QnD2c4Xovk"><b>Diffie-Hellman Key Exchange (short version)</b></a> - Diffie-Hellman 키 교환의 동작 원리.<br>
 </p>
 
 #### 해킹/침투 테스트 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
