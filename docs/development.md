@@ -22,7 +22,7 @@ python -I scripts/repo_checks.py --docs-exclude upstream   # 저장소 규칙 �
 ## 구조
 
 ```
-README.md                    번역본 (원문 README와 같은 구조, 위쪽에 번역 안내 블록)
+README.md                    번역본 (원문 README와 같은 구조, 위쪽에 번역 안내 블록. 원본 운영 절은 뺌)
 upstream/README.md           번역 기준 원문 (원본 커밋 7d37069). 고치지 않음
 scripts/check_translation.py 번역본과 원문의 제목·코드·링크 대조, 진행률 출력
 tests/                       check_translation 테스트

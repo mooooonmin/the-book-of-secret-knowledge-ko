@@ -53,7 +53,7 @@
 ## 결정과 남은 문제
 
 - 루트 README를 번역본으로 쓰고, 저장소 작업 방법은 `docs/development.md`로 옮겼습니다(원본과 같은 첫 화면을 유지하려고).
-- 원본의 `.github/CONTRIBUTING.md` 링크는 원본 저장소 주소로 바꿨습니다(파일을 복사하지 않음).
+- 원본 프로젝트 운영에 관한 절(PRs welcome 배지, 기여하기, 기여자·후원자, RSS 피드, 할 일)은 README에서 뺐습니다(원본 저장소 링크로 충분하고, 번역본에는 맞지 않음). 뺀 원문 구간은 `check_translation.py`의 `OMIT`으로 구조 검사에서 제외합니다. 그래서 원본 `.github/CONTRIBUTING.md` 링크도 더는 없습니다.
 - 도구 이름만 있는 one-liner 절 제목(`##### Tool: ...`)은 앵커를 지키려고 번역하지 않습니다.
 - `upstream/`은 링크 검사에서 뺍니다(`--docs-exclude upstream`, 훅·CI 포함).
 - `scripts/check_doc_links.py`는 agent-home에서 고친 판(제목의 `&nbsp;`와 겹친 대괄호 링크 앵커 처리)을 미리 넣었습니다. agent-home 수정이 병합돼야 원본과 같아집니다.

@@ -11,9 +11,6 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/trimstray/the-book-of-secret-knowledge/pulls">
-    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?longCache=true" alt="Pull Requests">
-  </a>
   <a href="LICENSE.md">
     <img src="https://img.shields.io/badge/License-MIT-lightgrey.svg?longCache=true" alt="MIT License">
   </a>
@@ -27,6 +24,8 @@
 > [!NOTE]
 > 이 저장소는 [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)를 한국어로 옮긴 **비공식 번역본**입니다.
 > 도구 이름·명령어·코드는 원본 그대로 두고 설명과 코드 주석만 번역했습니다. 링크는 모두 원본과 같습니다.
+> 목록에서 **\*** 표시가 붙은 링크는 원본 기준으로 일시적으로 접속할 수 없는 곳입니다.
+> 원본 프로젝트 운영에 관한 내용(기여 안내, 기여자·후원자, 커밋 RSS 피드, 할 일)은 원본 저장소에서 보세요.
 > 번역 기준 원본 커밋: [`7d37069`](https://github.com/trimstray/the-book-of-secret-knowledge/commit/7d37069a361d3fd9f214480755f7969744e866fa) (2024-11-19) · 원본 라이선스: [MIT](LICENSE.md) · 번역 안내: [NOTICE](NOTICE) · 용어: [TRANSLATION.md](TRANSLATION.md) · 저장소 작업 방법: [docs/development.md](docs/development.md)
 <!-- ko-note:end -->
 
@@ -37,61 +36,6 @@
 ## :restroom: &nbsp;누구를 위한 것인가요?
 
 사실 누구에게나 쓸모가 있습니다. 누구든 여기서 마음에 드는 것을 찾을 수 있습니다. 다만 솔직히 말하면 시스템·네트워크 관리자, DevOps 엔지니어, 침투 테스터, 보안 연구자를 염두에 두고 만들었습니다.
-
-## :information_source: &nbsp;기여하기
-
-말이 안 되거나 옳지 않아 보이는 것을 발견하면 풀 리퀘스트를 보내 주세요. 변경 내용이나 의견에 대해 타당하고 근거 있는 설명을 함께 적어 주시기 바랍니다.
-
-이 프로젝트의 몇 가지 간단한 원칙은 다음과 같습니다.
-
-- 친근하고 명확할 것
-- 지루하지 않을 것
-- 쓸모 있을 것
-
-다음 원칙이 더 나을 수도 있습니다.
-
-- 기여하기 쉬울 것 (Markdown + HTML ...)
-- 찾기 쉬울 것 (간단한 목차. 더 늘려 볼 만할지도?)
-
-**\*** 표시가 붙은 URL은 일시적으로 접속할 수 없는 곳입니다. 영구히 사라졌는지 확인하지 않고 지우지 마세요.
-
-풀 리퀘스트를 보내기 전에 **[기여 안내](https://github.com/trimstray/the-book-of-secret-knowledge/blob/master/.github/CONTRIBUTING.md)** 문서를 읽어 주세요. 다음 사항도 기억해 주세요.
-
-```diff
-+ This repository is not meant to contain everything but only good quality stuff.
-```
-
-모든 **제안과 PR**을 환영합니다!
-
-### 코드 기여자
-
-이 프로젝트는 기여해 주신 모든 분 덕분에 존재합니다.
-
-<a href="https://github.com/trimstray/the-book-of-secret-knowledge/graphs/contributors"><img src="https://opencollective.com/the-book-of-secret-knowledge/contributors.svg?width=890&button=false"></a>
-
-### 후원자
-
-<p align="left">
-  <a href="https://opencollective.com/the-book-of-secret-knowledge" alt="Financial Contributors on Open Collective">
-    <img src="https://img.shields.io/opencollective/backers/the-book-of-secret-knowledge?style=for-the-badge&color=FF4500&labelColor=A9A9A9"></a>
-  </a>
-  <a href="https://opencollective.com/the-book-of-secret-knowledge" alt="Financial Contributors on Open Collective">
-    <img src="https://img.shields.io/opencollective/sponsors/the-book-of-secret-knowledge?style=for-the-badge&color=FF4500&labelColor=A9A9A9"></a>
-  </a>
-</p>
-
-## :newspaper: &nbsp;RSS 피드와 업데이트
-
-GitHub는 커밋의 [RSS/Atom](https://github.com/trimstray/the-book-of-secret-knowledge/commits.atom) 피드를 제공합니다. 모든 변경 사항을 계속 받아 보고 싶다면 유용할 수 있습니다.
-
-## :ballot_box_with_check: &nbsp;할 일
-
-- [ ] 새로운 것 추가하기...
-- [ ] 유용한 셸 함수 추가하기
-- [ ] 모아 둔 도구(예: CLI 도구)의 원라이너 추가하기
-- [ ] 목록 순서 정렬하기
-
-새 항목도 꾸준히 추가합니다.
 
 ## :anger: &nbsp;목차
 
