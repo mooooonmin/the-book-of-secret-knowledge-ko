@@ -3084,32 +3084,32 @@ readlink -f /proc/<PID>/exe
 curl -Iks https://www.google.com
 ```
 
-  * `-I` - show response headers only
-  * `-k` - insecure connection when using ssl
-  * `-s` - silent mode (not display body)
+  * `-I` - 응답 헤더만 표시
+  * `-k` - ssl 사용 시 안전하지 않은 연결 허용
+  * `-s` - 조용한 모드 (본문 표시 안 함)
 
 ```bash
 curl -Iks --location -X GET -A "x-agent" https://www.google.com
 ```
 
-  * `--location` - follow redirects
-  * `-X` - set method
-  * `-A` - set user-agent
+  * `--location` - 리디렉션 따라가기
+  * `-X` - 메서드 지정
+  * `-A` - user-agent 지정
 
 ```bash
 curl -Iks --location -X GET -A "x-agent" --proxy http://127.0.0.1:16379 https://www.google.com
 ```
 
-  * `--proxy [socks5://|http://]` - set proxy server
+  * `--proxy [socks5://|http://]` - 프록시 서버 지정
 
 ```bash
 curl -o file.pdf -C - https://example.com/Aiju2goo0Ja2.pdf
 ```
 
-  * `-o` - write output to file
-  * `-C` - resume the transfer
+  * `-o` - 출력을 파일로 쓰기
+  * `-C` - 전송 이어 하기
 
-###### Find your external IP address (external services)
+###### 외부 IP 주소 알아내기 (외부 서비스)
 
 ```bash
 curl ipinfo.io
@@ -3118,20 +3118,20 @@ curl icanhazip.com
 curl ifconfig.me/ip ; echo
 ```
 
-###### Repeat URL request
+###### URL 요청 반복하기
 
 ```bash
-# URL sequence substitution with a dummy query string:
+# 임시 쿼리 문자열로 URL 순서 치환:
 curl -ks https://example.com/?[1-20]
 
-# With shell 'for' loop:
+# 셸 'for' 루프로:
 for i in {1..20} ; do curl -ks https://example.com/ ; done
 ```
 
-###### Check DNS and HTTP trace with headers for specific domains
+###### 특정 도메인의 DNS와 HTTP 경로를 헤더와 함께 확인하기
 
 ```bash
-### Set domains and external dns servers.
+### 도메인과 외부 dns 서버 지정.
 _domain_list=(google.com) ; _dns_list=("8.8.8.8" "1.1.1.1")
 
 for _domain in "${_domain_list[@]}" ; do
@@ -3144,7 +3144,7 @@ for _domain in "${_domain_list[@]}" ; do
 
   for _dns in "${_dns_list[@]}" ; do
 
-    # Resolve domain.
+    # 도메인 해석.
     host "${_domain}" "${_dns}"
 
     echo
@@ -3155,7 +3155,7 @@ for _domain in "${_domain_list[@]}" ; do
 
     printf "[\\e[1;32m+\\e[m] trace + headers: %s://%s\\n" "$_proto" "$_domain"
 
-    # Get trace and http headers.
+    # 경로와 http 헤더 가져오기.
     curl -Iks -A "x-agent" --location "${_proto}://${_domain}"
 
     echo
@@ -3175,32 +3175,32 @@ ___
 http -p Hh https://www.google.com
 ```
 
-  * `-p` - print request and response headers
-    * `H` - request headers
-    * `B` - request body
-    * `h` - response headers
-    * `b` - response body
+  * `-p` - 요청·응답 헤더 출력
+    * `H` - 요청 헤더
+    * `B` - 요청 본문
+    * `h` - 응답 헤더
+    * `b` - 응답 본문
 
 ```bash
 http -p Hh https://www.google.com --follow --verify no
 ```
 
-  * `-F, --follow` - follow redirects
-  * `--verify no` - skip SSL verification
+  * `-F, --follow` - 리디렉션 따라가기
+  * `--verify no` - SSL 검증 건너뛰기
 
 ```bash
 http -p Hh https://www.google.com --follow --verify no \
 --proxy http:http://127.0.0.1:16379
 ```
 
-  * `--proxy [http:]` - set proxy server
+  * `--proxy [http:]` - 프록시 서버 지정
 
 ##### Tool: [ssh](https://www.openssh.com/)
 
-###### Escape Sequence
+###### 이스케이프 시퀀스 쓰기
 
 ```
-# Supported escape sequences:
+# 지원하는 이스케이프 시퀀스:
 ~.  - terminate connection (and any multiplexed sessions)
 ~B  - send a BREAK to the remote system
 ~C  - open a command line
@@ -3212,19 +3212,19 @@ http -p Hh https://www.google.com --follow --verify no \
 ~~  - send the escape character by typing it twice
 ```
 
-###### Compare a remote file with a local file
+###### 원격 파일과 로컬 파일 비교하기
 
 ```bash
 ssh user@host cat /path/to/remotefile | diff /path/to/localfile -
 ```
 
-###### SSH connection through host in the middle
+###### 중간 호스트를 거쳐 SSH 연결하기
 
 ```bash
 ssh -t reachable_host ssh unreachable_host
 ```
 
-###### Run command over SSH on remote host
+###### SSH로 원격 호스트에서 명령 실행하기
 
 ```bash
 cat > cmd.txt << __EOF__
@@ -3234,31 +3234,31 @@ __EOF__
 ssh host -l user $(<cmd.txt)
 ```
 
-###### Get public key from private key
+###### 개인 키에서 공개 키 얻기
 
 ```bash
 ssh-keygen -y -f ~/.ssh/id_rsa
 ```
 
-###### Get all fingerprints
+###### 모든 지문(fingerprint) 얻기
 
 ```bash
 ssh-keygen -l -f .ssh/known_hosts
 ```
 
-###### SSH authentication with user password
+###### 사용자 비밀번호로 SSH 인증하기
 
 ```bash
 ssh -o PreferredAuthentications=password -o PubkeyAuthentication=no user@remote_host
 ```
 
-###### SSH authentication with publickey
+###### 공개 키로 SSH 인증하기
 
 ```bash
 ssh -o PreferredAuthentications=publickey -o PubkeyAuthentication=yes -i id_rsa user@remote_host
 ```
 
-###### Simple recording SSH session
+###### SSH 세션을 간단히 기록하기
 
 ```bash
 function _ssh_sesslog() {
@@ -3270,21 +3270,21 @@ function _ssh_sesslog() {
 
 }
 
-# Alias:
+# 별칭:
 alias ssh='_ssh_sesslog'
 ```
 
-###### Using Keychain for SSH logins
+###### Keychain으로 SSH 로그인하기
 
 ```bash
-### Delete all of ssh-agent's keys.
+### ssh-agent의 키를 모두 지우기.
 function _scl() {
 
   /usr/bin/keychain --clear
 
 }
 
-### Add key to keychain.
+### keychain에 키 추가하기.
 function _scg() {
 
   /usr/bin/keychain /path/to/private-key
@@ -3293,45 +3293,45 @@ function _scg() {
 }
 ```
 
-###### SSH login without processing any login scripts
+###### 로그인 스크립트를 처리하지 않고 SSH 로그인하기
 
 ```bash
 ssh -tt user@host bash
 ```
 
-###### SSH local port forwarding
+###### SSH 로컬 포트 포워딩
 
-Example 1:
+예 1:
 
 ```bash
-# Forwarding our local 2250 port to nmap.org:443 from localhost through localhost
+# localhost에서 localhost를 거쳐 로컬 2250 포트를 nmap.org:443으로 포워딩
 host1> ssh -L 2250:nmap.org:443 localhost
 
-# Connect to the service:
+# 서비스에 연결:
 host1> curl -Iks --location -X GET https://localhost:2250
 ```
 
-Example 2:
+예 2:
 
 ```bash
-# Forwarding our local 9051 port to db.d.x:5432 from localhost through node.d.y
+# localhost에서 node.d.y를 거쳐 로컬 9051 포트를 db.d.x:5432로 포워딩
 host1> ssh -nNT -L 9051:db.d.x:5432 node.d.y
 
-# Connect to the service:
+# 서비스에 연결:
 host1> psql -U db_user -d db_dev -p 9051 -h localhost
 ```
 
-  * `-n` - redirects stdin from `/dev/null`
-  * `-N` - do not execute a remote command
-  * `-T` - disable pseudo-terminal allocation
+  * `-n` - stdin을 `/dev/null`로 리디렉션
+  * `-N` - 원격 명령을 실행하지 않음
+  * `-T` - 의사 터미널 할당 끄기
 
-###### SSH remote port forwarding
+###### SSH 원격 포트 포워딩
 
 ```bash
-# Forwarding our local 9051 port to db.d.x:5432 from host2 through node.d.y
+# host2에서 node.d.y를 거쳐 로컬 9051 포트를 db.d.x:5432로 포워딩
 host1> ssh -nNT -R 9051:db.d.x:5432 node.d.y
 
-# Connect to the service:
+# 서비스에 연결:
 host2> psql -U postgres -d postgres -p 8000 -h localhost
 ```
 
@@ -3339,17 +3339,17 @@ ___
 
 ##### Tool: [linux-dev](https://www.tldp.org/LDP/abs/html/devref1.html)
 
-###### Testing remote connection to port
+###### 원격 포트 연결 테스트하기
 
 ```bash
 timeout 1 bash -c "</dev/<proto>/<host>/<port>" >/dev/null 2>&1 ; echo $?
 ```
 
-  * `<proto` - set protocol (tcp/udp)
-  * `<host>` - set remote host
-  * `<port>` - set destination port
+  * `<proto` - 프로토콜 지정 (tcp/udp)
+  * `<host>` - 원격 호스트 지정
+  * `<port>` - 대상 포트 지정
 
-###### Read and write to TCP or UDP sockets with common bash tools
+###### 흔한 bash 도구로 TCP나 UDP 소켓 읽고 쓰기
 
 ```bash
 exec 5<>/dev/tcp/<host>/<port>; cat <&5 & cat >&5; exec 5>&-
@@ -3359,54 +3359,54 @@ ___
 
 ##### Tool: [tcpdump](http://www.tcpdump.org/)
 
-###### Filter incoming (on interface) traffic (specific <ip:port>)
+###### 들어오는 (인터페이스의) 트래픽 거르기 (특정 <ip:port>)
 
 ```bash
 tcpdump -ne -i eth0 -Q in host 192.168.252.1 and port 443
 ```
 
-  * `-n` - don't convert addresses (`-nn` will not resolve hostnames or ports)
-  * `-e` - print the link-level headers
-  * `-i [iface|any]` - set interface
-  * `-Q|-D [in|out|inout]` - choose send/receive direction (`-D` - for old tcpdump versions)
-  * `host [ip|hostname]` - set host, also `[host not]`
-  * `[and|or]` - set logic
-  * `port [1-65535]` - set port number, also `[port not]`
+  * `-n` - 주소를 변환하지 않음 (`-nn`은 호스트 이름과 포트도 해석하지 않음)
+  * `-e` - 링크 계층 헤더 출력
+  * `-i [iface|any]` - 인터페이스 지정
+  * `-Q|-D [in|out|inout]` - 송수신 방향 선택 (`-D` - 옛 tcpdump 버전용)
+  * `host [ip|hostname]` - 호스트 지정, `[host not]`도 가능
+  * `[and|or]` - 논리 연산 지정
+  * `port [1-65535]` - 포트 번호 지정, `[port not]`도 가능
 
-###### Filter incoming (on interface) traffic (specific <ip:port>) and write to a file
+###### 들어오는 (인터페이스의) 트래픽을 걸러 파일로 쓰기 (특정 <ip:port>)
 
 ```bash
 tcpdump -ne -i eth0 -Q in host 192.168.252.1 and port 443 -c 5 -w tcpdump.pcap
 ```
 
-  * `-c [num]` - capture only num number of packets
-  * `-w [filename]` - write packets to file, `-r [filename]` - reading from file
+  * `-c [num]` - 패킷을 num개만 캡처
+  * `-w [filename]` - 패킷을 파일로 쓰기, `-r [filename]` - 파일에서 읽기
 
-###### Capture all ICMP packets
+###### ICMP 패킷 모두 캡처하기
 
 ```bash
 tcpdump -nei eth0 icmp
 ```
 
-###### Check protocol used (TCP or UDP) for service
+###### 서비스가 쓰는 프로토콜(TCP 또는 UDP) 확인하기
 
 ```bash
 tcpdump -nei eth0 tcp port 22 -vv -X | egrep "TCP|UDP"
 ```
 
-###### Display ASCII text (to parse the output using grep or other)
+###### ASCII 텍스트로 보기 (grep 등으로 출력을 분석하려고)
 
 ```bash
 tcpdump -i eth0 -A -s0 port 443
 ```
 
-###### Grab everything between two keywords
+###### 두 키워드 사이의 내용 모두 잡아내기
 
 ```bash
 tcpdump -i eth0 port 80 -X | sed -n -e '/username/,/=ldap/ p'
 ```
 
-###### Grab user and pass ever plain http
+###### 평문 http에서 사용자 이름과 비밀번호 잡아내기
 
 ```bash
 tcpdump -i eth0  port http -l -A | egrep -i \
@@ -3414,41 +3414,41 @@ tcpdump -i eth0  port http -l -A | egrep -i \
 --color=auto --line-buffered -B20
 ```
 
-###### Extract HTTP User Agent from HTTP request header
+###### HTTP 요청 헤더에서 User Agent 추출하기
 
 ```bash
 tcpdump -ei eth0 -nn -A -s1500 -l | grep "User-Agent:"
 ```
 
-###### Capture only HTTP GET and POST packets
+###### HTTP GET과 POST 패킷만 캡처하기
 
 ```bash
 tcpdump -ei eth0 -s 0 -A -vv \
 'tcp[((tcp[12:1] & 0xf0) >> 2):4] = 0x47455420' or 'tcp[((tcp[12:1] & 0xf0) >> 2):4] = 0x504f5354'
 ```
 
-or simply:
+또는 간단히:
 
 ```bash
 tcpdump -ei eth0 -s 0 -v -n -l | egrep -i "POST /|GET /|Host:"
 ```
 
-###### Rotate capture files
+###### 캡처 파일 순환하기
 
 ```bash
 tcpdump -ei eth0 -w /tmp/capture-%H.pcap -G 3600 -C 200
 ```
 
-  * `-G <num>` - pcap will be created every `<num>` seconds
-  * `-C <size>` - close the current pcap and open a new one if is larger than `<size>`
+  * `-G <num>` - `<num>`초마다 pcap 파일을 새로 만듦
+  * `-C <size>` - 현재 pcap이 `<size>`보다 커지면 닫고 새로 엶
 
-###### Top hosts by packets
+###### 패킷 수 기준 상위 호스트 보기
 
 ```bash
 tcpdump -ei enp0s25 -nnn -t -c 200 | cut -f 1,2,3,4 -d '.' | sort | uniq -c | sort -nr | head -n 20
 ```
 
-###### Excludes any RFC 1918 private address
+###### RFC 1918 사설 주소 모두 제외하기
 
 ```bash
 tcpdump -nei eth0 'not (src net (10 or 172.16/12 or 192.168/16) and dst net (10 or 172.16/12 or 192.168/16))'
@@ -3458,7 +3458,7 @@ ___
 
 ##### Tool: [tcpick](http://tcpick.sourceforge.net/)
 
-###### Analyse packets in real-time
+###### 패킷을 실시간으로 분석하기
 
 ```bash
 while true ; do tcpick -a -C -r dump.pcap ; sleep 2 ; clear ; done
@@ -3472,39 +3472,39 @@ ___
 ngrep -d eth0 "www.domain.com" port 443
 ```
 
-  * `-d [iface|any]` - set interface
-  * `[domain]` - set hostname
-  * `port [1-65535]` - set port number
+  * `-d [iface|any]` - 인터페이스 지정
+  * `[domain]` - 호스트 이름 지정
+  * `port [1-65535]` - 포트 번호 지정
 
 ```bash
 ngrep -d eth0 "www.domain.com" src host 10.240.20.2 and port 443
 ```
 
-  * `(host [ip|hostname])` - filter by ip or hostname
-  * `(port [1-65535])` - filter by port number
+  * `(host [ip|hostname])` - ip나 호스트 이름으로 거르기
+  * `(port [1-65535])` - 포트 번호로 거르기
 
 ```bash
 ngrep -d eth0 -qt -O ngrep.pcap "www.domain.com" port 443
 ```
 
-  * `-q` - quiet mode (only payloads)
-  * `-t` - added timestamps
-  * `-O [filename]` - save output to file, `-I [filename]` - reading from file
+  * `-q` - 조용한 모드 (페이로드만)
+  * `-t` - 타임스탬프 추가
+  * `-O [filename]` - 출력을 파일로 저장, `-I [filename]` - 파일에서 읽기
 
 ```bash
 ngrep -d eth0 -qt 'HTTP' 'tcp'
 ```
 
-  * `HTTP` - show http headers
-  * `tcp|udp` - set protocol
-  * `[src|dst] host [ip|hostname]` - set direction for specific node
+  * `HTTP` - http 헤더 표시
+  * `tcp|udp` - 프로토콜 지정
+  * `[src|dst] host [ip|hostname]` - 특정 노드에 대한 방향 지정
 
 ```bash
 ngrep -l -q -d eth0 -i "User-Agent: curl*"
 ```
 
-  * `-l` - stdout line buffered
-  * `-i` - case-insensitive search
+  * `-l` - stdout 줄 단위 버퍼링
+  * `-i` - 대소문자 구분 없이 검색
 
 ___
 
@@ -3514,71 +3514,71 @@ ___
 hping3 -V -p 80 -s 5050 <scan_type> www.google.com
 ```
 
-  * `-V|--verbose` - verbose mode
-  * `-p|--destport` - set destination port
-  * `-s|--baseport` - set source port
-  * `<scan_type>` - set scan type
-    * `-F|--fin` - set FIN flag, port open if no reply
-    * `-S|--syn` - set SYN flag
-    * `-P|--push` - set PUSH flag
-    * `-A|--ack` - set ACK flag (use when ping is blocked, RST response back if the port is open)
-    * `-U|--urg` - set URG flag
-    * `-Y|--ymas` - set Y unused flag (0x80 - nullscan), port open if no reply
-    * `-M 0 -UPF` - set TCP sequence number and scan type (URG+PUSH+FIN), port open if no reply
+  * `-V|--verbose` - 자세한 출력 모드
+  * `-p|--destport` - 대상 포트 지정
+  * `-s|--baseport` - 출발 포트 지정
+  * `<scan_type>` - 스캔 종류 지정
+    * `-F|--fin` - FIN 플래그 설정, 응답이 없으면 포트가 열린 것
+    * `-S|--syn` - SYN 플래그 설정
+    * `-P|--push` - PUSH 플래그 설정
+    * `-A|--ack` - ACK 플래그 설정 (ping이 막혔을 때 사용, 포트가 열려 있으면 RST 응답이 옴)
+    * `-U|--urg` - URG 플래그 설정
+    * `-Y|--ymas` - 쓰지 않는 Y 플래그 설정 (0x80 - nullscan), 응답이 없으면 포트가 열린 것
+    * `-M 0 -UPF` - TCP 시퀀스 번호와 스캔 종류(URG+PUSH+FIN) 설정, 응답이 없으면 포트가 열린 것
 
 ```bash
 hping3 -V -c 1 -1 -C 8 www.google.com
 ```
 
-  * `-c [num]` - packet count
-  * `-1` - set ICMP mode
-  * `-C|--icmptype [icmp-num]` - set icmp type (default icmp-echo = 8)
+  * `-c [num]` - 패킷 수
+  * `-1` - ICMP 모드 설정
+  * `-C|--icmptype [icmp-num]` - icmp 종류 지정 (기본값 icmp-echo = 8)
 
 ```bash
 hping3 -V -c 1000000 -d 120 -S -w 64 -p 80 --flood --rand-source <remote_host>
 ```
 
-  * `--flood` - sent packets as fast as possible (don't show replies)
-  * `--rand-source` - random source address mode
-  * `-d --data` - data size
-  * `-w|--win` - winsize (default 64)
+  * `--flood` - 패킷을 최대한 빨리 보냄 (응답은 보여 주지 않음)
+  * `--rand-source` - 출발 주소 무작위 모드
+  * `-d --data` - 데이터 크기
+  * `-w|--win` - 창 크기 (기본값 64)
 
 ___
 
 ##### Tool: [nmap](https://nmap.org/)
 
-###### Ping scans the network
+###### ping으로 네트워크 스캔하기
 
 ```bash
 nmap -sP 192.168.0.0/24
 ```
 
-###### Show only open ports
+###### 열린 포트만 보기
 
 ```bash
 nmap -F --open 192.168.0.0/24
 ```
 
-###### Full TCP port scan using with service version detection
+###### 서비스 버전 탐지를 곁들인 전체 TCP 포트 스캔하기
 
 ```bash
 nmap -p 1-65535 -sV -sS -T4 192.168.0.0/24
 ```
 
-###### Nmap scan and pass output to Nikto
+###### Nmap으로 스캔하고 결과를 Nikto에 넘기기
 
 ```bash
 nmap -p80,443 192.168.0.0/24 -oG - | nikto.pl -h -
 ```
 
-###### Recon specific ip:service with Nmap NSE scripts stack
+###### Nmap NSE 스크립트 묶음으로 특정 ip:서비스 정찰하기
 
 ```bash
-# Set variables:
+# 변수 지정:
 _hosts="192.168.250.10"
 _ports="80,443"
 
-# Set Nmap NSE scripts stack:
+# Nmap NSE 스크립트 묶음 지정:
 _nmap_nse_scripts="+dns-brute,\
                    +http-auth-finder,\
                    +http-chrono,\
@@ -3614,12 +3614,12 @@ _nmap_nse_scripts="+dns-brute,\
                    +whois-domain,\
                    +whois-ip"
 
-# Set Nmap NSE script params:
+# Nmap NSE 스크립트 파라미터 지정:
 _nmap_nse_scripts_args="dns-brute.domain=${_hosts},http-cross-domain-policy.domain-lookup=true,"
 _nmap_nse_scripts_args+="http-waf-detect.aggro,http-waf-detect.detectBodyChanges,"
 _nmap_nse_scripts_args+="http-waf-fingerprint.intensive=1"
 
-# Perform scan:
+# 스캔 실행:
 nmap --script="$_nmap_nse_scripts" --script-args="$_nmap_nse_scripts_args" -p "$_ports" "$_hosts"
 ```
 
@@ -3631,37 +3631,37 @@ ___
 nc -kl 5000
 ```
 
-  * `-l` - listen for an incoming connection
-  * `-k` - listening after client has disconnected
-  * `>filename.out` - save receive data to file (optional)
+  * `-l` - 들어오는 연결 대기
+  * `-k` - 클라이언트 연결이 끊긴 뒤에도 계속 대기
+  * `>filename.out` - 받은 데이터를 파일로 저장 (선택)
 
 ```bash
 nc 192.168.0.1 5051 < filename.in
 ```
 
-  * `< filename.in` - send data to remote host
+  * `< filename.in` - 원격 호스트로 데이터 보내기
 
 ```bash
 nc -vz 10.240.30.3 5000
 ```
 
-  * `-v` - verbose output
-  * `-z` - scan for listening daemons
+  * `-v` - 자세한 출력
+  * `-z` - 대기 중인 데몬 스캔
 
 ```bash
 nc -vzu 10.240.30.3 1-65535
 ```
 
-  * `-u` - scan only udp ports
+  * `-u` - udp 포트만 스캔
 
-###### Transfer data file (archive)
+###### 데이터 파일(아카이브) 전송하기
 
 ```bash
 server> nc -l 5000 | tar xzvfp -
 client> tar czvfp - /path/to/dir | nc 10.240.30.3 5000
 ```
 
-###### Launch remote shell
+###### 원격 셸 띄우기
 
 ```bash
 # 1)
@@ -3674,21 +3674,21 @@ server> cat /tmp/f | /bin/bash -i 2>&1 | nc -l 127.0.0.1 5000 > /tmp/f
 client> nc 10.240.30.3 5000
 ```
 
-###### Simple file server
+###### 간단한 파일 서버 띄우기
 
 ```bash
 while true ; do nc -l 5000 | tar -xvf - ; done
 ```
 
-###### Simple minimal HTTP Server
+###### 아주 작은 HTTP 서버 띄우기
 
 ```bash
 while true ; do nc -l -p 1500 -c 'echo -e "HTTP/1.1 200 OK\n\n $(date)"' ; done
 ```
 
-###### Simple HTTP Server
+###### 간단한 HTTP 서버 띄우기
 
-  > Restarts web server after each request - remove `while` condition for only single connection.
+  > 요청마다 웹 서버를 다시 시작합니다. 연결 한 번만 받으려면 `while` 조건을 빼세요.
 
 ```bash
 cat > index.html << __EOF__
@@ -3720,9 +3720,9 @@ nc -l -p 5000 \
 ; done
 ```
 
-  * `-p` - port number
+  * `-p` - 포트 번호
 
-###### Simple HTTP Proxy (single connection)
+###### 간단한 HTTP 프록시 띄우기 (연결 하나)
 
 ```bash
 #!/usr/bin/env bash
@@ -3773,7 +3773,7 @@ Date: Sun, 01 Jul 2018 20:12:08 GMT
 Last-Modified: Sun, 01 Apr 2018 21:53:37 GMT
 ```
 
-###### Create a single-use TCP or UDP proxy
+###### 일회용 TCP나 UDP 프록시 만들기
 
 ```bash
 ### TCP -> TCP
@@ -3793,13 +3793,13 @@ ___
 
 ##### Tool: [gnutls-cli](https://gnutls.org/manual/html_node/gnutls_002dcli-Invocation.html)
 
-###### Testing connection to remote host (with SNI support)
+###### 원격 호스트 연결 테스트하기 (SNI 지원)
 
 ```bash
 gnutls-cli -p 443 google.com
 ```
 
-###### Testing connection to remote host (without SNI support)
+###### 원격 호스트 연결 테스트하기 (SNI 미지원)
 
 ```bash
 gnutls-cli --disable-sni -p 443 google.com
@@ -3809,66 +3809,66 @@ ___
 
 ##### Tool: [socat](http://www.dest-unreach.org/socat/doc/socat.html)
 
-###### Testing remote connection to port
+###### 원격 포트 연결 테스트하기
 
 ```bash
 socat - TCP4:10.240.30.3:22
 ```
 
-  * `-` - standard input (STDIO)
-  * `TCP4:<params>` - set tcp4 connection with specific params
-    * `[hostname|ip]` - set hostname/ip
-    * `[1-65535]` - set port number
+  * `-` - 표준 입력 (STDIO)
+  * `TCP4:<params>` - 특정 파라미터로 tcp4 연결 설정
+    * `[hostname|ip]` - 호스트 이름/ip 지정
+    * `[1-65535]` - 포트 번호 지정
 
-###### Redirecting TCP-traffic to a UNIX domain socket under Linux
+###### Linux에서 TCP 트래픽을 UNIX 도메인 소켓으로 보내기
 
 ```bash
 socat TCP-LISTEN:1234,bind=127.0.0.1,reuseaddr,fork,su=nobody,range=127.0.0.0/8 UNIX-CLIENT:/tmp/foo
 ```
 
-  * `TCP-LISTEN:<params>` - set tcp listen with specific params
-    * `[1-65535]` - set port number
-    * `bind=[hostname|ip]` - set bind hostname/ip
-    * `reuseaddr` - allows other sockets to bind to an address
-    * `fork` - keeps the parent process attempting to produce more connections
-    * `su=nobody` - set user
-    * `range=[ip-range]` - ip range
-  * `UNIX-CLIENT:<params>` - communicates with the specified peer socket
-    * `filename` - define socket
+  * `TCP-LISTEN:<params>` - 특정 파라미터로 tcp 대기 설정
+    * `[1-65535]` - 포트 번호 지정
+    * `bind=[hostname|ip]` - 바인드할 호스트 이름/ip 지정
+    * `reuseaddr` - 다른 소켓도 같은 주소에 바인드할 수 있게 함
+    * `fork` - 부모 프로세스가 계속 새 연결을 받게 함
+    * `su=nobody` - 사용자 지정
+    * `range=[ip-range]` - ip 범위
+  * `UNIX-CLIENT:<params>` - 지정한 상대 소켓과 통신
+    * `filename` - 소켓 지정
 
 ___
 
 ##### Tool: [p0f](http://lcamtuf.coredump.cx/p0f3/)
 
-###### Set iface in promiscuous mode and dump traffic to the log file
+###### 인터페이스를 무차별 모드로 두고 트래픽을 로그 파일에 덤프하기
 
 ```bash
 p0f -i enp0s25 -p -d -o /dump/enp0s25.log
 ```
 
-  * `-i` - listen on the specified interface
-  * `-p` - set interface in promiscuous mode
-  * `-d` - fork into background
-  * `-o` - output file
+  * `-i` - 지정한 인터페이스에서 대기
+  * `-p` - 인터페이스를 무차별 모드로 설정
+  * `-d` - 백그라운드로 fork
+  * `-o` - 출력 파일
 
 ___
 
 ##### Tool: [netstat](https://en.wikipedia.org/wiki/Netstat)
 
-###### Graph # of connections for each hosts
+###### 호스트별 연결 수를 그래프로 보기
 
 ```bash
 netstat -an | awk '/ESTABLISHED/ { split($5,ip,":"); if (ip[1] !~ /^$/) print ip[1] }' | \
 sort | uniq -c | awk '{ printf("%s\t%s\t",$2,$1) ; for (i = 0; i < $1; i++) {printf("*")}; print "" }'
 ```
 
-###### Monitor open connections for specific port including listen, count and sort it per IP
+###### 특정 포트의 열린 연결(대기 포함)을 IP별로 세고 정렬해 모니터링하기
 
 ```bash
 watch "netstat -plan | grep :443 | awk {'print \$5'} | cut -d: -f 1 | sort | uniq -c | sort -nk 1"
 ```
 
-###### Grab banners from local IPv4 listening ports
+###### 로컬 IPv4 대기 포트의 배너 잡아내기
 
 ```bash
 netstat -nlt | grep 'tcp ' | grep -Eo "[1-9][0-9]*" | xargs -I {} sh -c "echo "" | nc -v -n -w1 127.0.0.1 {}"
@@ -3878,7 +3878,7 @@ ___
 
 ##### Tool: [rsync](https://en.wikipedia.org/wiki/Rsync)
 
-###### Rsync remote data as root using sudo
+###### sudo로 root 권한을 써서 원격 데이터 rsync하기
 
 ```bash
 rsync --rsync-path 'sudo rsync' username@hostname:/path/to/dir/ /local/
@@ -3888,13 +3888,13 @@ ___
 
 ##### Tool: [host](https://en.wikipedia.org/wiki/Host_(Unix))
 
-###### Resolves the domain name (using external dns server)
+###### 도메인 이름 해석하기 (외부 dns 서버 사용)
 
 ```bash
 host google.com 9.9.9.9
 ```
 
-###### Checks the domain administrator (SOA record)
+###### 도메인 관리자 확인하기 (SOA 레코드)
 
 ```bash
 host -t soa google.com 9.9.9.9
@@ -3904,31 +3904,31 @@ ___
 
 ##### Tool: [dig](https://en.wikipedia.org/wiki/Dig_(command))
 
-###### Resolves the domain name (short output)
+###### 도메인 이름 해석하기 (짧은 출력)
 
 ```bash
 dig google.com +short
 ```
 
-###### Lookup NS record for specific domain
+###### 특정 도메인의 NS 레코드 조회하기
 
 ```bash
 dig @9.9.9.9 google.com NS
 ```
 
-###### Query only answer section
+###### 응답 섹션만 조회하기
 
 ```bash
 dig google.com +nocomments +noquestion +noauthority +noadditional +nostats
 ```
 
-###### Query ALL DNS Records
+###### 모든 DNS 레코드 조회하기
 
 ```bash
 dig google.com ANY +noall +answer
 ```
 
-###### DNS Reverse Look-up
+###### DNS 역방향 조회하기
 
 ```bash
 dig -x 172.217.16.14 +short
@@ -3938,19 +3938,19 @@ ___
 
 ##### Tool: [certbot](https://certbot.eff.org/)
 
-###### Generate multidomain certificate
+###### 멀티 도메인 인증서 만들기
 
 ```bash
 certbot certonly -d example.com -d www.example.com
 ```
 
-###### Generate wildcard certificate
+###### 와일드카드 인증서 만들기
 
 ```bash
 certbot certonly --manual --preferred-challenges=dns -d example.com -d *.example.com
 ```
 
-###### Generate certificate with 4096 bit private key
+###### 4096비트 개인 키로 인증서 만들기
 
 ```bash
 certbot certonly -d example.com -d www.example.com --rsa-key-size 4096
@@ -3960,7 +3960,7 @@ ___
 
 ##### Tool: [network-other](https://github.com/trimstray/the-book-of-secret-knowledge#tool-network-other)
 
-###### Get all subnets for specific AS (Autonomous system)
+###### 특정 AS(자율 시스템)의 서브넷 모두 얻기
 
 ```bash
 AS="AS32934"
@@ -3975,7 +3975,7 @@ sed 's/$/;/' | \
 sed 's/allow  */subnet -> /g'
 ```
 
-###### Resolves domain name from dns.google.com with curl and jq
+###### curl과 jq로 dns.google.com에서 도메인 이름 해석하기
 
 ```bash
 _dname="google.com" ; curl -s "https://dns.google.com/resolve?name=${_dname}&type=A" | jq .

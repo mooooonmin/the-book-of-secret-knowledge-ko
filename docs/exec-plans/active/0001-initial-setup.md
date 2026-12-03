@@ -12,9 +12,9 @@
 
 이어서 할 일을 여기에 갱신하고, 이전 검사 결과는 [검증](#검증)에서 확인합니다.
 
-- 마지막 커밋: `translate/one-liners-system` 브랜치의 `docs(ko): 셸 원라이너 1부 번역` (PR로 병합)
-- 진행 중: 3단계 장별 번역 (목록 장 12개 완료, 셸 원라이너 151/262)
-- 다음 할 일: 셸 원라이너 2부(curl~network-other)와 3부(git~perl), 셸 트릭, 셸 함수 번역. 남은 양은 `check_translation.py --progress`로 확인
+- 마지막 커밋: `translate/one-liners-network` 브랜치의 `docs(ko): 셸 원라이너 2부 번역` (PR로 병합)
+- 진행 중: 3단계 장별 번역 (목록 장 12개 완료, 셸 원라이너 215/262)
+- 다음 할 일: 셸 원라이너 3부(git~perl), 셸 트릭, 셸 함수 번역. 남은 양은 `check_translation.py --progress`로 확인
 - 막힌 것: 없음
 
 ## 범위
