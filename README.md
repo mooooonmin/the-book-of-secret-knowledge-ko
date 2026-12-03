@@ -1487,73 +1487,73 @@ AWS 배포 도구.<br>
 
 #### 매일 보는 지식과 뉴스 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### :black_small_square: RSS Readers
+##### :black_small_square: RSS 리더
 
 <p>
-&nbsp;&nbsp; <a href="https://feedly.com/"><b>Feedly</b></a> - organize, read and share what matters to you.<br>
-&nbsp;&nbsp; <a href="https://www.inoreader.com/"><b>Inoreader</b></a> - similar to feedly with a support for filtering what you fetch from rss.<br>
+&nbsp;&nbsp; <a href="https://feedly.com/"><b>Feedly</b></a> - 중요한 글을 정리하고 읽고 공유하기.<br>
+&nbsp;&nbsp; <a href="https://www.inoreader.com/"><b>Inoreader</b></a> - Feedly와 비슷하며, RSS에서 가져올 글을 거르는 기능을 지원.<br>
 </p>
 
-##### :black_small_square: IRC Channels
+##### :black_small_square: IRC 채널
 
 <p>
-&nbsp;&nbsp; <a href="https://wiki.hackerspaces.org/IRC_Channel"><b>#hackerspaces</b></a> - hackerspace IRC channels.<br>
+&nbsp;&nbsp; <a href="https://wiki.hackerspaces.org/IRC_Channel"><b>#hackerspaces</b></a> - 해커스페이스 IRC 채널.<br>
 </p>
 
-##### :black_small_square: Security
+##### :black_small_square: 보안
 
 <p>
-&nbsp;&nbsp; <a href="https://thehackernews.com/"><b>The Hacker News</b></a> - leading news source dedicated to promoting awareness for security experts and hackers.<br>
-&nbsp;&nbsp; <a href="https://latesthackingnews.com/"><b>Latest Hacking News</b></a> - provides the latest hacking news, exploits and vulnerabilities for ethical hackers.<br>
-&nbsp;&nbsp; <a href="https://securitynewsletter.co/"><b>Security Newsletter</b></a> - security news as a weekly digest (email notifications).<br>
-&nbsp;&nbsp; <a href="https://security.googleblog.com/"><b>Google Online Security Blog</b></a> - the latest news and insights from Google on security and safety on the Internet.<br>
-&nbsp;&nbsp; <a href="https://blog.qualys.com/"><b>Qualys Blog</b></a> - expert network security guidance and news.<br>
-&nbsp;&nbsp; <a href="https://www.darkreading.com/"><b>DARKReading</b></a> - connecting the Information Security Community.<br>
-&nbsp;&nbsp; <a href="https://www.darknet.org.uk/"><b>Darknet</b></a> - latest hacking tools, hacker news, cybersecurity best practices, ethical hacking & pen-testing.<br>
-&nbsp;&nbsp; <a href="https://twitter.com/disclosedh1"><b>publiclyDisclosed</b></a> - public disclosure watcher who keeps you up to date about the recently disclosed bugs.<br>
-&nbsp;&nbsp; <a href="https://www.reddit.com/r/hacking/"><b>Reddit - Hacking</b></a> - a subreddit dedicated to hacking and hackers.<br>
-&nbsp;&nbsp; <a href="https://packetstormsecurity.com/"><b>Packet Storm</b></a> - information security services, news, files, tools, exploits, advisories and whitepapers.<br>
-&nbsp;&nbsp; <a href="https://sekurak.pl/"><b>Sekurak</b></a> - about security, penetration tests, vulnerabilities and many others (PL/EN).<br>
-&nbsp;&nbsp; <a href="https://nfsec.pl/"><b>nf.sec</b></a> - basic aspects and mechanisms of Linux operating system security (PL).<br>
+&nbsp;&nbsp; <a href="https://thehackernews.com/"><b>The Hacker News</b></a> - 보안 전문가와 해커의 인식을 높이는 데 힘쓰는 대표 뉴스 매체.<br>
+&nbsp;&nbsp; <a href="https://latesthackingnews.com/"><b>Latest Hacking News</b></a> - 윤리적 해커를 위한 최신 해킹 뉴스, 익스플로잇, 취약점.<br>
+&nbsp;&nbsp; <a href="https://securitynewsletter.co/"><b>Security Newsletter</b></a> - 주간 요약으로 받아 보는 보안 뉴스(이메일 알림).<br>
+&nbsp;&nbsp; <a href="https://security.googleblog.com/"><b>Google Online Security Blog</b></a> - 인터넷 보안과 안전에 관한 Google의 최신 소식과 통찰.<br>
+&nbsp;&nbsp; <a href="https://blog.qualys.com/"><b>Qualys Blog</b></a> - 전문가의 네트워크 보안 지침과 뉴스.<br>
+&nbsp;&nbsp; <a href="https://www.darkreading.com/"><b>DARKReading</b></a> - 정보 보안 커뮤니티를 잇는 매체.<br>
+&nbsp;&nbsp; <a href="https://www.darknet.org.uk/"><b>Darknet</b></a> - 최신 해킹 도구, 해커 뉴스, 사이버 보안 모범 사례, 윤리적 해킹과 침투 테스트.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/disclosedh1"><b>publiclyDisclosed</b></a> - 최근 공개된 버그 소식을 전하는 공개 취약점 공시 감시자.<br>
+&nbsp;&nbsp; <a href="https://www.reddit.com/r/hacking/"><b>Reddit - Hacking</b></a> - 해킹과 해커를 다루는 서브레딧.<br>
+&nbsp;&nbsp; <a href="https://packetstormsecurity.com/"><b>Packet Storm</b></a> - 정보 보안 서비스, 뉴스, 파일, 도구, 익스플로잇, 권고문, 백서.<br>
+&nbsp;&nbsp; <a href="https://sekurak.pl/"><b>Sekurak</b></a> - 보안, 침투 테스트, 취약점 등에 관한 사이트(폴란드어/영어).<br>
+&nbsp;&nbsp; <a href="https://nfsec.pl/"><b>nf.sec</b></a> - Linux 운영체제 보안의 기본 측면과 메커니즘(폴란드어).<br>
 </p>
 
-##### :black_small_square: Other/All-in-one
+##### :black_small_square: 기타/올인원
 
 <p>
-&nbsp;&nbsp; <a href="https://changelog.com/"><b>Changelog</b></a> - is a community of hackers; news & podcasts for developers and hackers.<br>
+&nbsp;&nbsp; <a href="https://changelog.com/"><b>Changelog</b></a> - 해커 커뮤니티. 개발자와 해커를 위한 뉴스와 팟캐스트.<br>
 </p>
 
 #### 그 밖의 치트시트 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-###### Build your own DNS Servers
+###### DNS 서버 직접 구축하기
 
 <p>
-&nbsp;&nbsp; <a href="https://calomel.org/unbound_dns.html"><b>Unbound DNS Tutorial</b></a> - a validating, recursive, and caching DNS server.<br>
-&nbsp;&nbsp; <a href="https://www.ctrl.blog/entry/knot-dns-resolver-tutorial.html"><b>Knot Resolver on Fedora</b></a> - how to get faster and more secure DNS resolution with Knot Resolver on Fedora.<br>
-&nbsp;&nbsp; <a href="https://www.aaflalo.me/2018/10/tutorial-setup-dns-over-https-server/"><b>DNS-over-HTTPS</b></a> - tutorial to setup your own DNS-over-HTTPS (DoH) server.<br>
-&nbsp;&nbsp; <a href="https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/"><b>dns-over-https</b></a> - a cartoon intro to DNS over HTTPS.<br>
-&nbsp;&nbsp; <a href="https://www.aaflalo.me/2019/03/dns-over-tls/"><b>DNS-over-TLS</b></a> - following to your DoH server, setup your DNS-over-TLS (DoT) server.<br>
-&nbsp;&nbsp; <a href="https://zwischenzugs.com/2018/01/26/how-and-why-i-run-my-own-dns-servers/"><b>DNS Servers</b></a> - how (and why) i run my own DNS Servers.<br>
+&nbsp;&nbsp; <a href="https://calomel.org/unbound_dns.html"><b>Unbound DNS Tutorial</b></a> - 검증·재귀·캐싱 DNS 서버.<br>
+&nbsp;&nbsp; <a href="https://www.ctrl.blog/entry/knot-dns-resolver-tutorial.html"><b>Knot Resolver on Fedora</b></a> - Fedora에서 Knot Resolver로 더 빠르고 안전하게 DNS를 해석하는 방법.<br>
+&nbsp;&nbsp; <a href="https://www.aaflalo.me/2018/10/tutorial-setup-dns-over-https-server/"><b>DNS-over-HTTPS</b></a> - 나만의 DNS-over-HTTPS(DoH) 서버를 구축하는 튜토리얼.<br>
+&nbsp;&nbsp; <a href="https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/"><b>dns-over-https</b></a> - 만화로 보는 DNS over HTTPS 입문.<br>
+&nbsp;&nbsp; <a href="https://www.aaflalo.me/2019/03/dns-over-tls/"><b>DNS-over-TLS</b></a> - DoH 서버에 이어 DNS-over-TLS(DoT) 서버 구축하기.<br>
+&nbsp;&nbsp; <a href="https://zwischenzugs.com/2018/01/26/how-and-why-i-run-my-own-dns-servers/"><b>DNS Servers</b></a> - 내가 DNS 서버를 직접 운영하는 방법(과 이유).<br>
 </p>
 
-###### Build your own Certificate Authority
+###### 인증 기관(CA) 직접 구축하기
 
 <p>
-&nbsp;&nbsp; <a href="https://jamielinux.com/docs/openssl-certificate-authority/"><b>OpenSSL Certificate Authority</b></a> - build your own certificate authority (CA) using the OpenSSL tools.<br>
-&nbsp;&nbsp; <a href="https://github.com/smallstep/certificates"><b>step-ca Certificate Authority</b></a> - build your own certificate authority (CA) using open source step-ca.<br>
+&nbsp;&nbsp; <a href="https://jamielinux.com/docs/openssl-certificate-authority/"><b>OpenSSL Certificate Authority</b></a> - OpenSSL 도구로 나만의 인증 기관(CA) 구축하기.<br>
+&nbsp;&nbsp; <a href="https://github.com/smallstep/certificates"><b>step-ca Certificate Authority</b></a> - 오픈소스 step-ca로 나만의 인증 기관(CA) 구축하기.<br>
 </p>
 
-###### Build your own System/Virtual Machine
+###### 시스템/가상 머신 직접 만들기
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/cfenollosa/os-tutorial"><b>os-tutorial</b></a> - how to create an OS from scratch.<br>
-&nbsp;&nbsp; <a href="https://justinmeiners.github.io/lc3-vm/"><b>Write your Own Virtual Machine</b></a> - how to write your own virtual machine (VM).<br>
-&nbsp;&nbsp; <a href="https://github.com/cirosantilli/x86-bare-metal-examples"><b>x86 Bare Metal Examples</b></a> - dozens of minimal operating systems to learn x86 system programming.<br>
-&nbsp;&nbsp; <a href="https://github.com/djhworld/simple-computer"><b>simple-computer</b></a> - the scott CPU from "But How Do It Know?" by J. Clark Scott.<br>
-&nbsp;&nbsp; <a href="https://littleosbook.github.io/"><b>littleosbook</b></a> - the little book about OS development.<br>
+&nbsp;&nbsp; <a href="https://github.com/cfenollosa/os-tutorial"><b>os-tutorial</b></a> - 운영체제를 처음부터 만드는 방법.<br>
+&nbsp;&nbsp; <a href="https://justinmeiners.github.io/lc3-vm/"><b>Write your Own Virtual Machine</b></a> - 나만의 가상 머신(VM)을 만드는 방법.<br>
+&nbsp;&nbsp; <a href="https://github.com/cirosantilli/x86-bare-metal-examples"><b>x86 Bare Metal Examples</b></a> - x86 시스템 프로그래밍을 배우는 최소 운영체제 수십 개.<br>
+&nbsp;&nbsp; <a href="https://github.com/djhworld/simple-computer"><b>simple-computer</b></a> - J. Clark Scott의 "But How Do It Know?"에 나오는 scott CPU.<br>
+&nbsp;&nbsp; <a href="https://littleosbook.github.io/"><b>littleosbook</b></a> - 운영체제 개발에 관한 작은 책.<br>
 </p>
 
-###### DNS Servers list (privacy)
+###### DNS 서버 목록 (프라이버시)
 
 | <b><u>IP</u></b> | <b><u>URL</u></b> |
 | :---         | :---         |
@@ -1564,68 +1564,68 @@ AWS 배포 도구.<br>
 | **`1.1.1.1`** | [cloudflare.com](https://1.1.1.1/) |
 | **`94.130.110.185`** | [dnsprivacy.at](https://dnsprivacy.at/) |
 
-###### TOP Browser extensions
+###### 추천 브라우저 확장
 
-| <b><u>Extension name</u></b> | <b><u>Description</u></b> |
+| <b><u>확장 이름</u></b> | <b><u>설명</u></b> |
 | :---         | :---         |
-| **`IPvFoo`** | Display the server IP address and HTTPS information across all page elements. |
-| **`FoxyProxy`** | Simplifies configuring browsers to access proxy-servers. |
-| **`HTTPS Everywhere`** | Automatically use HTTPS security on many sites. |
-| **`uMatrix`** | Point & click to forbid/allow any class of requests made by your browser. |
-| **`uBlock Origin`** | An efficient blocker: easy on memory and CPU footprint. |
-| **`Session Buddy`** | Manage browser tabs and bookmarks with ease. |
-| **`SuperSorter`** | Sort bookmarks recursively, delete duplicates, merge folders, and more. |
-| **`Clear Cache`** | Clear your cache and browsing data. |
-| **`d3coder`** | Encoding/Decoding plugin for various types of encoding. |
-| **`Web Developer`** | Adds a toolbar button with various web developer tools. |
-| **`ThreatPinch Lookup`** | Add threat intelligence hover tool tips. |
+| **`IPvFoo`** | 페이지의 모든 요소에 대해 서버 IP 주소와 HTTPS 정보를 보여 줍니다. |
+| **`FoxyProxy`** | 브라우저가 프록시 서버를 쓰도록 설정하는 일을 간단하게 해 줍니다. |
+| **`HTTPS Everywhere`** | 많은 사이트에서 HTTPS 보안을 자동으로 사용합니다. |
+| **`uMatrix`** | 브라우저가 보내는 모든 종류의 요청을 클릭으로 막거나 허용합니다. |
+| **`uBlock Origin`** | 메모리와 CPU를 적게 쓰는 효율적인 차단기입니다. |
+| **`Session Buddy`** | 브라우저 탭과 북마크를 쉽게 관리합니다. |
+| **`SuperSorter`** | 북마크를 재귀적으로 정렬하고, 중복을 지우고, 폴더를 합치는 등의 일을 합니다. |
+| **`Clear Cache`** | 캐시와 방문 기록 데이터를 지웁니다. |
+| **`d3coder`** | 여러 종류의 인코딩을 위한 인코딩/디코딩 플러그인입니다. |
+| **`Web Developer`** | 여러 웹 개발자 도구를 담은 툴바 버튼을 추가합니다. |
+| **`ThreatPinch Lookup`** | 마우스를 올리면 위협 인텔리전스 툴팁을 보여 줍니다. |
 
-###### TOP Burp extensions
+###### 추천 Burp 확장
 
-| <b><u>Extension name</u></b> | <b><u>Description</u></b> |
+| <b><u>확장 이름</u></b> | <b><u>설명</u></b> |
 | :---         | :---         |
-| **`Active Scan++`** | Extends Burp's active and passive scanning capabilities. |
-| **`Autorize`** | Automatically detects authorization enforcement. |
-| **`AuthMatrix`** | A simple matrix grid to define the desired levels of access privilege. |
-| **`Logger++`** | Logs requests and responses for all Burp tools in a sortable table. |
-| **`Bypass WAF`** | Adds headers useful for bypassing some WAF devices. |
-| **`JSON Beautifier`** | Beautifies JSON content in the HTTP message viewer. |
-| **`JSON Web Tokens`** | Enables Burp to decode and manipulate JSON web tokens. |
-| **`CSP Auditor`** | Displays CSP headers for responses, and passively reports CSP weaknesses. |
-| **`CSP-Bypass`** | Passively scans for CSP headers that contain known bypasses. |
-| **`Hackvertor`** | Converts data using a tag-based configuration to apply various encoding. |
-| **`HTML5 Auditor`** | Scans for usage of risky HTML5 features. |
-| **`Software Vulnerability Scanner`** | Vulnerability scanner based on vulners.com audit API. |
-| **`Turbo Intruder`** | Is a powerful bruteforcing tool. |
-| **`Upload Scanner`** | Upload a number of different file types, laced with different forms of payload. |
+| **`Active Scan++`** | Burp의 능동·수동 스캔 기능을 확장합니다. |
+| **`Autorize`** | 권한 검사가 제대로 적용되는지 자동으로 찾아냅니다. |
+| **`AuthMatrix`** | 원하는 접근 권한 수준을 정의하는 간단한 행렬 표입니다. |
+| **`Logger++`** | 모든 Burp 도구의 요청과 응답을 정렬 가능한 표에 기록합니다. |
+| **`Bypass WAF`** | 일부 WAF 장비 우회에 유용한 헤더를 추가합니다. |
+| **`JSON Beautifier`** | HTTP 메시지 뷰어의 JSON 내용을 보기 좋게 정리합니다. |
+| **`JSON Web Tokens`** | Burp에서 JSON 웹 토큰을 디코딩하고 조작할 수 있게 합니다. |
+| **`CSP Auditor`** | 응답의 CSP 헤더를 보여 주고 CSP 약점을 수동으로 보고합니다. |
+| **`CSP-Bypass`** | 알려진 우회 방법이 있는 CSP 헤더를 수동으로 찾습니다. |
+| **`Hackvertor`** | 태그 기반 설정으로 여러 인코딩을 적용해 데이터를 변환합니다. |
+| **`HTML5 Auditor`** | 위험한 HTML5 기능을 쓰는지 스캔합니다. |
+| **`Software Vulnerability Scanner`** | vulners.com 감사 API 기반 취약점 스캐너입니다. |
+| **`Turbo Intruder`** | 강력한 무차별 대입 도구입니다. |
+| **`Upload Scanner`** | 여러 형태의 페이로드를 심은 다양한 파일 형식을 업로드합니다. |
 
-###### Hack Mozilla Firefox address bar
+###### Mozilla Firefox 주소 표시줄 활용하기
 
-In Firefox's address bar, you can limit results by typing special characters before or after your term:
+Firefox 주소 표시줄에서 검색어 앞이나 뒤에 특수 문자를 입력하면 결과를 좁힐 수 있습니다:
 
-- `^` - for matches in your browsing history
-- `*` - for matches in your bookmarks.
-- `%` - for matches in your currently open tabs.
-- `#` - for matches in page titles.
-- `@` - for matches in web addresses.
+- `^` - 방문 기록에서 찾기
+- `*` - 북마크에서 찾기
+- `%` - 지금 열린 탭에서 찾기
+- `#` - 페이지 제목에서 찾기
+- `@` - 웹 주소에서 찾기
 
-###### Chrome hidden commands
+###### Chrome 숨은 명령 쓰기
 
-- `chrome://chrome-urls` - list of all commands
-- `chrome://flags` - enable experiments and development features
-- `chrome://interstitials` - errors and warnings
-- `chrome://net-internals` - network internals (events, dns, cache)
-- `chrome://network-errors` - network errors
-- `chrome://net-export` - start logging future network activity to a file
-- `chrome://safe-browsing` - safe browsing options
-- `chrome://user-actions` - record all user actions
-- `chrome://restart` - restart chrome
+- `chrome://chrome-urls` - 모든 명령 목록
+- `chrome://flags` - 실험·개발 기능 켜기
+- `chrome://interstitials` - 오류와 경고
+- `chrome://net-internals` - 네트워크 내부 정보(이벤트, dns, 캐시)
+- `chrome://network-errors` - 네트워크 오류
+- `chrome://net-export` - 앞으로의 네트워크 활동을 파일에 기록하기 시작
+- `chrome://safe-browsing` - 세이프 브라우징 옵션
+- `chrome://user-actions` - 모든 사용자 동작 기록
+- `chrome://restart` - chrome 다시 시작
 - `chrome://dino` - ERR_INTERNET_DISCONNECTED...
-- `cache:<website-address>` - view the cached version of the web page
+- `cache:<website-address>` - 웹 페이지의 캐시된 버전 보기
 
-###### Bypass WAFs by Shortening IP Address (by [0xInfection](https://twitter.com/0xInfection))
+###### IP 주소를 줄여 WAF 우회하기 (작성: [0xInfection](https://twitter.com/0xInfection))
 
-IP addresses can be shortened by dropping the zeroes:
+IP 주소는 0을 빼서 줄여 쓸 수 있습니다:
 
 ```
 http://1.0.0.1 → http://1.1
@@ -1637,33 +1637,33 @@ http://192.168.257 → 192.168.1.1
 http://192.168.516 → 192.168.2.4
 ```
 
-  > This bypasses WAF filters for SSRF, open-redirect, etc where any IP as input gets blacklisted.
+  > 입력으로 들어온 IP를 블랙리스트로 막는 SSRF, 오픈 리디렉트 등의 WAF 필터를 이렇게 우회할 수 있습니다.
 
-For more information please see [How to Obscure Any URL](http://www.pc-help.org/obscure.htm) and [Magic IP Address Shortcuts](https://stuff-things.net/2014/09/25/magic-ip-address-shortcuts/).
+자세한 내용은 [How to Obscure Any URL](http://www.pc-help.org/obscure.htm)과 [Magic IP Address Shortcuts](https://stuff-things.net/2014/09/25/magic-ip-address-shortcuts/)를 참고하세요.
 
-###### Hashing, encryption and encoding (by [Michal Špaček](https://twitter.com/spazef0rze))
+###### 해싱, 암호화, 인코딩 (작성: [Michal Špaček](https://twitter.com/spazef0rze))
 
-_Hashing_
+_해싱_
 
-plaintext :arrow_right: hash<br>
-hash :no_entry: plaintext
+평문 :arrow_right: 해시<br>
+해시 :no_entry: 평문
 
-_Symmetric encryption_
+_대칭 암호화_
 
-plaintext :arrow_right: :key: :arrow_right: ciphertext<br>
-plaintext :arrow_left: :key: :arrow_left: ciphertext<br>
-(:key: shared key)
+평문 :arrow_right: :key: :arrow_right: 암호문<br>
+평문 :arrow_left: :key: :arrow_left: 암호문<br>
+(:key: 공유 키)
 
-_Asymmetric encryption_
+_비대칭 암호화_
 
-plaintext :arrow_right: :key: :arrow_right: ciphertext<br>
-plaintext :arrow_left: :part_alternation_mark: :arrow_left: ciphertext<br>
-(:key: public key, :part_alternation_mark: private key)<br>
+평문 :arrow_right: :key: :arrow_right: 암호문<br>
+평문 :arrow_left: :part_alternation_mark: :arrow_left: 암호문<br>
+(:key: 공개 키, :part_alternation_mark: 개인 키)<br>
 
-_Encoding_
+_인코딩_
 
-text :arrow_right: encoded<br>
-text :arrow_left: encoded
+텍스트 :arrow_right: 인코딩된 값<br>
+텍스트 :arrow_left: 인코딩된 값
 
 #### 셸 원라이너 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
