@@ -3983,7 +3983,7 @@ _dname="google.com" ; curl -s "https://dns.google.com/resolve?name=${_dname}&typ
 
 ##### Tool: [git](https://git-scm.com/)
 
-###### Log alias for a decent view of your repo
+###### 저장소를 보기 좋게 보여 주는 로그 별칭 만들기
 
 ```bash
 # 1)
@@ -3999,7 +3999,7 @@ ___
 
 ##### Tool: [python](https://www.python.org/)
 
-###### Static HTTP web server
+###### 정적 HTTP 웹 서버 띄우기
 
 ```bash
 # Python 3.x
@@ -4009,7 +4009,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 python -m SimpleHTTPServer 8000
 ```
 
-###### Static HTTP web server with SSL support
+###### SSL을 지원하는 정적 HTTP 웹 서버 띄우기
 
 ```bash
 # Python 3.x
@@ -4038,13 +4038,13 @@ httpd.socket = ssl.wrap_socket (httpd.socket,
 httpd.serve_forever()
 ```
 
-###### Encode base64
+###### base64로 인코딩하기
 
 ```bash
 python -m base64 -e <<< "sample string"
 ```
 
-###### Decode base64
+###### base64 디코딩하기
 
 ```bash
 python -m base64 -d <<< "dGhpcyBpcyBlbmNvZGVkCg=="
@@ -4052,135 +4052,135 @@ python -m base64 -d <<< "dGhpcyBpcyBlbmNvZGVkCg=="
 
 ##### Tool: [awk](http://www.grymoire.com/Unix/Awk.html)
 
-###### Search for matching lines
+###### 일치하는 줄 찾기
 
 ```bash
 # egrep foo
 awk '/foo/' filename
 ```
 
-###### Search non matching lines
+###### 일치하지 않는 줄 찾기
 
 ```bash
 # egrep -v foo
 awk '!/foo/' filename
 ```
 
-###### Print matching lines with numbers
+###### 일치하는 줄을 번호와 함께 출력하기
 
 ```bash
 # egrep -n foo
 awk '/foo/{print FNR,$0}' filename
 ```
 
-###### Print the last column
+###### 마지막 열 출력하기
 
 ```bash
 awk '{print $NF}' filename
 ```
 
-###### Find all the lines longer than 80 characters
+###### 80자보다 긴 줄 모두 찾기
 
 ```bash
 awk 'length($0)>80{print FNR,$0}' filename
 ```
 
-###### Print only lines of less than 80 characters
+###### 80자보다 짧은 줄만 출력하기
 
 ```bash
 awk 'length < 80' filename
 ```
 
-###### Print double new lines a file
+###### 파일의 줄 사이에 빈 줄을 넣어 출력하기
 
 ```bash
 awk '1; { print "" }' filename
 ```
 
-###### Print line numbers
+###### 줄 번호 출력하기
 
 ```bash
 awk '{ print FNR "\t" $0 }' filename
-awk '{ printf("%5d : %s\n", NR, $0) }' filename   # in a fancy manner
+awk '{ printf("%5d : %s\n", NR, $0) }' filename   # 보기 좋게
 ```
 
-###### Print line numbers for only non-blank lines
+###### 빈 줄이 아닌 줄에만 줄 번호 출력하기
 
 ```bash
 awk 'NF { $0=++a " :" $0 }; { print }' filename
 ```
 
-###### Print the line and the next two (i=5) lines after the line matching regexp
+###### 정규식과 일치하는 줄과 그다음 두 줄(i=5) 출력하기
 
 ```bash
 awk '/foo/{i=5+1;}{if(i){i--; print;}}' filename
 ```
 
-###### Print the lines starting at the line matching 'server {' until the line matching '}'
+###### 'server {'와 일치하는 줄부터 '}'와 일치하는 줄까지 출력하기
 
 ```bash
 awk '/server {/,/}/' filename
 ```
 
-###### Print multiple columns with separators
+###### 구분자를 넣어 여러 열 출력하기
 
 ```bash
 awk -F' ' '{print "ip:\t" $2 "\n port:\t" $3' filename
 ```
 
-###### Remove empty lines
+###### 빈 줄 지우기
 
 ```bash
 awk 'NF > 0' filename
 
-# alternative:
+# 대안:
 awk NF filename
 ```
 
-###### Delete trailing white space (spaces, tabs)
+###### 줄 끝 공백(스페이스, 탭) 지우기
 
 ```bash
 awk '{sub(/[ \t]*$/, "");print}' filename
 ```
 
-###### Delete leading white space
+###### 줄 앞 공백 지우기
 
 ```bash
 awk '{sub(/^[ \t]+/, ""); print}' filename
 ```
 
-###### Remove duplicate consecutive lines
+###### 연속으로 중복된 줄 지우기
 
 ```bash
 # uniq
 awk 'a !~ $0{print}; {a=$0}' filename
 ```
 
-###### Remove duplicate entries in a file without sorting
+###### 정렬하지 않고 파일의 중복 항목 지우기
 
 ```bash
 awk '!x[$0]++' filename
 ```
 
-###### Exclude multiple columns
+###### 여러 열 빼고 출력하기
 
 ```bash
 awk '{$1=$3=""}1' filename
 ```
 
-###### Substitute foo for bar on lines matching regexp
+###### 정규식과 일치하는 줄에서 foo를 bar로 바꾸기
 
 ```bash
 awk '/regexp/{gsub(/foo/, "bar")};{print}' filename
 ```
 
-###### Add some characters at the beginning of matching lines
+###### 일치하는 줄 앞에 글자 붙이기
 
 ```bash
 awk '/regexp/{sub(/^/, "++++"); print;next;}{print}' filename
 ```
 
-###### Get the last hour of Apache logs
+###### Apache 로그에서 최근 한 시간 분량 가져오기
 
 ```bash
 awk '/'$(date -d "1 hours ago" "+%d\\/%b\\/%Y:%H:%M")'/,/'$(date "+%d\\/%b\\/%Y:%H:%M")'/ { print $0 }' \
@@ -4191,50 +4191,50 @@ ___
 
 ##### Tool: [sed](http://www.grymoire.com/Unix/Sed.html)
 
-###### Print a specific line from a file
+###### 파일에서 특정 줄 출력하기
 
 ```bash
 sed -n 10p /path/to/file
 ```
 
-###### Remove a specific line from a file
+###### 파일에서 특정 줄 지우기
 
 ```bash
 sed -i 10d /path/to/file
-# alternative (BSD): sed -i'' 10d /path/to/file
+# 대안 (BSD): sed -i'' 10d /path/to/file
 ```
 
-###### Remove a range of lines from a file
+###### 파일에서 줄 범위 지우기
 
 ```bash
 sed -i <file> -re '<start>,<end>d'
 ```
 
-###### Replace newline(s) with a space
+###### 줄바꿈을 공백으로 바꾸기
 
 ```bash
 sed ':a;N;$!ba;s/\n/ /g' /path/to/file
 
-# cross-platform compatible syntax:
+# 여러 플랫폼에서 쓸 수 있는 문법:
 sed -e ':a' -e 'N' -e '$!ba' -e 's/\n/ /g' /path/to/file
 ```
 
-- `:a` create a label `a`
-- `N` append the next line to the pattern space
-- `$!` if not the last line, ba branch (go to) label `a`
-- `s` substitute, `/\n/` regex for new line, `/ /` by a space, `/g` global match (as many times as it can)
+- `:a` 레이블 `a` 만들기
+- `N` 다음 줄을 패턴 공간에 덧붙이기
+- `$!` 마지막 줄이 아니면 ba로 레이블 `a`로 분기(이동)
+- `s` 치환, `/\n/` 줄바꿈 정규식, `/ /` 공백으로, `/g` 전역 일치(가능한 만큼 여러 번)
 
-Alternatives:
+대안:
 
 ```bash
-# perl version (sed-like speed):
+# perl 버전 (sed와 비슷한 속도):
 perl -p -e 's/\n/ /' /path/to/file
 
-# bash version (slow):
+# bash 버전 (느림):
 while read line ; do printf "%s" "$line " ; done < file
 ```
 
-###### Delete string +N next lines
+###### 문자열과 그다음 N줄 지우기
 
 ```bash
 sed '/start/,+4d' /path/to/file
@@ -4244,7 +4244,7 @@ ___
 
 ##### Tool: [grep](http://www.grymoire.com/Unix/Grep.html)
 
-###### Search for a "pattern" inside all files in the current directory
+###### 현재 디렉터리의 모든 파일에서 "pattern" 찾기
 
 ```bash
 grep -rn "pattern"
@@ -4252,7 +4252,7 @@ grep -RnisI "pattern" *
 fgrep "pattern" * -R
 ```
 
-###### Show only for multiple patterns
+###### 여러 패턴 중 하나와 일치하는 줄만 보기
 
 ```bash
 grep 'INFO*'\''WARN' filename
@@ -4262,25 +4262,25 @@ grep -E '(INFO|WARN)' filename
 egrep "INFO|WARN" filename
 ```
 
-###### Except multiple patterns
+###### 여러 패턴을 빼고 보기
 
 ```bash
 grep -vE '(error|critical|warning)' filename
 ```
 
-###### Show data from file without comments
+###### 파일에서 주석을 빼고 내용 보기
 
 ```bash
 grep -v ^[[:space:]]*# filename
 ```
 
-###### Show data from file without comments and new lines
+###### 파일에서 주석과 빈 줄을 빼고 내용 보기
 
 ```bash
 egrep -v '#|^$' filename
 ```
 
-###### Show strings with a dash/hyphen
+###### 대시/하이픈이 든 문자열 보기
 
 ```bash
 grep -e -- filename
@@ -4288,7 +4288,7 @@ grep -- -- filename
 grep "\-\-" filename
 ```
 
-###### Remove blank lines from a file and save output to new file
+###### 파일에서 빈 줄을 지우고 결과를 새 파일에 저장하기
 
 ```bash
 grep . filename > newfilename
@@ -4296,55 +4296,55 @@ grep . filename > newfilename
 
 ##### Tool: [perl](https://www.perl.org/)
 
-###### Search and replace (in place)
+###### 찾아 바꾸기 (그 자리에서)
 
 ```bash
 perl -i -pe's/SEARCH/REPLACE/' filename
 ```
 
-###### Edit of `*.conf` files changing all foo to bar (and backup original)
+###### `*.conf` 파일의 foo를 모두 bar로 바꾸기 (원본은 백업)
 
 ```bash
 perl -p -i.orig -e 's/\bfoo\b/bar/g' *.conf
 ```
 
-###### Prints the first 20 lines from `*.conf` files
+###### `*.conf` 파일의 처음 20줄 출력하기
 
 ```bash
 perl -pe 'exit if $. > 20' *.conf
 ```
 
-###### Search lines 10 to 20
+###### 10~20번째 줄 찾기
 
 ```bash
 perl -ne 'print if 10 .. 20' filename
 ```
 
-###### Delete first 10 lines (and backup original)
+###### 처음 10줄 지우기 (원본은 백업)
 
 ```bash
 perl -i.orig -ne 'print unless 1 .. 10' filename
 ```
 
-###### Delete all but lines between foo and bar (and backup original)
+###### foo와 bar 사이의 줄만 남기고 모두 지우기 (원본은 백업)
 
 ```bash
 perl -i.orig -ne 'print unless /^foo$/ .. /^bar$/' filename
 ```
 
-###### Reduce multiple blank lines to a single line
+###### 여러 빈 줄을 한 줄로 줄이기
 
 ```bash
 perl -p -i -00pe0 filename
 ```
 
-###### Convert tabs to spaces (1t = 2sp)
+###### 탭을 공백으로 바꾸기 (1t = 2sp)
 
 ```bash
 perl -p -i -e 's/\t/  /g' filename
 ```
 
-###### Read input from a file and report number of lines and characters
+###### 파일에서 입력을 읽어 줄 수와 문자 수 보고하기
 
 ```bash
 perl -lne '$i++; $in += length($_); END { print "$i lines, $in characters"; }' filename
@@ -4352,26 +4352,26 @@ perl -lne '$i++; $in += length($_); END { print "$i lines, $in characters"; }' f
 
 #### 셸 트릭 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-When you get a shell, it is generally not very clean, but after following these steps, you will have a fairly clean and comfortable shell to work with.
+셸을 얻으면 대개 그리 깔끔하지 않지만, 다음 단계를 따르면 꽤 깔끔하고 편한 셸로 작업할 수 있습니다.
 
 1) `script /dev/null -c bash`
-2) Ctrl-Z (to send it to background)
-3) `stty raw -echo; fg` (returns the shell to foreground)
-4) `reset` (to reset terminal)
-5) `xterm` (when asked for terminal type)
+2) Ctrl-Z (백그라운드로 보내기)
+3) `stty raw -echo; fg` (셸을 다시 포그라운드로)
+4) `reset` (터미널 초기화)
+5) `xterm` (터미널 종류를 물으면)
 6) `export TERM=xterm; export SHELL=bash`
 
 #### 셸 함수 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### Table of Contents
+##### 목차
 
-- [Domain resolve](#domain-resolve)
-- [Get ASN](#get-asn)
+- [도메인 해석하기](#도메인-해석하기)
+- [ASN 얻기](#asn-얻기)
 
-###### Domain resolve
+###### 도메인 해석하기
 
 ```bash
-# Dependencies:
+# 의존성:
 #   - curl
 #   - jq
 
@@ -4398,7 +4398,7 @@ function DomainResolve() {
 }
 ```
 
-Example:
+예:
 
 ```bash
 shell> DomainResolve nmap.org
@@ -4408,10 +4408,10 @@ shell> DomainResolve nmap.org
 Unsuccessful domain name resolution.
 ```
 
-###### Get ASN
+###### ASN 얻기
 
 ```bash
-# Dependencies:
+# 의존성:
 #   - curl
 
 function GetASN() {
@@ -4438,7 +4438,7 @@ function GetASN() {
 }
 ```
 
-Example:
+예:
 
 ```bash
 shell> GetASN 1.1.1.1

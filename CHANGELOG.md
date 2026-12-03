@@ -18,6 +18,7 @@
 - README 번역: 매일 보는 지식과 뉴스 장(목록 16개)과 그 밖의 치트시트 장(제목 10개, 목록 13개, 표·본문)
 - README 번역: 셸 원라이너 1부(terminal~system-other 도구의 one-liner 제목 151개, 코드 주석, 옵션 설명)
 - README 번역: 셸 원라이너 2부(curl~network-other 도구의 one-liner 제목 64개, 코드 주석, 옵션 설명)
+- README 번역: 셸 원라이너 3부(git~perl 도구의 one-liner 제목 47개), 셸 트릭, 셸 함수. README 전체 번역 완료
 
 ### 수정
 
