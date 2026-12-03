@@ -1,0 +1,34 @@
+{
+  "requires": "pyproject.toml",
+  "commands": [
+    [
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    [
+      "ruff",
+      "check",
+      "."
+    ]
+  ],
+  "tests": {
+    "full": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests"
+    ],
+    "by_path": {
+      "README.md": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# 변경 이력
+
+이 프로젝트의 주요 변경 사항을 기록합니다. 형식은 [Keep a Changelog](https://keepachangelog.com/ko/1.1.0/)를 따릅니다.
+
+## [Unreleased]
+
+### 추가
+
+- 원본 커밋 `7d37069` 기준 원문(`upstream/README.md`)과 번역 안내 블록을 넣은 README, NOTICE, MIT 라이선스
+- 번역본과 원문의 제목·코드·링크를 대조하고 장별 진행률을 보여 주는 `scripts/check_translation.py`
+- 문체·용어를 정한 TRANSLATION.md

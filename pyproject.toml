@@ -1,0 +1,9 @@
+[project]
+name = "the-book-of-secret-knowledge-ko"
+version = "0.1.0"
+description = "trimstray/the-book-of-secret-knowledge의 한국어 번역판과 번역 구조 검사 도구"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]

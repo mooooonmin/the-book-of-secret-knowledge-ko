@@ -1,0 +1,37 @@
+# .github/workflows/python.yml로 복사합니다.
+# 개발 의존성은 requirements-dev.txt에 ==로 고정해 두면 그대로 설치합니다.
+name: python
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: python-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: 의존성 설치
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements-dev.txt ]; then pip install -r requirements-dev.txt; else pip install ruff pytest; fi
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+      - name: 포맷 검사
+        run: ruff format --check .
+      - name: 린트
+        run: ruff check .
+      - name: 테스트
+        # 프로젝트 테스트(tests/)가 없으면 실패합니다. 전체로 돌리면 scripts/의 검사 도구 테스트만으로 통과해 버립니다.
+        run: python -m pytest tests

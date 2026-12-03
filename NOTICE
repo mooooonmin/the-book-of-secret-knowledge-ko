@@ -1,0 +1,18 @@
+the-book-of-secret-knowledge - 한국어 번역판 (Korean translation)
+
+This repository is an unofficial Korean translation of
+https://github.com/trimstray/the-book-of-secret-knowledge
+(based on upstream commit 7d37069, 2024-11-19), by trimstray and contributors,
+licensed under the MIT License (see LICENSE.md).
+
+Changes made in this translation:
+- Prose, list descriptions, headings and code comments in README.md were translated into Korean.
+  Tool names, commands, code, identifiers and all external links were left unchanged.
+- A translation notice block was added near the top of README.md.
+- The link to .github/CONTRIBUTING.md points to the upstream repository,
+  because that file is not copied here.
+- upstream/README.md keeps the original text at the commit above,
+  and scripts/check_translation.py compares the two.
+
+이 저장소는 원본 저장소를 한국어로 번역한 비공식 번역본입니다.
+원본의 저작권은 원저자(trimstray와 기여자)에게 있으며, MIT 라이선스를 따릅니다.

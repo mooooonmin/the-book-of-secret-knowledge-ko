@@ -1,0 +1,3 @@
+# 이 프로젝트의 공통 규칙·스킬·검사·훅을 반영한 agent-home 시점입니다. agent-home의 scripts/sync_rules.py가 씁니다.
+# 그 뒤 바뀐 내용은 agent-home의 CHANGELOG.md나 `git -C <agent-home> log --oneline <커밋>..main`으로 봅니다.
+commit: f790080 2026-12-03
