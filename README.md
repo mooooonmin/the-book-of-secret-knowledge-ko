@@ -717,308 +717,308 @@ GitHub는 커밋의 [RSS/Atom](https://github.com/trimstray/the-book-of-secret-k
 
 #### 시스템/서비스 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### :black_small_square: Operating Systems
+##### :black_small_square: 운영체제
 
 <p>
-&nbsp;&nbsp; <a href="http://www.slackware.com/"><b>Slackware</b></a> - the most "Unix-like" Linux distribution.<br>
-&nbsp;&nbsp; <a href="https://www.openbsd.org/"><b>OpenBSD</b></a> - multi-platform 4.4BSD-based UNIX-like operating system.<br>
-&nbsp;&nbsp; <a href="https://hardenedbsd.org/"><b>HardenedBSD</b></a> - HardenedBSD aims to implement innovative exploit mitigation and security solutions.<br>
-&nbsp;&nbsp; <a href="https://www.kali.org/"><b>Kali Linux</b></a> - Linux distribution used for Penetration Testing, Ethical Hacking and network security assessments.<br>
-&nbsp;&nbsp; <a href="https://www.parrotsec.org/"><b>Parrot Security OS</b></a> - cyber security GNU/Linux environment.<br>
-&nbsp;&nbsp; <a href="https://www.backbox.org/"><b>Backbox Linux</b></a> - penetration test and security assessment oriented Ubuntu-based Linux distribution.<br>
-&nbsp;&nbsp; <a href="https://blackarch.org/"><b>BlackArch</b></a> - is an Arch Linux-based penetration testing distribution for penetration testers.<br>
-&nbsp;&nbsp; <a href="https://www.pentoo.ch/"><b>Pentoo</b></a> - is a security-focused livecd based on Gentoo.<br>
-&nbsp;&nbsp; <a href="https://securityonion.net/"><b>Security Onion</b></a> - Linux distro for intrusion detection, enterprise security monitoring, and log management.<br>
-&nbsp;&nbsp; <a href="https://tails.boum.org/"><b>Tails</b></a> - is a live system that aims to preserve your privacy and anonymity.<br>
-&nbsp;&nbsp; <a href="https://github.com/vedetta-com/vedetta"><b>vedetta</b></a> - OpenBSD router boilerplate.<br>
-&nbsp;&nbsp; <a href="https://www.qubes-os.org"><b>Qubes OS</b></a> - is a security-oriented OS that uses Xen-based virtualization.<br>
+&nbsp;&nbsp; <a href="http://www.slackware.com/"><b>Slackware</b></a> - 가장 "Unix다운" Linux 배포판.<br>
+&nbsp;&nbsp; <a href="https://www.openbsd.org/"><b>OpenBSD</b></a> - 4.4BSD 기반의 멀티 플랫폼 Unix 계열 운영체제.<br>
+&nbsp;&nbsp; <a href="https://hardenedbsd.org/"><b>HardenedBSD</b></a> - 혁신적인 익스플로잇 완화와 보안 기능 구현을 목표로 하는 HardenedBSD.<br>
+&nbsp;&nbsp; <a href="https://www.kali.org/"><b>Kali Linux</b></a> - 침투 테스트, 윤리적 해킹, 네트워크 보안 평가에 쓰는 Linux 배포판.<br>
+&nbsp;&nbsp; <a href="https://www.parrotsec.org/"><b>Parrot Security OS</b></a> - 사이버 보안용 GNU/Linux 환경.<br>
+&nbsp;&nbsp; <a href="https://www.backbox.org/"><b>Backbox Linux</b></a> - 침투 테스트와 보안 평가에 맞춘 Ubuntu 기반 Linux 배포판.<br>
+&nbsp;&nbsp; <a href="https://blackarch.org/"><b>BlackArch</b></a> - 침투 테스터를 위한 Arch Linux 기반 침투 테스트 배포판.<br>
+&nbsp;&nbsp; <a href="https://www.pentoo.ch/"><b>Pentoo</b></a> - Gentoo 기반의 보안 중심 라이브 CD.<br>
+&nbsp;&nbsp; <a href="https://securityonion.net/"><b>Security Onion</b></a> - 침입 탐지, 기업 보안 모니터링, 로그 관리를 위한 Linux 배포판.<br>
+&nbsp;&nbsp; <a href="https://tails.boum.org/"><b>Tails</b></a> - 프라이버시와 익명성을 지키는 것을 목표로 하는 라이브 시스템.<br>
+&nbsp;&nbsp; <a href="https://github.com/vedetta-com/vedetta"><b>vedetta</b></a> - OpenBSD 라우터 기본 구성.<br>
+&nbsp;&nbsp; <a href="https://www.qubes-os.org"><b>Qubes OS</b></a> - Xen 기반 가상화를 쓰는 보안 중심 운영체제.<br>
 </p>
 
-##### :black_small_square: HTTP(s) Services
+##### :black_small_square: HTTP(s) 서비스
 
 <p>
-&nbsp;&nbsp; <a href="https://varnish-cache.org/"><b>Varnish Cache</b></a> - HTTP accelerator designed for content-heavy dynamic web sites.<br>
-&nbsp;&nbsp; <a href="https://nginx.org/"><b>Nginx</b></a> - open source web and reverse proxy server that is similar to Apache, but very light weight.<br>
-&nbsp;&nbsp; <a href="https://openresty.org/en/"><b>OpenResty</b></a> - is a dynamic web platform based on NGINX and LuaJIT.<br>
-&nbsp;&nbsp; <a href="https://github.com/alibaba/tengine"><b>Tengine</b></a> - a distribution of Nginx with some advanced features.<br>
-&nbsp;&nbsp; <a href="https://caddyserver.com/"><b>Caddy Server</b></a> - is an open source, HTTP/2-enabled web server with HTTPS by default.<br>
-&nbsp;&nbsp; <a href="https://www.haproxy.org/"><b>HAProxy</b></a> - the reliable, high performance TCP/HTTP load balancer.<br>
+&nbsp;&nbsp; <a href="https://varnish-cache.org/"><b>Varnish Cache</b></a> - 콘텐츠가 많은 동적 웹사이트를 위해 설계한 HTTP 가속기.<br>
+&nbsp;&nbsp; <a href="https://nginx.org/"><b>Nginx</b></a> - Apache와 비슷하지만 매우 가벼운 오픈소스 웹·리버스 프록시 서버.<br>
+&nbsp;&nbsp; <a href="https://openresty.org/en/"><b>OpenResty</b></a> - NGINX와 LuaJIT 기반 동적 웹 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://github.com/alibaba/tengine"><b>Tengine</b></a> - 고급 기능을 더한 Nginx 배포판.<br>
+&nbsp;&nbsp; <a href="https://caddyserver.com/"><b>Caddy Server</b></a> - HTTPS를 기본으로 쓰고 HTTP/2를 지원하는 오픈소스 웹 서버.<br>
+&nbsp;&nbsp; <a href="https://www.haproxy.org/"><b>HAProxy</b></a> - 믿을 수 있는 고성능 TCP/HTTP 로드 밸런서.<br>
 </p>
 
-##### :black_small_square: DNS Services
+##### :black_small_square: DNS 서비스
 
 <p>
-&nbsp;&nbsp; <a href="https://nlnetlabs.nl/projects/unbound/about/"><b>Unbound</b></a> - validating, recursive, and caching DNS resolver (with TLS).<br>
-&nbsp;&nbsp; <a href="https://www.knot-resolver.cz/"><b>Knot Resolver</b></a> - caching full resolver implementation, including both a resolver library and a daemon.<br>
-&nbsp;&nbsp; <a href="https://www.powerdns.com/"><b>PowerDNS</b></a> - is an open source authoritative DNS server, written in C++ and licensed under the GPL.<br>
+&nbsp;&nbsp; <a href="https://nlnetlabs.nl/projects/unbound/about/"><b>Unbound</b></a> - 검증·재귀·캐싱 DNS 리졸버(TLS 지원).<br>
+&nbsp;&nbsp; <a href="https://www.knot-resolver.cz/"><b>Knot Resolver</b></a> - 리졸버 라이브러리와 데몬을 모두 갖춘 캐싱 풀 리졸버 구현.<br>
+&nbsp;&nbsp; <a href="https://www.powerdns.com/"><b>PowerDNS</b></a> - C++로 만들고 GPL로 배포하는 오픈소스 권한 DNS 서버.<br>
 </p>
 
-##### :black_small_square: Other Services
+##### :black_small_square: 기타 서비스
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/z3APA3A/3proxy"><b>3proxy</b></a> - tiny free proxy server.<br>
+&nbsp;&nbsp; <a href="https://github.com/z3APA3A/3proxy"><b>3proxy</b></a> - 작은 무료 프록시 서버.<br>
 </p>
 
-##### :black_small_square: Security/hardening
+##### :black_small_square: 보안/하드닝
 
 <p>
-&nbsp;&nbsp; <a href="https://twitter.com/EmeraldOnion"><b>Emerald Onion</b></a> - is a 501(c)(3) nonprofit organization and transit internet service provider (ISP).<br>
-&nbsp;&nbsp; <a href="https://github.com/pi-hole/pi-hole"><b>pi-hole</b></a> - the Pi-hole® is a DNS sinkhole that protects your devices from unwanted content.<br>
-&nbsp;&nbsp; <a href="https://github.com/stamparm/maltrail"><b>maltrail</b></a> - malicious traffic detection system.<br>
-&nbsp;&nbsp; <a href="https://github.com/Netflix/security_monkey"><b>security_monkey</b></a> - monitors AWS, GCP, OpenStack, and GitHub orgs for assets and their changes over time.<br>
-&nbsp;&nbsp; <a href="https://github.com/firecracker-microvm/firecracker"><b>firecracker</b></a> - secure and fast microVMs for serverless computing.<br>
-&nbsp;&nbsp; <a href="https://github.com/StreisandEffect/streisand"><b>streisand</b></a> - sets up a new server running your choice of WireGuard, OpenSSH, OpenVPN, and more.<br>
+&nbsp;&nbsp; <a href="https://twitter.com/EmeraldOnion"><b>Emerald Onion</b></a> - 501(c)(3) 비영리 단체이자 트랜짓 인터넷 서비스 제공자(ISP).<br>
+&nbsp;&nbsp; <a href="https://github.com/pi-hole/pi-hole"><b>pi-hole</b></a> - 원치 않는 콘텐츠로부터 장치를 보호하는 DNS 싱크홀 Pi-hole®.<br>
+&nbsp;&nbsp; <a href="https://github.com/stamparm/maltrail"><b>maltrail</b></a> - 악성 트래픽 탐지 시스템.<br>
+&nbsp;&nbsp; <a href="https://github.com/Netflix/security_monkey"><b>security_monkey</b></a> - AWS, GCP, OpenStack, GitHub 조직의 자산과 그 변화를 시간에 따라 모니터링하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/firecracker-microvm/firecracker"><b>firecracker</b></a> - 서버리스 컴퓨팅을 위한 안전하고 빠른 마이크로 VM.<br>
+&nbsp;&nbsp; <a href="https://github.com/StreisandEffect/streisand"><b>streisand</b></a> - WireGuard, OpenSSH, OpenVPN 등 원하는 서비스를 돌리는 새 서버를 구성해 주는 도구.<br>
 </p>
 
 #### 네트워크 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### :black_small_square: Tools
+##### :black_small_square: 도구
 
 <p>
-&nbsp;&nbsp; <a href="https://www.capanalysis.net/ca/"><b>CapAnalysis</b></a> - web visual tool to analyze large amounts of captured network traffic (PCAP analyzer).<br>
-&nbsp;&nbsp; <a href="https://github.com/digitalocean/netbox"><b>netbox</b></a> - IP address management (IPAM) and data center infrastructure management (DCIM) tool.<br>
+&nbsp;&nbsp; <a href="https://www.capanalysis.net/ca/"><b>CapAnalysis</b></a> - 캡처한 대량의 네트워크 트래픽을 분석하는 웹 시각화 도구(PCAP 분석기).<br>
+&nbsp;&nbsp; <a href="https://github.com/digitalocean/netbox"><b>netbox</b></a> - IP 주소 관리(IPAM)와 데이터 센터 인프라 관리(DCIM) 도구.<br>
 </p>
 
-##### :black_small_square: Labs
+##### :black_small_square: 실습
 
 <p>
-&nbsp;&nbsp; <a href="https://labs.networkreliability.engineering/"><b>NRE Labs</b></a> - learn automation by doing it. Right now, right here, in your browser.<br>
+&nbsp;&nbsp; <a href="https://labs.networkreliability.engineering/"><b>NRE Labs</b></a> - 직접 해 보며 자동화 배우기. 지금 바로, 여기 브라우저에서.<br>
 </p>
 
-##### :black_small_square: Other
+##### :black_small_square: 기타
 
 <p>
-&nbsp;&nbsp; <a href="https://ee.lbl.gov/"><b>LBNL's Network Research Group</b></a> - home page of the Network Research Group (NRG).<br>
+&nbsp;&nbsp; <a href="https://ee.lbl.gov/"><b>LBNL's Network Research Group</b></a> - Network Research Group(NRG) 홈페이지.<br>
 </p>
 
 #### 컨테이너/오케스트레이션 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### :black_small_square: CLI Tools
+##### :black_small_square: CLI 도구
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/google/gvisor"><b>gvisor</b></a> - container runtime sandbox.<br>
-&nbsp;&nbsp; <a href="https://github.com/bcicen/ctop"><b>ctop</b></a> - top-like interface for container metrics.<br>
+&nbsp;&nbsp; <a href="https://github.com/google/gvisor"><b>gvisor</b></a> - 컨테이너 런타임 샌드박스.<br>
+&nbsp;&nbsp; <a href="https://github.com/bcicen/ctop"><b>ctop</b></a> - 컨테이너 지표를 top처럼 보여 주는 인터페이스.<br>
 </p>
 
-##### :black_small_square: Web Tools
+##### :black_small_square: 웹 도구
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/moby/moby"><b>Moby</b></a> - a collaborative project for the container ecosystem to assemble container-based system.<br>
-&nbsp;&nbsp; <a href="https://traefik.io/"><b>Traefik</b></a> - open source reverse proxy/load balancer provides easier integration with Docker and Let's encrypt.<br>
-&nbsp;&nbsp; <a href="https://github.com/Kong/kong"><b>kong</b></a> - The Cloud-Native API Gateway.<br>
-&nbsp;&nbsp; <a href="https://github.com/rancher/rancher"><b>rancher</b></a> - complete container management platform.<br>
-&nbsp;&nbsp; <a href="https://github.com/portainer/portainer"><b>portainer</b></a> - making Docker management easy.<br>
-&nbsp;&nbsp; <a href="https://github.com/jwilder/nginx-proxy"><b>nginx-proxy</b></a> - automated nginx proxy for Docker containers using docker-gen.<br>
-&nbsp;&nbsp; <a href="https://github.com/bunkerity/bunkerized-nginx"><b>bunkerized-nginx</b></a> - nginx docker image "secure by default".<br>
+&nbsp;&nbsp; <a href="https://github.com/moby/moby"><b>Moby</b></a> - 컨테이너 기반 시스템을 조립하기 위한, 컨테이너 생태계의 협업 프로젝트.<br>
+&nbsp;&nbsp; <a href="https://traefik.io/"><b>Traefik</b></a> - Docker, Let's encrypt와 쉽게 연동되는 오픈소스 리버스 프록시/로드 밸런서.<br>
+&nbsp;&nbsp; <a href="https://github.com/Kong/kong"><b>kong</b></a> - 클라우드 네이티브 API 게이트웨이.<br>
+&nbsp;&nbsp; <a href="https://github.com/rancher/rancher"><b>rancher</b></a> - 완전한 컨테이너 관리 플랫폼.<br>
+&nbsp;&nbsp; <a href="https://github.com/portainer/portainer"><b>portainer</b></a> - Docker 관리를 쉽게 해 주는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/jwilder/nginx-proxy"><b>nginx-proxy</b></a> - docker-gen을 쓰는 Docker 컨테이너용 자동 nginx 프록시.<br>
+&nbsp;&nbsp; <a href="https://github.com/bunkerity/bunkerized-nginx"><b>bunkerized-nginx</b></a> - "기본으로 안전한" nginx docker 이미지.<br>
 </p>
 
-##### :black_small_square: Security
+##### :black_small_square: 보안
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/docker/docker-bench-security"><b>docker-bench-security</b></a> - checks for dozens of common best-practices around deploying Docker.<br>
-&nbsp;&nbsp; <a href="https://github.com/aquasecurity/trivy"><b>trivy</b></a> - vulnerability scanner for containers, suitable for CI.<br>
-&nbsp;&nbsp; <a href="https://goharbor.io/"><b>Harbor</b></a> - cloud native registry project that stores, signs, and scans content.<br>
-&nbsp;&nbsp; <a href="https://houdini.secsi.io/"><b>Houdini</b></a> - hundreds of offensive and useful docker images for network intrusion.<br>
+&nbsp;&nbsp; <a href="https://github.com/docker/docker-bench-security"><b>docker-bench-security</b></a> - Docker 배포에 관한 흔한 모범 사례 수십 가지를 점검하는 도구.<br>
+&nbsp;&nbsp; <a href="https://github.com/aquasecurity/trivy"><b>trivy</b></a> - CI에 알맞은 컨테이너 취약점 스캐너.<br>
+&nbsp;&nbsp; <a href="https://goharbor.io/"><b>Harbor</b></a> - 콘텐츠를 저장하고 서명하고 스캔하는 클라우드 네이티브 레지스트리 프로젝트.<br>
+&nbsp;&nbsp; <a href="https://houdini.secsi.io/"><b>Houdini</b></a> - 네트워크 침투에 쓰는 공격용·유용한 docker 이미지 수백 개.<br>
 </p>
 
-##### :black_small_square: Manuals/Tutorials/Best Practices
+##### :black_small_square: 매뉴얼/튜토리얼/모범 사례
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/wsargent/docker-cheat-sheet"><b>docker-cheat-sheet</b></a> - a quick reference cheat sheet on Docker.<br>
-&nbsp;&nbsp; <a href="https://github.com/veggiemonk/awesome-docker"><b>awesome-docker</b></a> - a curated list of Docker resources and projects.<br>
-&nbsp;&nbsp; <a href="https://github.com/yeasy/docker_practice"><b>docker_practice</b></a> - learn and understand Docker technologies, with real DevOps practice!<br>
+&nbsp;&nbsp; <a href="https://github.com/wsargent/docker-cheat-sheet"><b>docker-cheat-sheet</b></a> - Docker 빠른 참조 치트시트.<br>
+&nbsp;&nbsp; <a href="https://github.com/veggiemonk/awesome-docker"><b>awesome-docker</b></a> - 엄선한 Docker 자료와 프로젝트 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/yeasy/docker_practice"><b>docker_practice</b></a> - 실제 DevOps 실습으로 Docker 기술을 배우고 이해하기!<br>
 &nbsp;&nbsp; <a href="https://github.com/docker/labs"><b>labs
-</b></a> - is a collection of tutorials for learning how to use Docker with various tools.<br>
-&nbsp;&nbsp; <a href="https://github.com/jessfraz/dockerfiles"><b>dockerfiles</b></a> - various Dockerfiles I use on the desktop and on servers.<br>
-&nbsp;&nbsp; <a href="https://github.com/kelseyhightower/kubernetes-the-hard-way"><b>kubernetes-the-hard-way</b></a> - bootstrap Kubernetes the hard way on Google Cloud Platform. No scripts.<br>
-&nbsp;&nbsp; <a href="https://github.com/jamesward/kubernetes-the-easy-way"><b>kubernetes-the-easy-way</b></a> - bootstrap Kubernetes the easy way on Google Cloud Platform. No scripts.<br>
-&nbsp;&nbsp; <a href="https://github.com/dennyzhang/cheatsheet-kubernetes-A4"><b>cheatsheet-kubernetes-A4</b></a> - Kubernetes CheatSheets in A4.<br>
-&nbsp;&nbsp; <a href="https://github.com/kabachook/k8s-security"><b>k8s-security</b></a> - kubernetes security notes and best practices.<br>
-&nbsp;&nbsp; <a href="https://learnk8s.io/production-best-practices/"><b>kubernetes-production-best-practices</b></a> - checklists with best-practices for production-ready Kubernetes.<br>
-&nbsp;&nbsp; <a href="https://github.com/freach/kubernetes-security-best-practice"><b>kubernetes-production-best-practices</b></a> - kubernetes security - best practice guide.<br>
-&nbsp;&nbsp; <a href="https://github.com/hjacobs/kubernetes-failure-stories"><b>kubernetes-failure-stories</b></a> - is a compilation of public failure/horror stories related to Kubernetes.<br>
+</b></a> - 여러 도구와 함께 Docker 쓰는 법을 배우는 튜토리얼 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/jessfraz/dockerfiles"><b>dockerfiles</b></a> - 작성자가 데스크톱과 서버에서 쓰는 여러 Dockerfile.<br>
+&nbsp;&nbsp; <a href="https://github.com/kelseyhightower/kubernetes-the-hard-way"><b>kubernetes-the-hard-way</b></a> - Google Cloud Platform에서 Kubernetes를 어렵게(직접) 구축하기. 스크립트 없음.<br>
+&nbsp;&nbsp; <a href="https://github.com/jamesward/kubernetes-the-easy-way"><b>kubernetes-the-easy-way</b></a> - Google Cloud Platform에서 Kubernetes를 쉽게 구축하기. 스크립트 없음.<br>
+&nbsp;&nbsp; <a href="https://github.com/dennyzhang/cheatsheet-kubernetes-A4"><b>cheatsheet-kubernetes-A4</b></a> - A4 크기 Kubernetes 치트시트.<br>
+&nbsp;&nbsp; <a href="https://github.com/kabachook/k8s-security"><b>k8s-security</b></a> - Kubernetes 보안 노트와 모범 사례.<br>
+&nbsp;&nbsp; <a href="https://learnk8s.io/production-best-practices/"><b>kubernetes-production-best-practices</b></a> - 운영 환경용 Kubernetes를 위한 모범 사례 체크리스트.<br>
+&nbsp;&nbsp; <a href="https://github.com/freach/kubernetes-security-best-practice"><b>kubernetes-production-best-practices</b></a> - Kubernetes 보안 모범 사례 가이드.<br>
+&nbsp;&nbsp; <a href="https://github.com/hjacobs/kubernetes-failure-stories"><b>kubernetes-failure-stories</b></a> - Kubernetes와 관련된 공개 실패담·공포담 모음.<br>
 </p>
 
 #### 매뉴얼/사용법/튜토리얼 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
 
-##### :black_small_square: Shell/Command line
+##### :black_small_square: 셸/명령줄
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/dylanaraps/pure-bash-bible"><b>pure-bash-bible</b></a> - is a collection of pure bash alternatives to external processes.<br>
-&nbsp;&nbsp; <a href="https://github.com/dylanaraps/pure-sh-bible"><b>pure-sh-bible</b></a> - is a collection of pure POSIX sh alternatives to external processes.<br>
-&nbsp;&nbsp; <a href="https://github.com/Idnan/bash-guide"><b>bash-guide</b></a> - is a guide to learn bash.<br>
-&nbsp;&nbsp; <a href="https://github.com/denysdovhan/bash-handbook"><b>bash-handbook</b></a> - for those who wanna learn Bash.<br>
-&nbsp;&nbsp; <a href="https://wiki.bash-hackers.org/start"><b>The Bash Hackers Wiki</b></a> - hold documentation of any kind about GNU Bash.<br>
-&nbsp;&nbsp; <a href="http://pubs.opengroup.org/onlinepubs/9699919799/utilities/contents.html"><b>Shell & Utilities</b></a> - describes the commands offered to application programs by POSIX-conformant systems.<br>
-&nbsp;&nbsp; <a href="https://github.com/jlevy/the-art-of-command-line"><b>the-art-of-command-line</b></a> - master the command line, in one page.<br>
-&nbsp;&nbsp; <a href="https://google.github.io/styleguide/shellguide.html"><b>Shell Style Guide</b></a> - a shell style guide for Google-originated open-source projects.<br>
+&nbsp;&nbsp; <a href="https://github.com/dylanaraps/pure-bash-bible"><b>pure-bash-bible</b></a> - 외부 프로세스 대신 쓰는 순수 bash 방법 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/dylanaraps/pure-sh-bible"><b>pure-sh-bible</b></a> - 외부 프로세스 대신 쓰는 순수 POSIX sh 방법 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/Idnan/bash-guide"><b>bash-guide</b></a> - bash를 배우는 가이드.<br>
+&nbsp;&nbsp; <a href="https://github.com/denysdovhan/bash-handbook"><b>bash-handbook</b></a> - Bash를 배우고 싶은 사람을 위한 안내서.<br>
+&nbsp;&nbsp; <a href="https://wiki.bash-hackers.org/start"><b>The Bash Hackers Wiki</b></a> - GNU Bash에 관한 온갖 문서를 모은 곳.<br>
+&nbsp;&nbsp; <a href="http://pubs.opengroup.org/onlinepubs/9699919799/utilities/contents.html"><b>Shell & Utilities</b></a> - POSIX 호환 시스템이 응용 프로그램에 제공하는 명령 설명.<br>
+&nbsp;&nbsp; <a href="https://github.com/jlevy/the-art-of-command-line"><b>the-art-of-command-line</b></a> - 한 페이지로 명령줄 마스터하기.<br>
+&nbsp;&nbsp; <a href="https://google.github.io/styleguide/shellguide.html"><b>Shell Style Guide</b></a> - Google에서 시작한 오픈소스 프로젝트를 위한 셸 스타일 가이드.<br>
 </p>
 
-##### :black_small_square: Text Editors
+##### :black_small_square: 텍스트 편집기
 
 <p>
-&nbsp;&nbsp; <a href="https://vim.rtorr.com/"><b>Vim Cheat Sheet</b></a> - great multi language vim guide.<br>
+&nbsp;&nbsp; <a href="https://vim.rtorr.com/"><b>Vim Cheat Sheet</b></a> - 여러 언어로 된 훌륭한 vim 가이드.<br>
 </p>
 
 ##### :black_small_square: Python
 
 <p>
-&nbsp;&nbsp; <a href="https://awesome-python.com/"><b>Awesome Python</b></a> - a curated list of awesome Python frameworks, libraries, software and resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/gto76/python-cheatsheet"><b>python-cheatsheet</b></a> - comprehensive Python cheatsheet.<br>
-&nbsp;&nbsp; <a href="https://www.pythoncheatsheet.org/"><b>pythoncheatsheet.org</b></a> - basic reference for beginner and advanced developers.<br>
+&nbsp;&nbsp; <a href="https://awesome-python.com/"><b>Awesome Python</b></a> - 엄선한 Python 프레임워크, 라이브러리, 소프트웨어, 자료 목록.<br>
+&nbsp;&nbsp; <a href="https://github.com/gto76/python-cheatsheet"><b>python-cheatsheet</b></a> - 종합 Python 치트시트.<br>
+&nbsp;&nbsp; <a href="https://www.pythoncheatsheet.org/"><b>pythoncheatsheet.org</b></a> - 초급·고급 개발자를 위한 기본 참고서.<br>
 </p>
 
-##### :black_small_square: Sed & Awk & Other
+##### :black_small_square: Sed와 Awk와 기타
 
 <p>
-&nbsp;&nbsp; <a href="https://posts.specterops.io/fawk-yeah-advanced-sed-and-awk-usage-parsing-for-pentesters-3-e5727e11a8ad?gi=c8f9506b26b6"><b>F’Awk Yeah!</b></a> - advanced sed and awk usage (Parsing for Pentesters 3).<br>
+&nbsp;&nbsp; <a href="https://posts.specterops.io/fawk-yeah-advanced-sed-and-awk-usage-parsing-for-pentesters-3-e5727e11a8ad?gi=c8f9506b26b6"><b>F’Awk Yeah!</b></a> - sed와 awk 고급 사용법(Parsing for Pentesters 3).<br>
 </p>
 
-##### :black_small_square: \*nix & Network
+##### :black_small_square: \*nix와 네트워크
 
 <p>
-&nbsp;&nbsp; <a href="https://www.cyberciti.biz/"><b>nixCraft</b></a> - linux and unix tutorials for new and seasoned sysadmin.<br>
-&nbsp;&nbsp; <a href="https://www.tecmint.com/"><b>TecMint</b></a> - the ideal Linux blog for Sysadmins & Geeks.<br>
-&nbsp;&nbsp; <a href="http://www.omnisecu.com/index.php"><b>Omnisecu</b></a> - free Networking, System Administration and Security tutorials.<br>
-&nbsp;&nbsp; <a href="https://github.com/cirosantilli/linux-cheat"><b>linux-cheat</b></a> - Linux tutorials and cheatsheets. Minimal examples. Mostly user-land CLI utilities.<br>
-&nbsp;&nbsp; <a href="https://github.com/snori74/linuxupskillchallenge"><b>linuxupskillchallenge</b></a> - learn the skills required to sysadmin.<br>
-&nbsp;&nbsp; <a href="http://cb.vu/unixtoolbox.xhtml"><b>Unix Toolbox</b></a> - Unix/Linux/BSD commands and tasks which are useful for IT work or for advanced users.<br>
-&nbsp;&nbsp; <a href="https://linux-kernel-labs.github.io/refs/heads/master/index.html"><b>Linux Kernel Teaching</b></a> - is a collection of lectures and labs Linux kernel topics.<br>
-&nbsp;&nbsp; <a href="https://peteris.rocks/blog/htop/"><b>htop explained</b></a> - explanation of everything you can see in htop/top on Linux.<br>
-&nbsp;&nbsp; <a href="https://linuxguideandhints.com/"><b>Linux Guide and Hints</b></a> - tutorials on system administration in Fedora and CentOS.<br>
-&nbsp;&nbsp; <a href="https://github.com/NanXiao/strace-little-book"><b>strace-little-book</b></a> - a little book which introduces strace.<br>
-&nbsp;&nbsp; <a href="https://github.com/goldshtn/linux-tracing-workshop"><b>linux-tracing-workshop</b></a> - examples and hands-on labs for Linux tracing tools workshops.<br>
-&nbsp;&nbsp; <a href="https://github.com/bagder/http2-explained"><b>http2-explained</b></a> - a detailed document explaining and documenting HTTP/2.<br>
-&nbsp;&nbsp; <a href="https://github.com/bagder/http3-explained"><b>http3-explained</b></a> - a document describing the HTTP/3 and QUIC protocols.<br>
-&nbsp;&nbsp; <a href="https://www.manning.com/books/http2-in-action"><b>HTTP/2 in Action</b></a> - an excellent introduction to the new HTTP/2 standard.<br>
-&nbsp;&nbsp; <a href="https://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/"><b>Let's code a TCP/IP stack</b></a> - great stuff to learn network and system programming at a deeper level.<br>
-&nbsp;&nbsp; <a href="https://github.com/trimstray/nginx-admins-handbook"><b>Nginx Admin's Handbook</b></a> - how to improve NGINX performance, security and other important things.<br>
-&nbsp;&nbsp; <a href="https://github.com/digitalocean/nginxconfig.io"><b>nginxconfig.io</b></a> - NGINX config generator on steroids.<br>
-&nbsp;&nbsp; <a href="https://infosec.mozilla.org/guidelines/openssh"><b>openssh guideline</b></a> - is to help operational teams with the configuration of OpenSSH server and client.<br>
-&nbsp;&nbsp; <a href="https://gravitational.com/blog/ssh-handshake-explained/"><b>SSH Handshake Explained</b></a> - is a relatively brief description of the SSH handshake.<br>
-&nbsp;&nbsp; <a href="https://kb.isc.org/docs/using-this-knowledgebase"><b>ISC's Knowledgebase</b></a> - you'll find some general information about BIND 9, ISC DHCP, and Kea DHCP.<br>
-&nbsp;&nbsp; <a href="https://packetlife.net/"><b>PacketLife.net</b></a> - a place to record notes while studying for Cisco's CCNP certification.<br>
+&nbsp;&nbsp; <a href="https://www.cyberciti.biz/"><b>nixCraft</b></a> - 새내기와 숙련 시스템 관리자를 위한 Linux·Unix 튜토리얼.<br>
+&nbsp;&nbsp; <a href="https://www.tecmint.com/"><b>TecMint</b></a> - 시스템 관리자와 괴짜를 위한 Linux 블로그.<br>
+&nbsp;&nbsp; <a href="http://www.omnisecu.com/index.php"><b>Omnisecu</b></a> - 무료 네트워킹, 시스템 관리, 보안 튜토리얼.<br>
+&nbsp;&nbsp; <a href="https://github.com/cirosantilli/linux-cheat"><b>linux-cheat</b></a> - Linux 튜토리얼과 치트시트. 최소 예제 위주이며 대부분 사용자 공간 CLI 유틸리티.<br>
+&nbsp;&nbsp; <a href="https://github.com/snori74/linuxupskillchallenge"><b>linuxupskillchallenge</b></a> - 시스템 관리에 필요한 기술 배우기.<br>
+&nbsp;&nbsp; <a href="http://cb.vu/unixtoolbox.xhtml"><b>Unix Toolbox</b></a> - IT 업무나 고급 사용자에게 유용한 Unix/Linux/BSD 명령과 작업.<br>
+&nbsp;&nbsp; <a href="https://linux-kernel-labs.github.io/refs/heads/master/index.html"><b>Linux Kernel Teaching</b></a> - Linux 커널 주제의 강의와 실습 모음.<br>
+&nbsp;&nbsp; <a href="https://peteris.rocks/blog/htop/"><b>htop explained</b></a> - Linux의 htop/top에서 보이는 모든 것에 대한 설명.<br>
+&nbsp;&nbsp; <a href="https://linuxguideandhints.com/"><b>Linux Guide and Hints</b></a> - Fedora와 CentOS 시스템 관리 튜토리얼.<br>
+&nbsp;&nbsp; <a href="https://github.com/NanXiao/strace-little-book"><b>strace-little-book</b></a> - strace를 소개하는 작은 책.<br>
+&nbsp;&nbsp; <a href="https://github.com/goldshtn/linux-tracing-workshop"><b>linux-tracing-workshop</b></a> - Linux 추적 도구 워크숍을 위한 예제와 실습.<br>
+&nbsp;&nbsp; <a href="https://github.com/bagder/http2-explained"><b>http2-explained</b></a> - HTTP/2를 자세히 설명하고 기록한 문서.<br>
+&nbsp;&nbsp; <a href="https://github.com/bagder/http3-explained"><b>http3-explained</b></a> - HTTP/3와 QUIC 프로토콜을 설명하는 문서.<br>
+&nbsp;&nbsp; <a href="https://www.manning.com/books/http2-in-action"><b>HTTP/2 in Action</b></a> - 새 HTTP/2 표준에 대한 훌륭한 입문서.<br>
+&nbsp;&nbsp; <a href="https://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/"><b>Let's code a TCP/IP stack</b></a> - 네트워크와 시스템 프로그래밍을 더 깊이 배우기 좋은 자료.<br>
+&nbsp;&nbsp; <a href="https://github.com/trimstray/nginx-admins-handbook"><b>Nginx Admin's Handbook</b></a> - NGINX의 성능, 보안 등 중요한 것을 개선하는 방법.<br>
+&nbsp;&nbsp; <a href="https://github.com/digitalocean/nginxconfig.io"><b>nginxconfig.io</b></a> - 강력한 NGINX 설정 생성기.<br>
+&nbsp;&nbsp; <a href="https://infosec.mozilla.org/guidelines/openssh"><b>openssh guideline</b></a> - 운영 팀이 OpenSSH 서버와 클라이언트를 설정하도록 돕는 지침.<br>
+&nbsp;&nbsp; <a href="https://gravitational.com/blog/ssh-handshake-explained/"><b>SSH Handshake Explained</b></a> - SSH 핸드셰이크를 비교적 짧게 설명한 글.<br>
+&nbsp;&nbsp; <a href="https://kb.isc.org/docs/using-this-knowledgebase"><b>ISC's Knowledgebase</b></a> - BIND 9, ISC DHCP, Kea DHCP에 관한 일반 정보.<br>
+&nbsp;&nbsp; <a href="https://packetlife.net/"><b>PacketLife.net</b></a> - Cisco CCNP 자격증을 공부하며 노트를 기록하는 곳.<br>
 </p>
 
 ##### :black_small_square: Microsoft
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/infosecn1nja/AD-Attack-Defense"><b>AD-Attack-Defense</b></a> - attack and defend active directory using modern post exploitation activity.<br>
+&nbsp;&nbsp; <a href="https://github.com/infosecn1nja/AD-Attack-Defense"><b>AD-Attack-Defense</b></a> - 최신 침투 후(post exploitation) 활동으로 Active Directory를 공격하고 방어하기.<br>
 </p>
 
-##### :black_small_square: Large-scale systems
+##### :black_small_square: 대규모 시스템
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/donnemartin/system-design-primer"><b>The System Design Primer</b></a> - learn how to design large-scale systems.<br>
-&nbsp;&nbsp; <a href="https://github.com/binhnguyennus/awesome-scalability"><b>Awesome Scalability</b></a> - best practices in building High Scalability, High Availability, High Stability, and more.<br>
-&nbsp;&nbsp; <a href="https://engineering.videoblocks.com/web-architecture-101-a3224e126947?gi=a896808d22a"><b>Web Architecture 101</b></a> - the basic architecture concepts.<br>
+&nbsp;&nbsp; <a href="https://github.com/donnemartin/system-design-primer"><b>The System Design Primer</b></a> - 대규모 시스템 설계 방법 배우기.<br>
+&nbsp;&nbsp; <a href="https://github.com/binhnguyennus/awesome-scalability"><b>Awesome Scalability</b></a> - 높은 확장성, 고가용성, 높은 안정성 등을 갖춘 시스템을 만드는 모범 사례.<br>
+&nbsp;&nbsp; <a href="https://engineering.videoblocks.com/web-architecture-101-a3224e126947?gi=a896808d22a"><b>Web Architecture 101</b></a> - 기본 아키텍처 개념.<br>
 </p>
 
-##### :black_small_square: System hardening
+##### :black_small_square: 시스템 하드닝
 
 <p>
-&nbsp;&nbsp; <a href="https://www.cisecurity.org/cis-benchmarks/"><b>CIS Benchmarks</b></a> - secure configuration settings for over 100 technologies, available as a free PDF.<br>
-&nbsp;&nbsp; <a href="https://highon.coffee/blog/security-harden-centos-7/"><b>Security Harden CentOS 7</b></a> - this walks you through the steps required to security harden CentOS.<br>
-&nbsp;&nbsp; <a href="https://www.lisenet.com/2017/centos-7-server-hardening-guide/"><b>CentOS 7 Server Hardening Guide</b></a> - great guide for hardening CentOS; familiar with OpenSCAP.<br>
-&nbsp;&nbsp; <a href="https://github.com/decalage2/awesome-security-hardening"><b>awesome-security-hardening</b></a> - is a collection of security hardening guides, tools and other resources.<br>
-&nbsp;&nbsp; <a href="https://github.com/trimstray/the-practical-linux-hardening-guide"><b>The Practical Linux Hardening Guide</b></a> - provides a high-level overview of hardening GNU/Linux systems.<br>
-&nbsp;&nbsp; <a href="https://madaidans-insecurities.github.io/guides/linux-hardening.html"><b>Linux Hardening Guide</b></a> - how to harden Linux as much as possible for security and privacy.<br>
+&nbsp;&nbsp; <a href="https://www.cisecurity.org/cis-benchmarks/"><b>CIS Benchmarks</b></a> - 100가지가 넘는 기술의 보안 설정. 무료 PDF로 제공.<br>
+&nbsp;&nbsp; <a href="https://highon.coffee/blog/security-harden-centos-7/"><b>Security Harden CentOS 7</b></a> - CentOS를 하드닝하는 데 필요한 단계를 하나씩 안내하는 글.<br>
+&nbsp;&nbsp; <a href="https://www.lisenet.com/2017/centos-7-server-hardening-guide/"><b>CentOS 7 Server Hardening Guide</b></a> - CentOS 하드닝을 위한 훌륭한 가이드. OpenSCAP도 다룸.<br>
+&nbsp;&nbsp; <a href="https://github.com/decalage2/awesome-security-hardening"><b>awesome-security-hardening</b></a> - 보안 하드닝 가이드, 도구 등 자료 모음.<br>
+&nbsp;&nbsp; <a href="https://github.com/trimstray/the-practical-linux-hardening-guide"><b>The Practical Linux Hardening Guide</b></a> - GNU/Linux 시스템 하드닝의 큰 그림.<br>
+&nbsp;&nbsp; <a href="https://madaidans-insecurities.github.io/guides/linux-hardening.html"><b>Linux Hardening Guide</b></a> - 보안과 프라이버시를 위해 Linux를 최대한 하드닝하는 방법.<br>
 </p>
 
-##### :black_small_square: Security & Privacy
+##### :black_small_square: 보안과 프라이버시
 
 <p>
-&nbsp;&nbsp; <a href="https://www.hackingarticles.in/"><b>Hacking Articles</b></a> - LRaj Chandel's Security & Hacking Blog.<br>
-&nbsp;&nbsp; <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools"><b>AWS security tools</b></a> - make your AWS cloud environment more secure.<br>
-&nbsp;&nbsp; <a href="https://inventory.rawsec.ml/index.html"><b>Rawsec's CyberSecurity Inventory</b></a> - an inventory of tools and resources about CyberSecurity.<br>
-&nbsp;&nbsp; <a href="https://tls.ulfheim.net/"><b>The Illustrated TLS Connection</b></a> - every byte of a TLS connection explained and reproduced.<br>
-&nbsp;&nbsp; <a href="https://github.com/ssllabs/research/wiki/SSL-and-TLS-Deployment-Best-Practices"><b>SSL Research</b></a> - SSL and TLS Deployment Best Practices by SSL Labs.<br>
-&nbsp;&nbsp; <a href="http://selinuxgame.org/index.html"><b>SELinux Game</b></a> - learn SELinux by doing. Solve Puzzles, show skillz.<br>
-&nbsp;&nbsp; <a href="https://smallstep.com/blog/everything-pki.html"><b>Certificates and PKI</b></a> - everything you should know about certificates and PKI but are too afraid to ask.<br>
-&nbsp;&nbsp; <a href="https://appsecco.com/books/subdomain-enumeration/"><b>The Art of Subdomain Enumeration</b></a> - a reference for subdomain enumeration techniques.<br>
-&nbsp;&nbsp; <a href="https://lifehacker.com/the-comprehensive-guide-to-quitting-google-1830001964"><b>Quitting Google</b></a> - the comprehensive guide to quitting Google.<br>
+&nbsp;&nbsp; <a href="https://www.hackingarticles.in/"><b>Hacking Articles</b></a> - Raj Chandel의 보안·해킹 블로그.<br>
+&nbsp;&nbsp; <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools"><b>AWS security tools</b></a> - AWS 클라우드 환경을 더 안전하게 만들기.<br>
+&nbsp;&nbsp; <a href="https://inventory.rawsec.ml/index.html"><b>Rawsec's CyberSecurity Inventory</b></a> - 사이버 보안 도구와 자료 목록.<br>
+&nbsp;&nbsp; <a href="https://tls.ulfheim.net/"><b>The Illustrated TLS Connection</b></a> - TLS 연결의 모든 바이트를 설명하고 재현한 자료.<br>
+&nbsp;&nbsp; <a href="https://github.com/ssllabs/research/wiki/SSL-and-TLS-Deployment-Best-Practices"><b>SSL Research</b></a> - SSL Labs의 SSL·TLS 배포 모범 사례.<br>
+&nbsp;&nbsp; <a href="http://selinuxgame.org/index.html"><b>SELinux Game</b></a> - 직접 해 보며 SELinux 배우기. 퍼즐을 풀고 실력을 보여 주기.<br>
+&nbsp;&nbsp; <a href="https://smallstep.com/blog/everything-pki.html"><b>Certificates and PKI</b></a> - 묻기 겁나서 못 물어본, 인증서와 PKI에 관해 알아야 할 모든 것.<br>
+&nbsp;&nbsp; <a href="https://appsecco.com/books/subdomain-enumeration/"><b>The Art of Subdomain Enumeration</b></a> - 하위 도메인 열거 기법 참고서.<br>
+&nbsp;&nbsp; <a href="https://lifehacker.com/the-comprehensive-guide-to-quitting-google-1830001964"><b>Quitting Google</b></a> - Google을 끊기 위한 종합 가이드.<br>
 </p>
 
-##### :black_small_square: Web Apps
+##### :black_small_square: 웹 앱
 
 <p>
-&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/Main_Page"><b>OWASP</b></a> - worldwide not-for-profit charitable organization focused on improving the security of software.<br>
-&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/Category:OWASP_Application_Security_Verification_Standard_Project"><b>OWASP ASVS 3.0.1</b></a> - OWASP Application Security Verification Standard Project.<br>
-&nbsp;&nbsp; <a href="https://github.com/Santandersecurityresearch/asvs"><b>OWASP ASVS 3.0.1 Web App</b></a> - simple web app that helps developers understand the ASVS requirements.<br>
-&nbsp;&nbsp; <a href="https://github.com/OWASP/ASVS/tree/master/4.0"><b>OWASP ASVS 4.0</b></a> - is a list of application security requirements or tests.<br>
-&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Testing_Project"><b>OWASP Testing Guide v4</b></a> - includes a "best practice" penetration testing framework.<br>
-&nbsp;&nbsp; <a href="https://github.com/OWASP/DevGuide"><b>OWASP Dev Guide</b></a> - this is the development version of the OWASP Developer Guide.<br>
-&nbsp;&nbsp; <a href="https://github.com/OWASP/wstg"><b>OWASP WSTG</b></a> - is a comprehensive open source guide to testing the security of web apps.<br>
-&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_API_Security_Project"><b>OWASP API Security Project</b></a> - focuses specifically on the top ten vulnerabilities in API security.<br>
-&nbsp;&nbsp; <a href="https://infosec.mozilla.org/guidelines/web_security.html"><b>Mozilla Web Security</b></a> - help operational teams with creating secure web applications.<br>
-&nbsp;&nbsp; <a href="https://github.com/Netflix/security-bulletins"><b>security-bulletins</b></a> - security bulletins that relate to Netflix Open Source.<br>
-&nbsp;&nbsp; <a href="https://github.com/shieldfy/API-Security-Checklist"><b>API-Security-Checklist</b></a> - security countermeasures when designing, testing, and releasing your API.<br>
-&nbsp;&nbsp; <a href="https://enable-cors.org/index.html"><b>Enable CORS</b></a> - enable cross-origin resource sharing.<br>
-&nbsp;&nbsp; <a href="https://appsecwiki.com/#/"><b>Application Security Wiki</b></a> - is an initiative to provide all application security related resources at one place.<br>
-&nbsp;&nbsp; <a href="https://github.com/GrrrDog/weird_proxies/wiki"><b>Weird Proxies</b></a> - reverse proxy related attacks; it is a result of analysis of various proxies.<br>
-&nbsp;&nbsp; <a href="https://dfir.it/blog/2015/08/12/webshell-every-time-the-same-purpose/"><b>Webshells</b></a> - great series about malicious payloads.<br>
-&nbsp;&nbsp; <a href="https://portswigger.net/blog/practical-web-cache-poisoning"><b>Practical Web Cache Poisoning</b></a> - show you how to compromise websites by using esoteric web features.<br>
-&nbsp;&nbsp; <a href="https://github.com/bl4de/research/tree/master/hidden_directories_leaks"><b>Hidden directories and files</b></a> - as a source of sensitive information about web application.<br>
-&nbsp;&nbsp; <a href="https://bo0om.ru/en/"><b>Explosive blog</b></a> - great blog about cybersec and pentests.<br>
-&nbsp;&nbsp; <a href="https://www.netsparker.com/security-cookies-whitepaper/"><b>Security Cookies</b></a> - this paper will take a close look at cookie security.<br>
-&nbsp;&nbsp; <a href="https://github.com/GitGuardian/APISecurityBestPractices"><b>APISecurityBestPractices</b></a> - help you keep secrets (API keys, db credentials, certificates) out of source code.<br>
+&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/Main_Page"><b>OWASP</b></a> - 소프트웨어 보안 향상에 집중하는 세계적 비영리 자선 단체.<br>
+&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/Category:OWASP_Application_Security_Verification_Standard_Project"><b>OWASP ASVS 3.0.1</b></a> - OWASP 애플리케이션 보안 검증 표준 프로젝트.<br>
+&nbsp;&nbsp; <a href="https://github.com/Santandersecurityresearch/asvs"><b>OWASP ASVS 3.0.1 Web App</b></a> - 개발자가 ASVS 요구 사항을 이해하도록 돕는 간단한 웹 앱.<br>
+&nbsp;&nbsp; <a href="https://github.com/OWASP/ASVS/tree/master/4.0"><b>OWASP ASVS 4.0</b></a> - 애플리케이션 보안 요구 사항 또는 테스트 목록.<br>
+&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_Testing_Project"><b>OWASP Testing Guide v4</b></a> - "모범 사례" 침투 테스트 프레임워크를 담은 프로젝트.<br>
+&nbsp;&nbsp; <a href="https://github.com/OWASP/DevGuide"><b>OWASP Dev Guide</b></a> - OWASP Developer Guide의 개발판.<br>
+&nbsp;&nbsp; <a href="https://github.com/OWASP/wstg"><b>OWASP WSTG</b></a> - 웹 앱 보안 테스트를 위한 종합 오픈소스 가이드.<br>
+&nbsp;&nbsp; <a href="https://www.owasp.org/index.php/OWASP_API_Security_Project"><b>OWASP API Security Project</b></a> - API 보안 상위 10가지 취약점에 집중하는 프로젝트.<br>
+&nbsp;&nbsp; <a href="https://infosec.mozilla.org/guidelines/web_security.html"><b>Mozilla Web Security</b></a> - 운영 팀이 안전한 웹 애플리케이션을 만들도록 돕는 지침.<br>
+&nbsp;&nbsp; <a href="https://github.com/Netflix/security-bulletins"><b>security-bulletins</b></a> - Netflix 오픈소스와 관련된 보안 공지.<br>
+&nbsp;&nbsp; <a href="https://github.com/shieldfy/API-Security-Checklist"><b>API-Security-Checklist</b></a> - API를 설계, 테스트, 출시할 때의 보안 대책.<br>
+&nbsp;&nbsp; <a href="https://enable-cors.org/index.html"><b>Enable CORS</b></a> - 교차 출처 리소스 공유(CORS) 켜기.<br>
+&nbsp;&nbsp; <a href="https://appsecwiki.com/#/"><b>Application Security Wiki</b></a> - 애플리케이션 보안 관련 자료를 한곳에 모으려는 프로젝트.<br>
+&nbsp;&nbsp; <a href="https://github.com/GrrrDog/weird_proxies/wiki"><b>Weird Proxies</b></a> - 여러 프록시를 분석해 정리한 리버스 프록시 관련 공격.<br>
+&nbsp;&nbsp; <a href="https://dfir.it/blog/2015/08/12/webshell-every-time-the-same-purpose/"><b>Webshells</b></a> - 악성 페이로드에 관한 훌륭한 연재.<br>
+&nbsp;&nbsp; <a href="https://portswigger.net/blog/practical-web-cache-poisoning"><b>Practical Web Cache Poisoning</b></a> - 잘 알려지지 않은 웹 기능으로 웹사이트를 장악하는 방법.<br>
+&nbsp;&nbsp; <a href="https://github.com/bl4de/research/tree/master/hidden_directories_leaks"><b>Hidden directories and files</b></a> - 웹 애플리케이션의 민감한 정보 출처가 되는 숨은 디렉터리와 파일.<br>
+&nbsp;&nbsp; <a href="https://bo0om.ru/en/"><b>Explosive blog</b></a> - 사이버 보안과 침투 테스트에 관한 훌륭한 블로그.<br>
+&nbsp;&nbsp; <a href="https://www.netsparker.com/security-cookies-whitepaper/"><b>Security Cookies</b></a> - 쿠키 보안을 자세히 살펴보는 백서.<br>
+&nbsp;&nbsp; <a href="https://github.com/GitGuardian/APISecurityBestPractices"><b>APISecurityBestPractices</b></a> - 비밀값(API 키, DB 자격 증명, 인증서)이 소스 코드에 들어가지 않게 돕는 자료.<br>
 </p>
 
-##### :black_small_square: All-in-one
+##### :black_small_square: 올인원
 
 <p>
-&nbsp;&nbsp; <a href="https://lzone.de/cheat-sheet/"><b>LZone Cheat Sheets</b></a> - all cheat sheets.<br>
-&nbsp;&nbsp; <a href="https://github.com/rstacruz/cheatsheets"><b>Dan’s Cheat Sheets’s</b></a> - massive cheat sheets documentation.<br>
-&nbsp;&nbsp; <a href="https://devhints.io/"><b>Rico's cheatsheets</b></a> - this is a modest collection of cheatsheets.<br>
-&nbsp;&nbsp; <a href="https://devdocs.io/"><b>DevDocs API</b></a> - combines multiple API documentations in a fast, organized, and searchable interface.<br>
-&nbsp;&nbsp; <a href="https://cheat.sh/"><b>cheat.sh</b></a> - the only cheat sheet you need.<br>
-&nbsp;&nbsp; <a href="https://gnulinux.guru/"><b>gnulinux.guru</b></a> - collection of cheat sheets about bash, vim and networking.<br>
-&nbsp;&nbsp; <a href="https://andreasbm.github.io/web-skills/"><b>Web Skills</b></a> - visual overview of useful skills to learn as a web developer.<br>
+&nbsp;&nbsp; <a href="https://lzone.de/cheat-sheet/"><b>LZone Cheat Sheets</b></a> - 모든 치트시트.<br>
+&nbsp;&nbsp; <a href="https://github.com/rstacruz/cheatsheets"><b>Dan’s Cheat Sheets’s</b></a> - 방대한 치트시트 문서.<br>
+&nbsp;&nbsp; <a href="https://devhints.io/"><b>Rico's cheatsheets</b></a> - 소박한 치트시트 모음.<br>
+&nbsp;&nbsp; <a href="https://devdocs.io/"><b>DevDocs API</b></a> - 여러 API 문서를 빠르고 정돈된, 검색 가능한 화면에 모은 곳.<br>
+&nbsp;&nbsp; <a href="https://cheat.sh/"><b>cheat.sh</b></a> - 필요한 단 하나의 치트시트.<br>
+&nbsp;&nbsp; <a href="https://gnulinux.guru/"><b>gnulinux.guru</b></a> - bash, vim, 네트워킹 치트시트 모음.<br>
+&nbsp;&nbsp; <a href="https://andreasbm.github.io/web-skills/"><b>Web Skills</b></a> - 웹 개발자가 배우면 좋은 기술을 한눈에 보여 주는 시각 자료.<br>
 </p>
 
-##### :black_small_square: Ebooks
+##### :black_small_square: 전자책
 
 <p>
-&nbsp;&nbsp; <a href="https://github.com/EbookFoundation/free-programming-books"><b>free-programming-books</b></a> - list of free learning resources in many languages.<br>
+&nbsp;&nbsp; <a href="https://github.com/EbookFoundation/free-programming-books"><b>free-programming-books</b></a> - 여러 언어로 된 무료 학습 자료 목록.<br>
 </p>
 
-##### :black_small_square: Other
+##### :black_small_square: 기타
 
 <p>
-&nbsp;&nbsp; <a href="https://bitvijays.github.io/LFC-VulnerableMachines.html"><b>CTF Series : Vulnerable Machines</b></a> - the steps below could be followed to find vulnerabilities and exploits.<br>
-&nbsp;&nbsp; <a href="https://github.com/manoelt/50M_CTF_Writeup"><b>50M_CTF_Writeup</b></a> - $50 million CTF from Hackerone - writeup.<br>
-&nbsp;&nbsp; <a href="https://github.com/j00ru/ctf-tasks"><b>ctf-tasks</b></a> - an archive of low-level CTF challenges developed over the years.<br>
-&nbsp;&nbsp; <a href="https://hshrzd.wordpress.com/how-to-start/"><b>How to start RE/malware analysis?</b></a> - collection of some hints and useful links for the beginners.<br>
-&nbsp;&nbsp; <a href="http://www.kegel.com/c10k.html"><b>The C10K problem</b></a> - it's time for web servers to handle ten thousand clients simultaneously, don't you think?<br>
-&nbsp;&nbsp; <a href="https://blog.benjojo.co.uk/post/why-is-ethernet-mtu-1500"><b>How 1500 bytes became the MTU of the internet</b></a> - great story about the Maximum Transmission Unit.<br>
-&nbsp;&nbsp; <a href="http://poormansprofiler.org/"><b>poor man's profiler</b></a> - like dtrace's don't really provide methods to see what programs are blocking on.<br>
-&nbsp;&nbsp; <a href="https://nickcraver.com/blog/2017/05/22/https-on-stack-overflow/"><b>HTTPS on Stack Overflow</b></a> - this is the story of a long journey regarding the implementation of SSL.<br>
-&nbsp;&nbsp; <a href="https://drawings.jvns.ca/"><b>Julia's Drawings</b></a> - some drawings about programming and unix world, zines about systems & debugging tools.<br>
-&nbsp;&nbsp; <a href="https://github.com/corkami/collisions"><b>Hash collisions</b></a> - this great repository is focused on hash collisions exploitation.<br>
-&nbsp;&nbsp; <a href="https://github.com/in3rsha/sha256-animation"><b>sha256-animation</b></a> - animation of the SHA-256 hash function in your terminal.<br>
-&nbsp;&nbsp; <a href="https://sha256algorithm.com/"><b>sha256algorithm</b></a> - sha256 algorithm explained online step by step visually.<br>
-&nbsp;&nbsp; <a href="https://labs.ripe.net/Members/cteusche/bgp-meets-cat"><b>BGP Meets Cat</b></a> - after 3072 hours of manipulating BGP, Job Snijders has succeeded in drawing a Nyancat.<br>
-&nbsp;&nbsp; <a href="https://github.com/benjojo/bgp-battleships"><b>bgp-battleships</b></a> - playing battleships over BGP.<br>
-&nbsp;&nbsp; <a href="https://github.com/alex/what-happens-when"><b>What happens when...</b></a> - you type google.com into your browser and press enter?<br>
-&nbsp;&nbsp; <a href="https://github.com/vasanthk/how-web-works"><b>how-web-works</b></a> - based on the 'What happens when...' repository.<br>
-&nbsp;&nbsp; <a href="https://robertheaton.com/2018/11/28/https-in-the-real-world/"><b>HTTPS in the real world</b></a> - great tutorial explain how HTTPS works in the real world.<br>
-&nbsp;&nbsp; <a href="https://about.gitlab.com/2018/11/14/how-we-spent-two-weeks-hunting-an-nfs-bug/"><b>Gitlab and NFS bug</b></a> - how we spent two weeks hunting an NFS bug in the Linux kernel.<br>
-&nbsp;&nbsp; <a href="https://about.gitlab.com/2017/02/10/postmortem-of-database-outage-of-january-31/"><b>Gitlab melts down</b></a> - postmortem on the database outage of January 31 2017 with the lessons we learned.<br>
-&nbsp;&nbsp; <a href="http://www.catb.org/esr/faqs/hacker-howto.html"><b>How To Become A Hacker</b></a> - if you want to be a hacker, keep reading.<br>
-&nbsp;&nbsp; <a href="http://ithare.com/infographics-operation-costs-in-cpu-clock-cycles/"><b>Operation Costs in CPU</b></a> - should help to estimate costs of certain operations in CPU clocks.<br>
-&nbsp;&nbsp; <a href="https://cstack.github.io/db_tutorial/"><b>Let's Build a Simple Database</b></a> - writing a sqlite clone from scratch in C.<br>
-&nbsp;&nbsp; <a href="https://djhworld.github.io/post/2019/05/21/i-dont-know-how-cpus-work-so-i-simulated-one-in-code/"><b>simple-computer</b></a> - great resource to understand how computers work under the hood.<br>
-&nbsp;&nbsp; <a href="https://www.troyhunt.com/working-with-154-million-records-on/"><b>The story of "Have I been pwned?"</b></a> - working with 154 million records on Azure Table Storage.<br>
-&nbsp;&nbsp; <a href="https://www.top500.org/"><b>TOP500 Supercomputers</b></a> - shows the 500 most powerful commercially available computer systems.<br>
-&nbsp;&nbsp; <a href="https://www.shellntel.com/blog/2017/2/8/how-to-build-a-8-gpu-password-cracker"><b>How to build a 8 GPU password cracker</b></a> - hours of frustration like desktop components do.<br>
-&nbsp;&nbsp; <a href="https://home.cern/science/computing"><b>CERN Data Centre</b></a> - 3D visualizations of the CERN computing environments (and more).<br>
-&nbsp;&nbsp; <a href="http://howfuckedismydatabase.com/"><b>How fucked is my database</b></a> - evaluate how fucked your database is with this handy website.<br>
-&nbsp;&nbsp; <a href="https://krisbuytaert.be/blog/linux-troubleshooting-101-2016-edition/index.html"><b>Linux Troubleshooting 101 , 2016 Edition</b></a> - everything is a DNS Problem...<br>
-&nbsp;&nbsp; <a href="https://open.buffer.com/5-whys-process/"><b>Five Whys</b></a> - you know what the problem is, but you cannot solve it?<br>
-&nbsp;&nbsp; <a href="https://gvnshtn.com/maersk-me-notpetya/"><b>Maersk, me & notPetya</b></a> - how did ransomware successfully hijack hundreds of domain controllers?<br>
-&nbsp;&nbsp; <a href="https://howhttps.works/"><b>howhttps.works</b></a> - how HTTPS works ...in a comic!<br>
-&nbsp;&nbsp; <a href="https://howdns.works/"><b>howdns.works</b></a> - a fun and colorful explanation of how DNS works.<br>
-&nbsp;&nbsp; <a href="https://postgresqlco.nf/en/doc/param/"><b>POSTGRESQLCO.NF</b></a> - your postgresql.conf documentation and recommendations.<br>
+&nbsp;&nbsp; <a href="https://bitvijays.github.io/LFC-VulnerableMachines.html"><b>CTF Series : Vulnerable Machines</b></a> - 취약점과 익스플로잇을 찾을 때 따를 수 있는 단계.<br>
+&nbsp;&nbsp; <a href="https://github.com/manoelt/50M_CTF_Writeup"><b>50M_CTF_Writeup</b></a> - Hackerone의 5천만 달러 CTF 풀이.<br>
+&nbsp;&nbsp; <a href="https://github.com/j00ru/ctf-tasks"><b>ctf-tasks</b></a> - 여러 해 동안 만든 저수준 CTF 문제 아카이브.<br>
+&nbsp;&nbsp; <a href="https://hshrzd.wordpress.com/how-to-start/"><b>How to start RE/malware analysis?</b></a> - 입문자를 위한 조언과 유용한 링크 모음.<br>
+&nbsp;&nbsp; <a href="http://www.kegel.com/c10k.html"><b>The C10K problem</b></a> - 이제 웹 서버가 클라이언트 1만 개를 동시에 처리할 때가 되지 않았나?<br>
+&nbsp;&nbsp; <a href="https://blog.benjojo.co.uk/post/why-is-ethernet-mtu-1500"><b>How 1500 bytes became the MTU of the internet</b></a> - 최대 전송 단위(MTU)에 얽힌 멋진 이야기.<br>
+&nbsp;&nbsp; <a href="http://poormansprofiler.org/"><b>poor man's profiler</b></a> - dtrace 같은 도구로는 프로그램이 무엇에 막혀 있는지 보기 어려울 때 쓰는 방법.<br>
+&nbsp;&nbsp; <a href="https://nickcraver.com/blog/2017/05/22/https-on-stack-overflow/"><b>HTTPS on Stack Overflow</b></a> - SSL 도입을 둘러싼 긴 여정 이야기.<br>
+&nbsp;&nbsp; <a href="https://drawings.jvns.ca/"><b>Julia's Drawings</b></a> - 프로그래밍과 Unix 세계에 관한 그림, 시스템과 디버깅 도구에 관한 진(zine).<br>
+&nbsp;&nbsp; <a href="https://github.com/corkami/collisions"><b>Hash collisions</b></a> - 해시 충돌 공격에 집중한 훌륭한 저장소.<br>
+&nbsp;&nbsp; <a href="https://github.com/in3rsha/sha256-animation"><b>sha256-animation</b></a> - 터미널에서 보는 SHA-256 해시 함수 애니메이션.<br>
+&nbsp;&nbsp; <a href="https://sha256algorithm.com/"><b>sha256algorithm</b></a> - sha256 알고리즘을 단계별로 시각화해 설명하는 온라인 자료.<br>
+&nbsp;&nbsp; <a href="https://labs.ripe.net/Members/cteusche/bgp-meets-cat"><b>BGP Meets Cat</b></a> - 3072시간 동안 BGP를 조작한 끝에 Job Snijders가 Nyancat을 그려 낸 이야기.<br>
+&nbsp;&nbsp; <a href="https://github.com/benjojo/bgp-battleships"><b>bgp-battleships</b></a> - BGP로 하는 배틀십 게임.<br>
+&nbsp;&nbsp; <a href="https://github.com/alex/what-happens-when"><b>What happens when...</b></a> - 브라우저에 google.com을 입력하고 엔터를 누르면?<br>
+&nbsp;&nbsp; <a href="https://github.com/vasanthk/how-web-works"><b>how-web-works</b></a> - 'What happens when...' 저장소를 바탕으로 한 자료.<br>
+&nbsp;&nbsp; <a href="https://robertheaton.com/2018/11/28/https-in-the-real-world/"><b>HTTPS in the real world</b></a> - 현실에서 HTTPS가 어떻게 동작하는지 설명하는 훌륭한 튜토리얼.<br>
+&nbsp;&nbsp; <a href="https://about.gitlab.com/2018/11/14/how-we-spent-two-weeks-hunting-an-nfs-bug/"><b>Gitlab and NFS bug</b></a> - Linux 커널의 NFS 버그를 2주 동안 추적한 이야기.<br>
+&nbsp;&nbsp; <a href="https://about.gitlab.com/2017/02/10/postmortem-of-database-outage-of-january-31/"><b>Gitlab melts down</b></a> - 2017년 1월 31일 데이터베이스 장애의 사후 분석과 얻은 교훈.<br>
+&nbsp;&nbsp; <a href="http://www.catb.org/esr/faqs/hacker-howto.html"><b>How To Become A Hacker</b></a> - 해커가 되고 싶다면 계속 읽어 보기.<br>
+&nbsp;&nbsp; <a href="http://ithare.com/infographics-operation-costs-in-cpu-clock-cycles/"><b>Operation Costs in CPU</b></a> - 특정 연산의 비용을 CPU 클럭 단위로 가늠하도록 돕는 자료.<br>
+&nbsp;&nbsp; <a href="https://cstack.github.io/db_tutorial/"><b>Let's Build a Simple Database</b></a> - C로 sqlite 복제판을 처음부터 만들기.<br>
+&nbsp;&nbsp; <a href="https://djhworld.github.io/post/2019/05/21/i-dont-know-how-cpus-work-so-i-simulated-one-in-code/"><b>simple-computer</b></a> - 컴퓨터가 내부에서 어떻게 동작하는지 이해하기 좋은 자료.<br>
+&nbsp;&nbsp; <a href="https://www.troyhunt.com/working-with-154-million-records-on/"><b>The story of "Have I been pwned?"</b></a> - Azure Table Storage에서 1억 5,400만 건의 레코드 다루기.<br>
+&nbsp;&nbsp; <a href="https://www.top500.org/"><b>TOP500 Supercomputers</b></a> - 상용으로 구할 수 있는 가장 강력한 컴퓨터 시스템 500대.<br>
+&nbsp;&nbsp; <a href="https://www.shellntel.com/blog/2017/2/8/how-to-build-a-8-gpu-password-cracker"><b>How to build a 8 GPU password cracker</b></a> - 데스크톱 부품이 늘 그렇듯 몇 시간의 좌절을 겪으며 만든 이야기.<br>
+&nbsp;&nbsp; <a href="https://home.cern/science/computing"><b>CERN Data Centre</b></a> - CERN 컴퓨팅 환경의 3D 시각화(그 밖의 자료도 있음).<br>
+&nbsp;&nbsp; <a href="http://howfuckedismydatabase.com/"><b>How fucked is my database</b></a> - 내 데이터베이스가 얼마나 망했는지 평가해 주는 편리한 웹사이트.<br>
+&nbsp;&nbsp; <a href="https://krisbuytaert.be/blog/linux-troubleshooting-101-2016-edition/index.html"><b>Linux Troubleshooting 101 , 2016 Edition</b></a> - 모든 건 DNS 문제...<br>
+&nbsp;&nbsp; <a href="https://open.buffer.com/5-whys-process/"><b>Five Whys</b></a> - 문제가 무엇인지는 아는데 해결하지 못하고 있나?<br>
+&nbsp;&nbsp; <a href="https://gvnshtn.com/maersk-me-notpetya/"><b>Maersk, me & notPetya</b></a> - 랜섬웨어는 어떻게 도메인 컨트롤러 수백 대를 장악했나?<br>
+&nbsp;&nbsp; <a href="https://howhttps.works/"><b>howhttps.works</b></a> - HTTPS는 어떻게 동작할까 ...만화로!<br>
+&nbsp;&nbsp; <a href="https://howdns.works/"><b>howdns.works</b></a> - DNS가 어떻게 동작하는지 재미있고 다채롭게 설명하는 자료.<br>
+&nbsp;&nbsp; <a href="https://postgresqlco.nf/en/doc/param/"><b>POSTGRESQLCO.NF</b></a> - postgresql.conf 문서와 권장 설정.<br>
 </p>
 
 #### 영감을 주는 목록 &nbsp;[<sup>[TOC]</sup>](#anger-목차)
